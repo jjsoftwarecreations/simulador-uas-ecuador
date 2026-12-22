@@ -22,7 +22,7 @@ const fuentes = readdirSync(FUENTES)
   .join('\n');
 
 // El teléfono más viejo que admite la app trae un navegador de esta época.
-const comun = { bundle: true, write: false, minify: true, target: 'chrome80', charset: 'utf8', logLevel: 'warning' };
+const comun = { bundle: true, write: false, minify: true, target: 'chrome84', charset: 'utf8', logLevel: 'warning' };
 const compilar = async (entrada, mas) =>
   (await build({ ...comun, entryPoints: [entrada], ...mas })).outputFiles[0].text;
 

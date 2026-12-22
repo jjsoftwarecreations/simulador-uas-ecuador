@@ -12,7 +12,7 @@ import xml.etree.ElementTree as xml
 from pathlib import Path
 
 PAQUETE = 'com.jjsoftwarecreations.simuladoruas'
-NAVEGADOR_MINIMO = 80  # el mismo de herramientas/armar.mjs
+NAVEGADOR_MINIMO = 84  # el mismo de herramientas/armar.mjs
 
 apk = sys.argv[1]
 capturas = Path(sys.argv[2] if len(sys.argv) > 2 else 'capturas')
@@ -70,6 +70,7 @@ def abre():
 
 
 capturas.mkdir(parents=True, exist_ok=True)
+adb('shell', 'settings put global hide_error_dialogs 1')  # los avisos de otras apps taparían la pantalla
 adb('install', '-r', apk)
 abre()
 
@@ -78,14 +79,15 @@ encontrado = re.search(rb'Current WebView package.*?, (\d+)', adb('shell', 'dump
 navegador = int(encontrado[1]) if encontrado else NAVEGADOR_MINIMO
 if navegador < NAVEGADOR_MINIMO:
     espera('Actualiza Chrome')
+    time.sleep(5)
     foto('navegador-antiguo')
     print(f'Android {android} con WebView {navegador}: la app avisa que hay que actualizarlo.')
     sys.exit()
 
 espera('Tu preparación')
 foto('1-inicio')
-toca('Empezar repaso inteligente')
-espera('Pregunta 1 de 20')
+toca('Repaso rápido de 10')
+espera('Pregunta 1 de 10')
 foto('2-pregunta')
 toca('^[AV]( |$)')
 espera('^[01]/1$')

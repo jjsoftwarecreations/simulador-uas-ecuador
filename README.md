@@ -58,7 +58,7 @@ bash android/armar.sh   # opcional: arma el APK (JDK y SDK de Android)
 - **Del banco:** cada pregunta tiene una sola correcta, explicación y fuente; no hay repetidas y la respuesta no se delata por ser la más larga.
 - **Del núcleo:** cuándo vuelve cada pregunta, cómo se reparte un simulacro y que un respaldo dañado nunca rompa el avance.
 - **De las pantallas:** recorren la app ya armada como una persona: con toques, con el teclado y con el botón «atrás» de Android.
-- **En Android:** cada versión publicada se instala en emuladores con Android 8, 11 y 15, responde una pregunta, se cierra y comprueba que el avance sigue ahí.
+- **En Android:** cada versión publicada se instala en emuladores con Android 12 y 15, responde una pregunta, se cierra y comprueba que el avance sigue ahí. En Android 8, sin actualizar, comprueba que avise qué falta.
 
 Corren en GitHub Actions. Si pasan, la demo se publica sola.
 
