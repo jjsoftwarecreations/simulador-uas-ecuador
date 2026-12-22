@@ -1,0 +1,419 @@
+[
+  {
+    "id": "q114",
+    "pregunta": "SMS significa:",
+    "opciones": [
+      "Sistema de Gestión de la Seguridad Operacional",
+      "Sistema de Mensajes de Seguridad entre pilotos",
+      "Servicio Meteorológico de Superficie",
+      "Sistema de Monitoreo Satelital de drones"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005. El Apéndice 4 lo exige al operador UAS en categoría específica.",
+    "fuente": "RDAC 101.005; Apéndice 4"
+  },
+  {
+    "id": "q115",
+    "pregunta": "Los cuatro componentes del SMS (OACI, Anexo 19) son:",
+    "opciones": [
+      "Política y objetivos; gestión de riesgos; aseguramiento; promoción",
+      "Planificar, hacer, verificar y actuar (el ciclo de mejora PDCA)",
+      "Piloto, aeronave, entorno y presiones externas de la operación",
+      "Registro, autorización de piloto, seguro y permiso de operación"
+    ],
+    "correcta": 0,
+    "explicacion": "Política (compromiso), gestión de riesgos (identificar peligros, evaluar y mitigar), aseguramiento (medir y vigilar) y promoción (instrucción y comunicación).",
+    "fuente": "SMS – OACI Anexo 19",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q116",
+    "pregunta": "Diferencia entre PELIGRO y RIESGO:",
+    "opciones": [
+      "Peligro: lo que puede causar daño; riesgo: probabilidad y gravedad de sus consecuencias",
+      "Son sinónimos: en el SMS ambos términos se usan de forma indistinta",
+      "Riesgo: el objeto que causa daño; peligro: la probabilidad de que ocurra",
+      "Peligro: un accidente ya ocurrido; riesgo: un incidente que podría ocurrir"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005 define 'riesgo de seguridad operacional' como probabilidad y severidad previstas de las consecuencias de un peligro.",
+    "importa": "Ejemplo: un cable de alta tensión es el peligro; la posibilidad de chocarlo y caer sobre personas, con su gravedad, es el riesgo.",
+    "fuente": "RDAC 101.005"
+  },
+  {
+    "id": "q117",
+    "pregunta": "Una matriz de riesgo combina:",
+    "opciones": [
+      "Costo y tiempo de la operación",
+      "Probabilidad y severidad",
+      "Altura y velocidad del vuelo",
+      "Peso del dron y carga de batería"
+    ],
+    "correcta": 1,
+    "explicacion": "El resultado clasifica el riesgo en aceptable, tolerable (con mitigación) o inaceptable.",
+    "fuente": "SMS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q118",
+    "pregunta": "'Mitigación de riesgos' es:",
+    "opciones": [
+      "Poner defensas o controles que reduzcan la probabilidad o la gravedad del daño",
+      "Contratar un seguro más amplio y continuar la operación tal como estaba",
+      "Reportar el accidente a la DGAC dentro de las 24 horas siguientes",
+      "Identificar al responsable del error y sancionarlo para dar ejemplo"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005. Ejemplos: observador, áreas de exclusión, paracaídas, geobarreras, checklist.",
+    "fuente": "RDAC 101.005"
+  },
+  {
+    "id": "q119",
+    "pregunta": "El modelo del 'queso suizo' de James Reason explica que los accidentes:",
+    "opciones": [
+      "Ocurren cuando se alinean fallas en varias capas de defensa del sistema",
+      "Tienen siempre una sola causa: el error del piloto",
+      "Son inevitables, por lo que no vale la pena invertir en prevenirlos",
+      "Se deben casi siempre a defectos del fabricante"
+    ],
+    "correcta": 0,
+    "explicacion": "Cada capa tiene 'agujeros'; el accidente atraviesa todas cuando coinciden.",
+    "fuente": "SMS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q120",
+    "pregunta": "Un 'incidente grave' es:",
+    "opciones": [
+      "Un incidente con alta probabilidad de haber terminado en accidente",
+      "Cualquier vuelo realizado sin la autorización de la DGAC",
+      "Un accidente con personas fallecidas o heridos graves",
+      "Una infracción sancionada con multa muy grave por la ley"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005. En UA, entre el momento en que está lista para volar y el apagado de la propulsión.",
+    "fuente": "RDAC 101.005"
+  },
+  {
+    "id": "q121",
+    "pregunta": "¿Cuál de estos hechos es un ACCIDENTE con aeronave no tripulada según la RDAC 101?",
+    "opciones": [
+      "Una persona sufre lesiones graves por contacto con la UA o sus partes",
+      "El dron aterriza con la batería por debajo del 10 % de carga",
+      "Se pierde la señal de video durante unos segundos en pleno vuelo",
+      "El dron se desvía varios metros por una ráfaga fuerte de viento"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005: accidente = lesiones mortales o graves (contacto con la UA o colisión con aeronave tripulada), daños sustanciales por colisión con otra aeronave, o daños significativos a propiedades de terceros.",
+    "importa": "Determina si reportas como accidente o incidente (ambos en 24 h por NSSP).",
+    "fuente": "RDAC 101.005; 101.045"
+  },
+  {
+    "id": "q122",
+    "pregunta": "Una cultura de seguridad 'justa' (just culture) promueve:",
+    "opciones": [
+      "No castigar los errores honestos; sancionar solo la negligencia grave o la violación deliberada",
+      "Sancionar todos los errores reportados, incluso los honestos, para que no se repitan",
+      "Ocultar los incidentes menores para proteger la imagen de los pilotos",
+      "Que solo el jefe de pilotos reporte, para evitar reportes innecesarios"
+    ],
+    "correcta": 0,
+    "explicacion": "Sin reportes no hay datos para gestionar riesgos.",
+    "fuente": "SMS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q172",
+    "pregunta": "El proceso de gestión de riesgos sigue el orden:",
+    "opciones": [
+      "Identificar peligros, evaluar el riesgo, mitigar y vigilar la eficacia",
+      "Mitigar, identificar peligros, evaluar y archivar",
+      "Evaluar el riesgo, volar, identificar peligros y reportarlos a la DGAC",
+      "Volar, reportar el incidente, evaluar y mitigar"
+    ],
+    "correcta": 0,
+    "explicacion": "Es el núcleo del componente de gestión de riesgos del SMS.",
+    "fuente": "SMS – OACI Anexo 19",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q173",
+    "pregunta": "Si un riesgo se evalúa como 'inaceptable' en la matriz:",
+    "opciones": [
+      "No se opera hasta reducirlo a un nivel tolerable o aceptable",
+      "Se vuela con más cuidado y con un observador adicional",
+      "Se contrata un seguro mayor y se realiza la operación",
+      "Se realiza la operación y se reporta después a la DGAC"
+    ],
+    "correcta": 0,
+    "explicacion": "Inaceptable significa que la operación no se ejecuta tal como está planteada.",
+    "fuente": "SMS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q174",
+    "pregunta": "En categoría específica, ¿quién realiza el análisis de riesgos de cada operación?",
+    "opciones": [
+      "El operador UAS, según el tipo de operación y las condiciones",
+      "La DGAC, para cada uno de los vuelos que se van a realizar",
+      "El fabricante, en el manual de operación de cada modelo",
+      "El municipio del cantón donde se realiza el vuelo urbano"
+    ],
+    "correcta": 0,
+    "explicacion": "101.410(a)(8) lo exige al operador UAS. La DGAC lo evalúa en autorizaciones especiales (101.705).",
+    "fuente": "RDAC 101.410(a)(8)"
+  },
+  {
+    "id": "q175",
+    "pregunta": "Un reporte voluntario de un casi-accidente sirve para:",
+    "opciones": [
+      "Identificar peligros antes de que causen un accidente y aprender de ellos",
+      "Identificar al piloto responsable para sancionarlo",
+      "Justificar ante la aseguradora el cobro del seguro de responsabilidad civil",
+      "Cumplir un trámite que no tiene efectos prácticos"
+    ],
+    "correcta": 0,
+    "explicacion": "Los casi-accidentes muestran agujeros en las defensas sin que haya daño. En una cultura justa se reportan sin temor a sanción por errores honestos.",
+    "fuente": "SMS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n240",
+    "pregunta": "Según el Anexo 19, la 'seguridad operacional' es:",
+    "opciones": [
+      "Riesgos reducidos y controlados hasta un nivel aceptable",
+      "La ausencia total de accidentes e incidentes en la aviación",
+      "La protección contra actos de terrorismo",
+      "El cumplimiento de los horarios de vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "El riesgo cero no existe: se busca mantenerlo controlado y aceptable.",
+    "importa": "Safety (seguridad operacional) no es lo mismo que security (protección contra actos ilícitos).",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n241",
+    "pregunta": "El SMS se organiza en cuatro componentes y:",
+    "opciones": [
+      "Doce elementos",
+      "Cuatro elementos",
+      "Diez elementos",
+      "Veinte elementos"
+    ],
+    "correcta": 0,
+    "explicacion": "Política y objetivos (5 elementos), gestión de riesgos (2), aseguramiento (3) y promoción (2): 12 en total.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n242",
+    "pregunta": "¿Cuál de estos es un elemento del componente 'Gestión de riesgos de seguridad operacional'?",
+    "opciones": [
+      "Identificación de peligros",
+      "Instrucción y educación",
+      "Compromiso de la dirección",
+      "Comunicación de la seguridad operacional"
+    ],
+    "correcta": 0,
+    "explicacion": "Gestión de riesgos = identificación de peligros + evaluación y mitigación de riesgos. Instrucción y comunicación son 'promoción'; el compromiso de la dirección es 'política y objetivos'.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n243",
+    "pregunta": "La 'gestión del cambio' pertenece al componente:",
+    "opciones": [
+      "Aseguramiento de la seguridad operacional",
+      "Promoción de la seguridad operacional",
+      "Política y objetivos",
+      "Gestión de riesgos"
+    ],
+    "correcta": 0,
+    "explicacion": "Aseguramiento: observación y medición del rendimiento, gestión del cambio y mejora continua del SMS.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n244",
+    "pregunta": "La instrucción y educación y la comunicación de la seguridad operacional forman el componente:",
+    "opciones": [
+      "Promoción de la seguridad operacional",
+      "Aseguramiento de la seguridad operacional",
+      "Gestión de riesgos",
+      "Política y objetivos"
+    ],
+    "correcta": 0,
+    "explicacion": "La promoción crea cultura: que todos sepan, entiendan y reporten.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n245",
+    "pregunta": "En la matriz de riesgos de la OACI, la gravedad 'A' corresponde a:",
+    "opciones": [
+      "Catastrófico",
+      "Insignificante",
+      "Leve",
+      "Grave"
+    ],
+    "correcta": 0,
+    "explicacion": "Gravedad: A catastrófico, B peligroso, C grave, D leve, E insignificante. Probabilidad: 5 frecuente, 4 ocasional, 3 remoto, 2 improbable, 1 sumamente improbable.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n246",
+    "pregunta": "Un riesgo evaluado como '5A' (frecuente y catastrófico) es:",
+    "opciones": [
+      "Intolerable: no se opera hasta mitigarlo",
+      "Aceptable: se opera sin medidas adicionales",
+      "Tolerable sin medidas adicionales",
+      "Insignificante: no requiere evaluación"
+    ],
+    "correcta": 0,
+    "explicacion": "Zona roja de la matriz: hay que eliminarlo o reducirlo antes de realizar la operación.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n247",
+    "pregunta": "Un riesgo evaluado como '1E' (sumamente improbable e insignificante) es:",
+    "opciones": [
+      "Aceptable",
+      "Intolerable",
+      "Grave",
+      "Catastrófico"
+    ],
+    "correcta": 0,
+    "explicacion": "Zona verde: se acepta tal cual, aunque se sigue vigilando.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n248",
+    "pregunta": "En el modelo de Reason, las 'condiciones latentes' son:",
+    "opciones": [
+      "Fallas del sistema presentes desde antes: organización, diseño, procedimientos",
+      "Errores del piloto cometidos en el momento mismo del accidente",
+      "Fenómenos meteorológicos imprevistos que aparecen durante el vuelo",
+      "Fallas mecánicas aleatorias de las que no se conoce la causa"
+    ],
+    "correcta": 0,
+    "explicacion": "Las fallas activas, en cambio, son los actos inseguros del personal de primera línea, con efecto inmediato.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n249",
+    "pregunta": "Una cultura de reporte eficaz se apoya en:",
+    "opciones": [
+      "Reportes confidenciales y no castigar los errores honestos",
+      "Sancionar cada error informado para dar ejemplo a los demás",
+      "Reportar únicamente los accidentes que causan daños",
+      "Ocultar los incidentes para no dañar la imagen del operador"
+    ],
+    "correcta": 0,
+    "explicacion": "Lo que no se reporta no se puede corregir. La cultura justa distingue el error honesto de la negligencia grave o la violación deliberada.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n250",
+    "pregunta": "Un indicador de rendimiento en materia de seguridad operacional (SPI) es:",
+    "opciones": [
+      "Un dato medible, como incidentes por cada 1 000 vuelos",
+      "Un premio anual al piloto que tiene menos incidentes",
+      "Una multa que impone la autoridad aeronáutica civil",
+      "Un tipo de NOTAM que avisa sobre riesgos operacionales"
+    ],
+    "correcta": 0,
+    "explicacion": "Los SPI se comparan con metas (SPT) para saber si la seguridad mejora o empeora.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n251",
+    "pregunta": "La estrategia de mitigación que elimina la exposición al peligro (no realizar la operación o cambiar de lugar) se llama:",
+    "opciones": [
+      "Evitación",
+      "Reducción",
+      "Segregación",
+      "Aceptación"
+    ],
+    "correcta": 0,
+    "explicacion": "Evitación: no exponerse. Reducción: bajar la frecuencia o la gravedad. Segregación: aislar o separar los efectos, por ejemplo acordonando un área.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n252",
+    "pregunta": "Acordonar la zona de despegue y aterrizaje para mantener alejado al público es una mitigación de:",
+    "opciones": [
+      "Segregación de la exposición",
+      "Evitación",
+      "Aceptación del riesgo",
+      "Transferencia del riesgo"
+    ],
+    "correcta": 0,
+    "explicacion": "Separa a las personas del peligro sin dejar de realizar la operación.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n253",
+    "pregunta": "El plan de respuesta ante emergencias de un operador UAS sirve para:",
+    "opciones": [
+      "Saber de antemano qué hacer y a quién avisar ante un accidente",
+      "Programar el mantenimiento preventivo de los drones",
+      "Calcular la nómina del personal de la operación",
+      "Definir la imagen corporativa del operador ante sus clientes"
+    ],
+    "correcta": 0,
+    "explicacion": "Es un elemento del componente 'política y objetivos'. Incluye, por ejemplo, el reporte a la DGAC en 24 horas.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS); RDAC 101.045",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n254",
+    "pregunta": "El Programa Estatal de Seguridad Operacional (SSP) es responsabilidad de:",
+    "opciones": [
+      "El Estado; en Ecuador, a través de la DGAC",
+      "Cada piloto de dron con autorización",
+      "Los fabricantes de drones del mercado",
+      "La OACI, directamente en cada país"
+    ],
+    "correcta": 0,
+    "explicacion": "El Estado gestiona la seguridad operacional con su SSP; los proveedores de servicios y operadores aplican su propio SMS.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n255",
+    "pregunta": "En una operación con drones, ¿cuál de estos es un PELIGRO?",
+    "opciones": [
+      "Un cable de alta tensión cerca de la zona de vuelo",
+      "La probabilidad de chocar contra el cable",
+      "El seguro de responsabilidad civil del operador",
+      "La matriz de riesgos de la operación"
+    ],
+    "correcta": 0,
+    "explicacion": "El peligro es la condición u objeto (el cable). El riesgo es la probabilidad y la gravedad de sus consecuencias (chocar y caer).",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n256",
+    "pregunta": "La 'deriva práctica' (practical drift) describe:",
+    "opciones": [
+      "El trabajo real se aleja poco a poco de los procedimientos",
+      "El desvío lateral del dron por efecto del viento cruzado",
+      "La pérdida gradual de la señal GNSS durante el vuelo",
+      "El desplazamiento estacional de la ZCIT sobre el país"
+    ],
+    "correcta": 0,
+    "explicacion": "Atajos que 'siempre funcionaron' se vuelven costumbre hasta que un día no funcionan. El aseguramiento de la seguridad busca detectarlos.",
+    "fuente": "OACI, Anexo 19 y Doc 9859 (SMS)",
+    "fueraDeNorma": true
+  }
+]

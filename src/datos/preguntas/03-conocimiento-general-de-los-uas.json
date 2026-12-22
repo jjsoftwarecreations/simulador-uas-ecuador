@@ -1,0 +1,592 @@
+[
+  {
+    "id": "q57",
+    "pregunta": "Un UAS (Sistema de Aeronave No Tripulada) comprende:",
+    "opciones": [
+      "La aeronave y sus elementos asociados: estación de control, enlace C2, etc.",
+      "Solo la aeronave, sin la estación de control ni el enlace",
+      "Solo el control remoto y la aplicación de vuelo instalada en el celular",
+      "El piloto, el observador visual y la aeronave en vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005: UA = la aeronave; UAS = aeronave + elementos conexos. RPA es una UA pilotada desde una estación remota; RPAS incluye RPA, estación(es), enlaces C2 y otros componentes.",
+    "importa": "Distinguir UA, UAS, RPA y RPAS es pregunta de definiciones casi segura.",
+    "fuente": "RDAC 101.005"
+  },
+  {
+    "id": "q58",
+    "pregunta": "El enlace C2 es:",
+    "opciones": [
+      "El enlace de datos entre la aeronave y la estación para dirigir el vuelo",
+      "El cable de carga que conecta la batería del dron con su cargador rápido",
+      "Un tipo de batería de dos celdas conectadas en serie",
+      "La licencia del piloto a distancia para la categoría 2"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005. En específica, la DGAC valida el C2, sus limitaciones y el procedimiento ante pérdida de enlace (101.420).",
+    "importa": "Si pierdes C2, el dron ejecuta su 'failsafe' (normalmente RTH). Configúralo antes de despegar.",
+    "fuente": "RDAC 101.005; 101.420"
+  },
+  {
+    "id": "q62",
+    "pregunta": "En un radiocontrol en 'Modo 2', el stick izquierdo controla:",
+    "opciones": [
+      "Potencia (altura) y guiñada (giro)",
+      "Cabeceo (adelante) y alabeo (lados)",
+      "Potencia (altura) y alabeo (lados)",
+      "Cabeceo (adelante) y guiñada (giro)"
+    ],
+    "correcta": 0,
+    "explicacion": "Modo 2 (el más común): izquierdo = potencia (subir/bajar) y guiñada; derecho = cabeceo (adelante/atrás) y alabeo (izquierda/derecha).",
+    "fuente": "Operación de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q67",
+    "pregunta": "MTOW (masa máxima de despegue) incluye:",
+    "opciones": [
+      "La masa máxima del fabricante, incluida la carga útil y la batería",
+      "Solo la masa del chasis, sin batería, hélices ni carga",
+      "Solo la masa de la batería más la de la carga útil",
+      "La masa del dron vacío más la del control remoto y la maleta de transporte"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005. En la específica cuenta todo lo que esté a bordo o conectado al momento del despegue.",
+    "importa": "Accesorios (protectores, luces, paracaídas) suman al MTOW y pueden cambiar tu categoría o la obligación de registro.",
+    "fuente": "RDAC 101.005"
+  },
+  {
+    "id": "q68",
+    "pregunta": "Voltaje nominal y de carga completa de una celda LiPo:",
+    "opciones": [
+      "3,7 V nominal / 4,2 V cargada",
+      "1,5 V nominal / 2,0 V cargada",
+      "5,0 V nominal / 6,0 V cargada",
+      "3,2 V nominal / 3,6 V cargada"
+    ],
+    "correcta": 0,
+    "explicacion": "No se debe descargar por debajo de ~3,0–3,3 V por celda; para almacenar se deja en ~3,8 V (≈ 50–60 %).",
+    "importa": "Baterías mal almacenadas se hinchan y pueden incendiarse.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q69",
+    "pregunta": "Una batería LiPo hinchada debe:",
+    "opciones": [
+      "Retirarla de servicio y desecharla de forma segura",
+      "Usarla solo en vuelos cortos y cerca del piloto",
+      "Cargarla rápido para que recupere su forma",
+      "Guardarla en el congelador para desinflarla"
+    ],
+    "correcta": 0,
+    "explicacion": "La hinchazón indica gases por degradación interna; riesgo de fallo en vuelo o incendio.",
+    "importa": "Parte de la inspección prevuelo que te exige 101.115(a)(9).",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q70",
+    "pregunta": "El frío afecta a las baterías porque:",
+    "opciones": [
+      "Reduce su capacidad y la tensión entregada; conviene precalentarlas",
+      "Aumenta su capacidad, por eso las baterías rinden más en la sierra fría",
+      "No las afecta mientras estén completamente cargadas",
+      "Las vuelve más pesadas por la condensación interna"
+    ],
+    "correcta": 0,
+    "explicacion": "La resistencia interna sube a baja temperatura y el voltaje cae bajo carga.",
+    "importa": "Páramo o vuelos de madrugada en la Sierra: la batería 'se acaba' antes de lo que muestra la app.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q71",
+    "pregunta": "¿Dónde NO debes calibrar la brújula del dron?",
+    "opciones": [
+      "Cerca de metales: vehículos, varillas de hormigón o líneas eléctricas",
+      "En un campo abierto y plano, lejos de construcciones y de vehículos",
+      "En el césped de un parque, sin objetos metálicos cerca",
+      "En la arena de una playa, lejos de autos y estructuras"
+    ],
+    "correcta": 0,
+    "explicacion": "El magnetómetro se perturba con hierro y campos magnéticos; una mala calibración provoca vuelos en 'círculos' (toilet bowl) o deriva.",
+    "importa": "En una embarcación de acero la brújula también se altera.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q72",
+    "pregunta": "¿Qué hace la IMU?",
+    "opciones": [
+      "Mide aceleraciones y giros para estabilizar la aeronave",
+      "Transmite el video de la cámara al control remoto",
+      "Guarda las fotos, los videos y los registros de vuelo",
+      "Controla los motores del gimbal según el piloto"
+    ],
+    "correcta": 0,
+    "explicacion": "Junto con GNSS (posición), barómetro (altura) y magnetómetro (rumbo) alimenta al controlador de vuelo/piloto automático.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q73",
+    "pregunta": "Si el dron pierde señal GNSS y entra en modo ATTI:",
+    "opciones": [
+      "Mantiene la altura pero deriva con el viento: corrige a mano",
+      "Se queda fijo en su posición gracias al barómetro",
+      "Aterriza automáticamente en el lugar donde está",
+      "Sube a la altura RTH configurada y regresa al punto de origen"
+    ],
+    "correcta": 0,
+    "explicacion": "Sin GNSS no hay retención de posición. Ocurre bajo puentes, cerca de edificios o por interferencia.",
+    "importa": "Practica vuelo en ATTI en zona segura: es la habilidad que te salva cuando falla el GPS.",
+    "fuente": "Operación de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q74",
+    "pregunta": "La altura de 'Return to Home' (RTH) debe configurarse:",
+    "opciones": [
+      "Por encima del obstáculo más alto de la zona y sin superar 122 m AGL",
+      "A 10 m, para que el regreso sea más rápido y seguro",
+      "A 200 m, para evitar cualquier obstáculo posible",
+      "No hace falta: el dron calcula por sí solo la altura de regreso adecuada"
+    ],
+    "correcta": 0,
+    "explicacion": "El RTH vuelve en línea recta; si la altura es menor que un edificio o árbol, choca. Y verifica que el punto 'home' se haya grabado antes de despegar.",
+    "fuente": "Operación de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q75",
+    "pregunta": "Las frecuencias más comunes de enlace de control/video en drones comerciales son:",
+    "opciones": [
+      "2,4 GHz y 5,8 GHz",
+      "88–108 MHz (FM)",
+      "118–137 MHz (banda aérea)",
+      "1 090 MHz (ADS-B)"
+    ],
+    "correcta": 0,
+    "explicacion": "2,4 y 5,8 GHz se comparten con Wi-Fi y otros equipos: en ciudad hay más interferencia y menos alcance. 118–137 MHz es la banda aeronáutica VHF; 1 090 MHz es la de transpondedor/ADS-B.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q145",
+    "pregunta": "En categoría específica, ¿qué sistemas deben estar presentes y operativos en la UA según 101.415?",
+    "opciones": [
+      "Enlace C2, piloto automático y navegación satelital",
+      "Cámara térmica, luces de posición y paracaídas",
+      "Paracaídas, bolsa de aire y luces estroboscópicas",
+      "Transpondedor, radiobaliza (ELT) y ADS-B Out"
+    ],
+    "correcta": 0,
+    "explicacion": "101.415(a)(4): C2 conforme a 101.420, piloto automático, navegación satelital y sistema de lanzamiento o recuperación si lo requiere. Para vuelo nocturno, además, luces que la hagan claramente visible.",
+    "importa": "Un dron sin GPS ni piloto automático no sirve para operaciones de categoría específica.",
+    "fuente": "RDAC 101.415(a)(4)"
+  },
+  {
+    "id": "q146",
+    "pregunta": "Si el enlace C2 de tu dron usa la red de telefonía celular, ante la DGAC debes contar con:",
+    "opciones": [
+      "Un mapa que respalde la cobertura en el área y durante la operación",
+      "Un plan de datos ilimitado contratado a nombre del operador",
+      "Un permiso de la autoridad de telecomunicaciones (ARCOTEL)",
+      "Nada adicional, si el operador ya tiene un UOC vigente"
+    ],
+    "correcta": 0,
+    "explicacion": "101.420(a)(2): con un proveedor de telefonía celular, un mapa que soporte la cobertura del enlace en el área y durante el tiempo de la operación. Además se describe el C2 y el procedimiento ante su pérdida.",
+    "fuente": "RDAC 101.420(a)(2)"
+  },
+  {
+    "id": "q147",
+    "pregunta": "En categoría específica, una modificación que afecte las características de vuelo de la UA (por ejemplo, un soporte de carga) requiere:",
+    "opciones": [
+      "Que la apruebe expresamente el fabricante",
+      "Nada, si no aumenta el MTOW",
+      "Un aviso por escrito al municipio",
+      "Volver a registrar el dron como nuevo"
+    ],
+    "correcta": 0,
+    "explicacion": "101.415(a)(2): toda modificación que afecte las capacidades o características de vuelo u operación debe estar aprobada expresamente por el fabricante.",
+    "fuente": "RDAC 101.415(a)(2)"
+  },
+  {
+    "id": "q148",
+    "pregunta": "Según la RDAC 101, una geobarrera es:",
+    "opciones": [
+      "Un límite virtual de un área o volumen geográfico, definido por software",
+      "Un protector de hélices para volar en espacios interiores",
+      "Una antena de largo alcance para el control remoto del dron",
+      "Un permiso de vuelo temporal para operar en zonas restringidas"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005: límite virtual para un volumen o área geográfica definida, de cualquier tamaño o forma. En categoría abierta la UA debe tener activa la función de geobarrera (101.305(e)).",
+    "fuente": "RDAC 101.005; 101.305(e)"
+  },
+  {
+    "id": "q149",
+    "pregunta": "La capacidad DAA (Detect and Avoid, detectar y evitar) consiste en:",
+    "opciones": [
+      "Detectar tránsito en conflicto u otros peligros y tomar medidas",
+      "Desactivar el GPS al entrar en una zona restringida o prohibida",
+      "Detectar la batería baja y regresar al punto de origen",
+      "Aterrizar automáticamente al perder la señal del control"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005 define DAA así. En operaciones BVLOS con UOC puede exigirse tecnología DAA a bordo o en tierra (101.210(a)(5)).",
+    "fuente": "RDAC 101.005; 101.210(a)(5)"
+  },
+  {
+    "id": "q151",
+    "pregunta": "Según la RDAC 101, un enjambre es:",
+    "opciones": [
+      "Varias UA que vuelan sincronizadas como un solo cuerpo, con un único sistema de control",
+      "Varios pilotos que vuelan sus drones en el mismo lugar y a la misma hora",
+      "Un dron con más de cuatro hélices, como un hexacóptero u octocóptero",
+      "Una zona de vuelo compartida por varios operadores que tienen UOC vigente"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005 lo define así. El vuelo en enjambre es categoría específica (101.405(a)(7)) y está prohibido en abierta (101.310(a)(7)).",
+    "fuente": "RDAC 101.005; 101.310(a)(7)"
+  },
+  {
+    "id": "n027",
+    "pregunta": "¿Qué componente regula la velocidad de cada motor según las órdenes de la controladora de vuelo?",
+    "opciones": [
+      "El variador electrónico de velocidad (ESC)",
+      "El estabilizador de la cámara (gimbal)",
+      "El receptor de navegación (GNSS)",
+      "El sensor de rumbo (magnetómetro)"
+    ],
+    "correcta": 0,
+    "explicacion": "El ESC (Electronic Speed Controller) recibe la orden de la controladora y entrega a cada motor sin escobillas la potencia necesaria.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n028",
+    "pregunta": "La controladora de vuelo de un dron es:",
+    "opciones": [
+      "El computador de a bordo que usa los sensores para estabilizar y dirigir el dron",
+      "El control remoto que el piloto sostiene en sus manos durante el vuelo",
+      "El módulo que gestiona la carga y el balance de las celdas de la batería",
+      "El estabilizador de tres ejes que mueve y nivela la cámara"
+    ],
+    "correcta": 0,
+    "explicacion": "Integra la IMU, el barómetro, la brújula y el GNSS, y calcula cientos de veces por segundo cuánto debe girar cada motor.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n029",
+    "pregunta": "En un motor sin escobillas (brushless), el valor 'KV' indica:",
+    "opciones": [
+      "Las rpm por cada voltio aplicado, sin carga",
+      "Los kilovatios de potencia máxima del motor",
+      "El peso máximo en kilos que puede levantar",
+      "La temperatura máxima de trabajo en grados"
+    ],
+    "correcta": 0,
+    "explicacion": "Un motor de 900 KV gira unas 900 rpm por voltio sin carga. KV bajo: más par, para hélices grandes. KV alto: más rpm, para hélices pequeñas.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n030",
+    "pregunta": "¿Qué sensor usa principalmente el dron para mantener la altura?",
+    "opciones": [
+      "El barómetro, apoyado cerca del suelo por sensores ópticos",
+      "El magnetómetro, que mide el campo terrestre",
+      "El variador (ESC), que regula cada motor",
+      "El giroscopio del gimbal, que mide la inclinación"
+    ],
+    "correcta": 0,
+    "explicacion": "El barómetro mide la presión y estima la altura relativa al despegue. Cerca del suelo, muchos drones usan además sensores de visión o ultrasonido.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n031",
+    "pregunta": "El magnetómetro (brújula) del dron sirve para:",
+    "opciones": [
+      "Conocer el rumbo: hacia dónde apunta la nariz",
+      "Medir la altura sobre el terreno en cada momento",
+      "Medir la carga restante de la batería",
+      "Transmitir el video de la cámara al control"
+    ],
+    "correcta": 0,
+    "explicacion": "Da la orientación respecto al norte magnético. Si se altera por metales o interferencias, el dron puede derivar o describir círculos crecientes al mantener la posición.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n032",
+    "pregunta": "¿Cuántos satélites necesita como mínimo un receptor GNSS para calcular una posición en tres dimensiones?",
+    "opciones": [
+      "4",
+      "2",
+      "3",
+      "12"
+    ],
+    "correcta": 0,
+    "explicacion": "Con 4 satélites se resuelven latitud, longitud, altura y el error del reloj del receptor. En la práctica, los drones esperan bastantes más antes de fijar un punto de origen confiable.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n033",
+    "pregunta": "¿Cuál de estos NO es un sistema global de navegación por satélite (GNSS)?",
+    "opciones": [
+      "ADS-B",
+      "GPS",
+      "GLONASS",
+      "Galileo"
+    ],
+    "correcta": 0,
+    "explicacion": "GPS (EE. UU.), GLONASS (Rusia), Galileo (Unión Europea) y BeiDou (China) son GNSS. ADS-B es un sistema de vigilancia por el que las aeronaves transmiten su posición; en Ecuador está prohibido emitir ADS-B Out desde una UA.",
+    "fuente": "Conocimiento general de UAS; RDAC 101.220",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n034",
+    "pregunta": "Una batería LiPo marcada '4S 5000 mAh' tiene un voltaje nominal de:",
+    "opciones": [
+      "14,8 V",
+      "3,7 V",
+      "16,8 V",
+      "5 V"
+    ],
+    "correcta": 0,
+    "explicacion": "4S significa 4 celdas en serie: 4 × 3,7 V = 14,8 V nominal. Totalmente cargada (4,2 V por celda) marca 16,8 V.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n035",
+    "pregunta": "¿Cuánta energía almacena aproximadamente esa batería (4S, 5000 mAh)?",
+    "opciones": [
+      "74 Wh",
+      "5 Wh",
+      "18,5 Wh",
+      "740 Wh"
+    ],
+    "correcta": 0,
+    "explicacion": "Wh = V × Ah = 14,8 V × 5 Ah = 74 Wh. Es el dato que piden las aerolíneas para transportar baterías de litio.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n036",
+    "pregunta": "Para llevar baterías LiPo de repuesto en un vuelo comercial, la regla general de IATA es:",
+    "opciones": [
+      "En cabina, terminales protegidos; 100–160 Wh con aprobación; más de 160 Wh, prohibidas",
+      "En la maleta facturada, sin límite de energía, bien envueltas en ropa",
+      "Solo totalmente descargadas, en la bodega y dentro de una bolsa ignífuga",
+      "Prohibidas en cualquier cantidad, tanto en cabina como en la bodega"
+    ],
+    "correcta": 0,
+    "explicacion": "Las baterías de litio sueltas viajan en cabina para poder actuar si se incendian. Hasta 100 Wh se aceptan; entre 100 y 160 Wh requieren aprobación de la aerolínea (máximo dos de repuesto); por encima de 160 Wh no se aceptan en aviones de pasajeros.",
+    "importa": "Útil si viajas en avión con tu dron.",
+    "fuente": "IATA, reglamentación de mercancías peligrosas (baterías de litio)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n037",
+    "pregunta": "La especificación 'C' de una batería LiPo indica:",
+    "opciones": [
+      "La corriente máxima que entrega, como múltiplo de su capacidad",
+      "La temperatura máxima, en grados Celsius, a la que se puede cargar",
+      "El número de celdas conectadas en serie",
+      "La cantidad de ciclos de carga garantizados"
+    ],
+    "correcta": 0,
+    "explicacion": "Una batería de 5 Ah y 20C puede entregar unos 100 A continuos (5 × 20). Exigirle más la calienta y la degrada.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n038",
+    "pregunta": "¿Cuál es una práctica correcta al cargar baterías LiPo?",
+    "opciones": [
+      "Con su cargador, vigilada, sobre superficie no inflamable y a temperatura ambiente",
+      "Recién aterrizado el dron, todavía caliente, para ganar tiempo",
+      "Toda la noche dentro del auto cerrado, para tenerla lista y cargada al amanecer",
+      "Con cualquier cargador USB de celular, aunque tarde más"
+    ],
+    "correcta": 0,
+    "explicacion": "Una LiPo sobrecargada, dañada o cargada caliente puede entrar en fuga térmica: un incendio muy difícil de apagar.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n039",
+    "pregunta": "Si vas a guardar baterías LiPo varias semanas, conviene dejarlas:",
+    "opciones": [
+      "Al voltaje de almacenamiento, unos 3,8 V por celda",
+      "Cargadas al 100 %, listas para el próximo vuelo",
+      "Completamente descargadas, para evitar incendios",
+      "Dentro del congelador, para frenar el desgaste"
+    ],
+    "correcta": 0,
+    "explicacion": "Guardarlas llenas o vacías acelera su deterioro. Muchas baterías 'inteligentes' se descargan solas hasta el nivel de almacenamiento.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n040",
+    "pregunta": "Sobre las hélices de un cuadricóptero, es correcto que:",
+    "opciones": [
+      "Dos giran en sentido horario y dos en antihorario; mal montadas, el dron vuelca",
+      "Todas giran en el mismo sentido para dar más empuje",
+      "Cualquier hélice sirve en cualquier motor siempre que tenga el mismo tamaño y paso",
+      "Su sentido solo influye en la velocidad, no en la estabilidad"
+    ],
+    "correcta": 0,
+    "explicacion": "Los pares contrarrotantes anulan el par de giro. Una hélice en el motor equivocado empuja hacia abajo o desequilibra el empuje y voltea el dron.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n041",
+    "pregunta": "Una hélice con una pequeña fisura o despostillada:",
+    "opciones": [
+      "Se reemplaza antes de volar: puede romperse y causar la caída",
+      "Sirve si el daño mide menos de 1 cm y no vibra",
+      "Se repara con cinta adhesiva y se vuela con cuidado",
+      "No influye en el vuelo si se usa en un motor trasero"
+    ],
+    "correcta": 0,
+    "explicacion": "A miles de revoluciones, un daño pequeño produce vibraciones que perturban la IMU y la cámara, y puede acabar en la rotura en vuelo.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n042",
+    "pregunta": "El gimbal de un dron sirve para:",
+    "opciones": [
+      "Estabilizar la cámara compensando los movimientos del dron",
+      "Medir la velocidad y la dirección del viento en la altura de vuelo",
+      "Refrigerar la batería durante vuelos largos",
+      "Amplificar la señal de radio del control"
+    ],
+    "correcta": 0,
+    "explicacion": "Con motores y sensores propios mantiene la cámara nivelada aunque el dron se incline o vibre.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n043",
+    "pregunta": "Frente a la banda de 2,4 GHz, la de 5,8 GHz en el enlace de un dron:",
+    "opciones": [
+      "Transmite más datos, pero tiene menos alcance y atraviesa peor los obstáculos",
+      "Tiene más alcance y atraviesa mejor las paredes, los árboles y el relieve",
+      "Es la única banda que permite la DGAC para drones",
+      "Nunca sufre interferencias porque nadie más la usa"
+    ],
+    "correcta": 0,
+    "explicacion": "A mayor frecuencia, más ancho de banda pero más atenuación. 2,4 GHz llega más lejos y penetra mejor; 5,8 GHz suele estar menos saturada en la ciudad.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n044",
+    "pregunta": "¿Qué reduce más el alcance real del enlace C2?",
+    "opciones": [
+      "Obstáculos entre el control y el dron, e interferencias",
+      "Volar de día, por la radiación solar que satura las antenas",
+      "Usar hélices nuevas, por sus vibraciones",
+      "Llevar el control con la batería al 100 %"
+    ],
+    "correcta": 0,
+    "explicacion": "El enlace necesita 'línea de vista' de radio. Hay que orientar las antenas del control hacia el dron y evitar que algo se interponga.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n045",
+    "pregunta": "El modo 'sin cabeza' (headless) hace que:",
+    "opciones": [
+      "Los mandos responden según la posición del piloto, no según la nariz",
+      "La brújula se apaga para ahorrar batería en vuelo",
+      "Se desactivan los sensores de obstáculos delanteros y laterales del dron",
+      "El dron regresa solo hacia el punto de origen"
+    ],
+    "correcta": 0,
+    "explicacion": "Ayuda cuando no se distingue hacia dónde apunta la nariz, pero puede confundir si el piloto se mueve o la orientación se pierde. Lo seguro es dominar el vuelo normal.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n046",
+    "pregunta": "La telemetría de un UAS es:",
+    "opciones": [
+      "Los datos de vuelo que el dron envía al piloto (altura, batería, posición…)",
+      "El video en directo que la cámara transmite al control remoto",
+      "El plan de vuelo programado para una misión autónoma del dron",
+      "El número de registro y el código QR que la DGAC asigna al dron"
+    ],
+    "correcta": 0,
+    "explicacion": "Permite al piloto vigilar el estado del vuelo en tiempo real y queda grabada en los registros de vuelo.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n047",
+    "pregunta": "Un índice Kp alto (tormenta geomagnética, Kp 5 o más) puede afectar al dron porque:",
+    "opciones": [
+      "Degrada la precisión del GNSS y puede alterar la brújula",
+      "Recalienta los motores por la radiación solar",
+      "Aumenta el viento en superficie y las ráfagas",
+      "Descarga la batería más rápido por el campo eléctrico"
+    ],
+    "correcta": 0,
+    "explicacion": "El Kp mide la actividad geomagnética de 0 a 9. Desde Kp 5 hay tormenta geomagnética: la ionosfera perturbada degrada las señales satelitales y el campo magnético fluctúa.",
+    "importa": "Aparece en bancos de preguntas de la región. Con Kp 4 ya conviene precaución; las apps de planificación lo muestran.",
+    "fuente": "NOAA, escala de tormentas geomagnéticas",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n048",
+    "pregunta": "Antes de despegar, el punto de origen (home point):",
+    "opciones": [
+      "Debe registrarse con buena señal GNSS y comprobarse en la app",
+      "Se fija automáticamente después de despegar, al alcanzar los 10 m",
+      "Coincide siempre con el domicilio registrado del piloto",
+      "Solo hace falta revisarlo en los vuelos nocturnos o BVLOS"
+    ],
+    "correcta": 0,
+    "explicacion": "Si el punto de origen se registra mal, el RTH llevará el dron a un lugar equivocado.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n049",
+    "pregunta": "¿Qué tipo de UAS despega en vertical y luego vuela como un avión?",
+    "opciones": [
+      "Un VTOL híbrido: ala fija con rotores de despegue vertical",
+      "Un cuadricóptero convencional con hélices grandes",
+      "Un globo cautivo con motores de empuje horizontal",
+      "Un ala fija lanzada a mano o con catapulta"
+    ],
+    "correcta": 0,
+    "explicacion": "Combina la ventaja del multirrotor (no necesita pista) con la autonomía del ala fija en crucero.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n050",
+    "pregunta": "Después de actualizar el firmware del dron conviene:",
+    "opciones": [
+      "Revisar la configuración (RTH, límites, failsafe) y probar en un lugar seguro",
+      "Volar de inmediato la misión más compleja para probar a fondo la actualización",
+      "Nada: una actualización nunca cambia los parámetros guardados",
+      "Descargar la batería por completo para calibrarla de nuevo"
+    ],
+    "correcta": 0,
+    "explicacion": "Las actualizaciones pueden restablecer o cambiar parámetros. Un vuelo corto de comprobación evita sorpresas.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  }
+]

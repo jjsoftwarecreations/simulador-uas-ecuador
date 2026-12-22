@@ -1,0 +1,505 @@
+[
+  {
+    "id": "q106",
+    "pregunta": "Según 101.120, debes abstenerte de volar si:",
+    "opciones": [
+      "Sabes o sospechas que una condición física o mental, o la fatiga, afecta la operación",
+      "Hace sol fuerte y la pantalla del control se ve con dificultad",
+      "No tienes un observador visual disponible para acompañarte en el vuelo",
+      "Llevas menos de un mes con tu autorización de piloto y pocas horas de vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "101.120. Además, la autorización no puede ejercerse mientras exista esa condición (101.635(b)).",
+    "fuente": "RDAC 101.120"
+  },
+  {
+    "id": "q107",
+    "pregunta": "La lista IMSAFE sirve para:",
+    "opciones": [
+      "Autoevaluar al piloto: enfermedad, medicación, estrés, alcohol, fatiga y emoción",
+      "Revisar el dron: hélices, motores, batería, GPS y cámara antes de volar",
+      "Elegir la batería adecuada según la temperatura y la altitud del lugar",
+      "Decodificar un METAR: viento, visibilidad, nubes y temperatura"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una lista personal de aptitud antes de volar.",
+    "importa": "Es la aplicación práctica de 101.050 y 101.120.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q108",
+    "pregunta": "El modelo SHELL analiza la interacción entre:",
+    "opciones": [
+      "Software, Hardware, Environment (entorno), Liveware (persona) y otros Liveware",
+      "Sol, Humedad, Elevación, Luz y Lluvia: las condiciones del lugar de vuelo",
+      "Seguridad, Horas de vuelo, Equipo, Licencia y Ley aplicable a la operación",
+      "Sistema, Hélices, Energía, Lanzamiento y Localización del dron en vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "El ser humano (L) está en el centro; los errores aparecen en las interfaces con procedimientos, equipo, entorno y otras personas.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q109",
+    "pregunta": "Cuando la nariz del dron apunta hacia el piloto:",
+    "opciones": [
+      "Los mandos de alabeo y cabeceo se perciben invertidos",
+      "Los mandos no cambian: el dron siempre responde igual",
+      "El dron deja de responder hasta que gire",
+      "Se activa automáticamente el regreso al punto de origen"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una causa frecuente de pérdida de orientación. Mantén la referencia visual de la nariz o usa luces/indicadores de orientación.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q110",
+    "pregunta": "La 'complacencia' es peligrosa porque:",
+    "opciones": [
+      "Lleva a omitir chequeos por exceso de confianza en la rutina o en la automatización",
+      "Aumenta la atención porque el piloto se siente tranquilo y seguro",
+      "Mejora el aprendizaje porque el piloto repite siempre la misma rutina",
+      "Solo afecta a los pilotos novatos, no a los que tienen muchas horas de vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "Forma parte de la 'docena sucia' (dirty dozen): falta de comunicación, complacencia, falta de conocimiento, distracción, falta de trabajo en equipo, fatiga, falta de recursos, presión, falta de asertividad, estrés, falta de conciencia situacional y normas peligrosas.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q111",
+    "pregunta": "Juzgar la distancia y altura del dron a simple vista es difícil porque:",
+    "opciones": [
+      "A distancia el dron se ve pequeño y se percibe mal la profundidad",
+      "El ojo humano calcula bien las distancias a cualquier escala",
+      "Las luces del dron confunden solo durante el día",
+      "No es difícil si el dron es de color blanco"
+    ],
+    "correcta": 0,
+    "explicacion": "A distancia el dron se ve pequeño y la profundidad se percibe mal: se subestiman distancias y se confunde su posición respecto a obstáculos. Por eso existen VLOS/EVLOS, el observador y los límites de distancia.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q112",
+    "pregunta": "Entre piloto y observador visual, la comunicación debe ser:",
+    "opciones": [
+      "Efectiva y estandarizada, coordinando la vigilancia del espacio aéreo y del dron",
+      "Libre e informal, para no distraer al piloto durante el vuelo",
+      "Solo por señas, porque la voz no se oye con el ruido de los motores",
+      "Opcional, si el observador tiene experiencia previa con drones"
+    ],
+    "correcta": 0,
+    "explicacion": "101.125(c): comunicación efectiva permanente; vigilar peligros de colisión y conocer siempre la posición de la UA. El piloto debe haber informado al equipo de roles, emergencias y peligros (101.115(a)(5)).",
+    "fuente": "RDAC 101.125"
+  },
+  {
+    "id": "q113",
+    "pregunta": "La presión por 'terminar la misión a toda costa' (get-there-itis) se combate con:",
+    "opciones": [
+      "Fijar antes del vuelo los mínimos para suspender y respetarlos",
+      "Volar más rápido para terminar antes de que el tiempo empeore",
+      "Subir más alto para tener margen frente a los obstáculos",
+      "Dejar de escuchar al observador para concentrarse en la tarea"
+    ],
+    "correcta": 0,
+    "explicacion": "Decidir los límites en tierra, sin presión, evita decisiones malas en el aire.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q168",
+    "pregunta": "La conciencia situacional es:",
+    "opciones": [
+      "Percibir lo que ocurre, entender qué significa y anticipar qué pasará",
+      "Saber usar todas las funciones y menús de la aplicación del dron",
+      "Conocer de memoria todos los artículos y apéndices de la RDAC 101",
+      "Tener muy buena vista para seguir el dron a gran distancia"
+    ],
+    "correcta": 0,
+    "explicacion": "Tiene tres niveles: percibir, comprender y proyectar. Perderla es una causa frecuente de accidentes.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q169",
+    "pregunta": "Volar varias horas al sol en la playa sin hidratarte puede causar:",
+    "opciones": [
+      "Deshidratación y fatiga que deterioran la atención y el juicio",
+      "Mejor concentración por el aumento de adrenalina",
+      "Mejor visión gracias a la luz intensa del sol",
+      "Nada relevante si el vuelo dura menos de una hora y llevas gorra"
+    ],
+    "correcta": 0,
+    "explicacion": "El calor y la deshidratación producen fatiga, dolor de cabeza y errores de juicio.",
+    "importa": "La fatiga está en la lista IMSAFE y en 101.120: si te sientes así, no vueles.",
+    "fuente": "Factores humanos; RDAC 101.120"
+  },
+  {
+    "id": "q170",
+    "pregunta": "Con muchas tareas a la vez (cámara, mapa, tránsito), lo recomendable es:",
+    "opciones": [
+      "Usar listas de chequeo, repartir tareas y priorizar el control del dron",
+      "Hacerlo todo solo y rápido para terminar antes de que baje la batería",
+      "Atender primero la cámara y revisar el entorno después del vuelo",
+      "Subir más alto para tener margen y así poder atender la cámara"
+    ],
+    "correcta": 0,
+    "explicacion": "La sobrecarga de trabajo provoca omisiones. Repartir tareas y usar listas reduce errores.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q171",
+    "pregunta": "Ante una emergencia, el orden de prioridades clásico de la aviación es:",
+    "opciones": [
+      "Volar, navegar, comunicar",
+      "Comunicar, navegar, volar",
+      "Navegar, comunicar, volar",
+      "Comunicar, volar, navegar"
+    ],
+    "correcta": 0,
+    "explicacion": "Aviate, navigate, communicate: primero mantener el control de la aeronave, luego llevarla a un lugar seguro y después comunicar.",
+    "importa": "En un dron: primero estabilízalo y aléjalo de personas; el reporte viene después.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n216",
+    "pregunta": "¿Cuáles son las cinco actitudes peligrosas clásicas del piloto?",
+    "opciones": [
+      "Antiautoridad, impulsividad, invulnerabilidad, machismo y resignación",
+      "Prudencia, paciencia, disciplina, respeto y calma",
+      "Fatiga, estrés, hambre, sueño y frío",
+      "Distracción, complacencia, presión, cansancio, prisa y estrés"
+    ],
+    "correcta": 0,
+    "explicacion": "Son actitudes que distorsionan las decisiones. Reconocerlas en uno mismo es el primer paso para corregirlas.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n217",
+    "pregunta": "¿Cuál es el antídoto de la actitud de invulnerabilidad ('a mí no me va a pasar')?",
+    "opciones": [
+      "Pensar: 'me puede pasar a mí'",
+      "Pensar: 'no tan rápido, primero piensa'",
+      "Pensar: 'sigue las reglas, suelen tener razón'",
+      "Pensar: 'no estoy indefenso, puedo hacer algo'"
+    ],
+    "correcta": 0,
+    "explicacion": "Antiautoridad → sigue las reglas. Impulsividad → no tan rápido, piensa primero. Invulnerabilidad → me puede pasar a mí. Machismo → arriesgarse es tonto. Resignación → no estoy indefenso.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n218",
+    "pregunta": "Un piloto piensa: '¿para qué revisar? Igual el dron hará lo que quiera'. ¿Qué actitud muestra?",
+    "opciones": [
+      "Resignación",
+      "Machismo",
+      "Antiautoridad",
+      "Impulsividad"
+    ],
+    "correcta": 0,
+    "explicacion": "La resignación hace sentir que nada de lo que uno haga cambia el resultado, y lleva a no actuar.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n219",
+    "pregunta": "'Nadie me va a decir dónde volar; esa regla es absurda'. ¿Qué actitud es?",
+    "opciones": [
+      "Antiautoridad",
+      "Resignación",
+      "Invulnerabilidad",
+      "Impulsividad"
+    ],
+    "correcta": 0,
+    "explicacion": "Su antídoto es recordar que las reglas suelen tener una razón de seguridad detrás.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n220",
+    "pregunta": "¿Es posible eliminar por completo el error humano?",
+    "opciones": [
+      "No, pero se puede prevenir, detectar y reducir sus consecuencias",
+      "Sí, con suficiente experiencia y horas de vuelo",
+      "Sí, automatizando por completo todas las fases del vuelo",
+      "Sí, sancionando cada error para que no se repita"
+    ],
+    "correcta": 0,
+    "explicacion": "El error es parte de la naturaleza humana. Se gestiona con listas de chequeo, entrenamiento, buena comunicación y defensas en el sistema.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n221",
+    "pregunta": "Según la clasificación de James Reason, un 'lapsus' es:",
+    "opciones": [
+      "Un fallo de memoria: olvidar un paso, como retirar el protector del gimbal",
+      "Una violación deliberada de una norma",
+      "Un plan equivocado por falta de conocimiento",
+      "Un fallo de atención al ejecutar, como pulsar el botón equivocado"
+    ],
+    "correcta": 0,
+    "explicacion": "Deslices: fallos de atención al ejecutar. Lapsus: fallos de memoria. Equivocaciones: el plan era incorrecto. Violaciones: desviaciones intencionales.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n222",
+    "pregunta": "La 'docena sucia' (dirty dozen) es:",
+    "opciones": [
+      "Doce factores humanos que favorecen el error, como la fatiga o la presión",
+      "Doce maniobras prohibidas para los drones de la categoría abierta",
+      "Doce piezas del dron que se deben revisar antes de cada vuelo",
+      "Doce zonas prohibidas para drones en el territorio de Ecuador"
+    ],
+    "correcta": 0,
+    "explicacion": "Nació en el mantenimiento aeronáutico y hoy se aplica a toda la aviación como lista de vigilancia personal.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n223",
+    "pregunta": "¿Cómo afecta la fatiga al piloto?",
+    "opciones": [
+      "Reduce la atención, enlentece las reacciones y empeora el juicio",
+      "Mejora la concentración por la adrenalina acumulada durante el día",
+      "Solo produce sueño, sin otros efectos en el vuelo",
+      "No afecta si se toma café antes de volar"
+    ],
+    "correcta": 0,
+    "explicacion": "La cafeína enmascara el cansancio pero no lo elimina. La mejor prevención es dormir bien antes de volar.",
+    "fuente": "Factores humanos; RDAC 101.120",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n224",
+    "pregunta": "¿Cuándo suele ser el periodo de menor alerta del ritmo circadiano?",
+    "opciones": [
+      "Entre las 02:00 y las 06:00",
+      "Entre las 10:00 y las 12:00",
+      "Al despertar, hacia las 09:00",
+      "Hacia las 18:00"
+    ],
+    "correcta": 0,
+    "explicacion": "En esa franja el cuerpo está programado para dormir: el rendimiento cae aunque uno haya descansado.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n225",
+    "pregunta": "La relación entre activación (estrés) y rendimiento (ley de Yerkes-Dodson) indica que:",
+    "opciones": [
+      "Un nivel moderado mejora el rendimiento; demasiado o muy poco lo empeoran",
+      "Cuanto más estrés, mejor rendimiento en cualquier tarea",
+      "El estrés no influye en el rendimiento de un piloto entrenado",
+      "Sin ninguna activación el rendimiento es máximo"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una curva en U invertida: el aburrimiento y el pánico son igual de malos para volar.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n226",
+    "pregunta": "¿Qué signos físicos son propios del estrés agudo?",
+    "opciones": [
+      "Sudoración, respiración rápida y pupilas dilatadas",
+      "Somnolencia profunda y bostezos frecuentes",
+      "Hambre intensa y sensación de frío",
+      "Visión periférica más amplia y calma"
+    ],
+    "correcta": 0,
+    "explicacion": "Detectarlos permite reconocer lo que pasa y controlar la reacción, por ejemplo respirando hondo y siguiendo el procedimiento.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n227",
+    "pregunta": "La complacencia con la tecnología se da cuando el piloto:",
+    "opciones": [
+      "Confía en que la automatización lo resuelve todo y deja de vigilar",
+      "Revisa todo dos veces y usa una lista de chequeo antes de despegar",
+      "Practica el vuelo manual con regularidad, sin ayudas automáticas",
+      "Lee el manual del fabricante completo antes del primer vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "Los modos automáticos fallan justo cuando menos se espera (pérdida de GNSS, interferencias). Mantén la vigilancia y la pericia manual.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n228",
+    "pregunta": "El exceso de confianza en la propia pericia:",
+    "opciones": [
+      "Es perjudicial: oculta peligros y lleva a subestimar riesgos",
+      "Es beneficioso: da seguridad en las maniobras difíciles",
+      "No influye en la operación si el piloto es experto",
+      "Es necesario para aprobar el examen práctico"
+    ],
+    "correcta": 0,
+    "explicacion": "Lleva a omitir chequeos y a aceptar riesgos que un piloto prudente rechazaría.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n229",
+    "pregunta": "Volar estando enfermo (por ejemplo, con gripe y fiebre):",
+    "opciones": [
+      "No debe hacerse: puede afectar la operación segura",
+      "Se permite si el vuelo es corto",
+      "Mejora la concentración",
+      "Solo es un problema para pilotos tripulados"
+    ],
+    "correcta": 0,
+    "explicacion": "La RDAC 101.120 prohíbe volar si sabes o sospechas que tu condición física o mental afecta la operación.",
+    "fuente": "RDAC 101.120"
+  },
+  {
+    "id": "n230",
+    "pregunta": "Muchos antigripales y antihistamínicos:",
+    "opciones": [
+      "Producen somnolencia y reducen la atención",
+      "Mejoran los reflejos y la concentración",
+      "No tienen ningún efecto sobre el piloto",
+      "Son obligatorios antes de volar en la sierra"
+    ],
+    "correcta": 0,
+    "explicacion": "Lee el prospecto y, ante la duda, no vueles: forma parte del autochequeo (la 'M' de medicación en IMSAFE).",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n231",
+    "pregunta": "Para seguir mejor de noche las luces de un dron conviene:",
+    "opciones": [
+      "Mirar un poco hacia un lado del punto de luz (visión periférica)",
+      "Mirar fijamente el centro del punto de luz sin parpadear",
+      "Usar gafas de sol para reducir los reflejos de las luces",
+      "Encender una linterna blanca frente a los ojos para enfocar"
+    ],
+    "correcta": 0,
+    "explicacion": "Los conos (visión central) necesitan buena luz. La adaptación completa a la oscuridad tarda unos 30 minutos y una luz blanca intensa la arruina.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n232",
+    "pregunta": "La autocinesis es:",
+    "opciones": [
+      "Ver moverse una luz fija al mirarla fijamente en la oscuridad",
+      "La capacidad de pilotar el dron sin mirar el control remoto",
+      "El movimiento automático del gimbal cuando el dron gira",
+      "Un tipo de fatiga crónica causada por los vuelos nocturnos"
+    ],
+    "correcta": 0,
+    "explicacion": "De noche, mover la mirada y apoyarse en la telemetría ayuda a no confundirse con la posición del dron.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n233",
+    "pregunta": "En la altura de Quito o de los páramos, un piloto poco aclimatado puede sufrir hipoxia leve, que provoca:",
+    "opciones": [
+      "Dolor de cabeza, fatiga y peor juicio, a veces con euforia",
+      "Mejor visión nocturna y reflejos más rápidos",
+      "Más fuerza física y mayor resistencia",
+      "Ningún efecto por debajo de 5 000 m de altitud sobre el nivel del mar"
+    ],
+    "correcta": 0,
+    "explicacion": "Con menos oxígeno disponible, el cerebro rinde menos. Hidrátate, descansa y date tiempo para aclimatarte antes de una operación exigente.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n234",
+    "pregunta": "Según el modelo de Endsley, los tres niveles de la conciencia situacional son:",
+    "opciones": [
+      "Percepción, comprensión y proyección",
+      "Ver, oír y tocar",
+      "Planificar, volar y aterrizar",
+      "Detectar, reportar y archivar datos"
+    ],
+    "correcta": 0,
+    "explicacion": "Percibir lo que pasa, entender qué significa y anticipar lo que va a ocurrir.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n235",
+    "pregunta": "El modelo de decisión DECIDE comienza por:",
+    "opciones": [
+      "Detectar que hay un cambio o un problema",
+      "Ejecutar la acción elegida de inmediato",
+      "Evaluar el resultado de la decisión",
+      "Elegir la mejor alternativa disponible"
+    ],
+    "correcta": 0,
+    "explicacion": "DECIDE: Detectar, Estimar la necesidad de actuar, Elegir una opción, Identificar las acciones, hacerlas (Do) y Evaluar.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n236",
+    "pregunta": "La lista PAVE ayuda a evaluar los riesgos de:",
+    "opciones": [
+      "Piloto, Aeronave, entorno (enVironment) y presiones Externas",
+      "Presión, Altura, Viento y Estrés del piloto",
+      "Planificar, Aterrizar, Volar y Evaluar el vuelo",
+      "Permisos, Autorizaciones, Visados y Exámenes del piloto"
+    ],
+    "correcta": 0,
+    "explicacion": "Complementa a IMSAFE: esta evalúa al piloto; PAVE, toda la operación.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n237",
+    "pregunta": "¿Qué diferencia hay entre alerta y atención?",
+    "opciones": [
+      "Alerta: disposición general; atención: concentrarse en algo concreto",
+      "Son lo mismo: las dos significan simplemente estar despierto",
+      "La atención es inconsciente y la alerta es siempre voluntaria",
+      "La alerta solo existe de noche y la atención durante el día"
+    ],
+    "correcta": 0,
+    "explicacion": "Se puede estar alerta (despierto, atento al entorno) y aun así fijar la atención en un único punto y perder lo demás.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n238",
+    "pregunta": "La fijación de la atención en la pantalla (visión de túnel):",
+    "opciones": [
+      "Hace perder el entorno y el tránsito; hay que alternar la mirada",
+      "Mejora la seguridad porque el piloto se concentra más en la imagen",
+      "Es lo recomendado en VLOS para no perder la imagen del dron",
+      "Solo ocurre cuando se vuela con gafas FPV o de realidad virtual"
+    ],
+    "correcta": 0,
+    "explicacion": "En VLOS el contacto visual con la UA es obligatorio; la pantalla complementa, no sustituye.",
+    "fuente": "Factores humanos; RDAC 101.200",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n239",
+    "pregunta": "La gestión de recursos de tripulación (CRM), aplicada a los UAS, busca:",
+    "opciones": [
+      "Aprovechar personas, información y equipos para operar con seguridad",
+      "Reducir los costos de personal de la operación",
+      "Que el piloto haga todo solo para evitar confusiones con el equipo",
+      "Grabar mejores videos con un segundo operador"
+    ],
+    "correcta": 0,
+    "explicacion": "En una operación con observador u operador de cámara, el CRM define quién hace qué y cómo se comunican.",
+    "fuente": "Factores humanos",
+    "fueraDeNorma": true
+  }
+]

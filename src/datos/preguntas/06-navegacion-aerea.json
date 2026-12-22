@@ -1,0 +1,397 @@
+[
+  {
+    "id": "q89",
+    "pregunta": "Diferencia entre ALTURA y ALTITUD:",
+    "opciones": [
+      "Altura: desde una referencia como el terreno (AGL); altitud: desde el nivel del mar (MSL)",
+      "Son sinónimos: las dos se miden desde el nivel medio del mar (MSL)",
+      "Altura: desde el nivel medio del mar (MSL); altitud: desde el terreno que hay debajo (AGL)",
+      "Altitud se usa solo en aviones y altura solo en drones y helicópteros"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005. El límite de 122 m es ALTURA (AGL).",
+    "importa": "Volando en ladera, la altura AGL cambia aunque el dron mantenga su altitud. Ojo en montaña.",
+    "fuente": "RDAC 101.005"
+  },
+  {
+    "id": "q90",
+    "pregunta": "Conversiones correctas:",
+    "opciones": [
+      "1 NM = 1 852 m; 1 ft = 0,3048 m; 1 kt = 1,852 km/h",
+      "1 NM = 1 000 m; 1 ft = 0,5 m; 1 kt = 1 km/h",
+      "1 NM = 1 609 m; 1 ft = 0,3048 m; 1 kt = 1,609 km/h",
+      "1 NM = 1 852 m; 1 ft = 3,28 m; 1 kt = 1,852 m/s"
+    ],
+    "correcta": 0,
+    "explicacion": "400 ft × 0,3048 ≈ 122 m. 1 NM ≈ 1,8 km (de ahí 1,8 km = 1 NM y 0,9 km = 0,5 NM para pistas sin ATS y helipuertos).",
+    "importa": "Con estas tres conversiones reconstruyes la mitad de las cifras de la norma.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q95",
+    "pregunta": "Código OACI del aeropuerto de Manta:",
+    "opciones": [
+      "SEQM",
+      "SEGU",
+      "SEMT",
+      "SECU"
+    ],
+    "correcta": 2,
+    "explicacion": "SEMT = Manta (Eloy Alfaro); SEQM = Quito (Mariscal Sucre); SEGU = Guayaquil (José Joaquín de Olmedo); SECU = Cuenca. El prefijo SE identifica a Ecuador.",
+    "importa": "Con el código se busca el METAR del aeropuerto más cercano antes de volar.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q96",
+    "pregunta": "El norte magnético difiere del norte verdadero por:",
+    "opciones": [
+      "La declinación (variación) magnética",
+      "La desviación propia de la brújula",
+      "La deriva causada por el viento",
+      "La convergencia de los meridianos"
+    ],
+    "correcta": 0,
+    "explicacion": "La declinación varía con el lugar y el tiempo. Los vientos de METAR van referidos al norte verdadero.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q98",
+    "pregunta": "Las coordenadas que pide la DGAC en solicitudes de vuelo se expresan normalmente en:",
+    "opciones": [
+      "Grados, minutos y segundos de latitud y longitud",
+      "Kilómetros desde el punto de despegue",
+      "Millas náuticas desde el aeropuerto más cercano",
+      "Pies de altitud sobre el nivel del mar"
+    ],
+    "correcta": 0,
+    "explicacion": "Ecuador cruza la línea equinoccial: la latitud puede ser N o S según la zona (Guayaquil ≈ 2°10' S).",
+    "importa": "Error frecuente: olvidar el signo/hemisferio de la latitud cerca de la línea ecuatorial.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n155",
+    "pregunta": "La latitud de un punto es:",
+    "opciones": [
+      "Su distancia angular al norte o al sur del ecuador, de 0° a 90°",
+      "Su distancia angular al este u oeste de Greenwich",
+      "Su altura sobre el nivel medio del mar, en metros o pies",
+      "Su diferencia horaria con UTC, en horas y minutos"
+    ],
+    "correcta": 0,
+    "explicacion": "Se mide sobre los meridianos. Ecuador debe su nombre a que lo cruza la latitud 0°.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n156",
+    "pregunta": "La longitud se mide:",
+    "opciones": [
+      "De 0° a 180° al este o al oeste de Greenwich",
+      "De 0° a 90° al norte o al sur del ecuador",
+      "En kilómetros desde el meridiano de Quito",
+      "De 0° a 180° al norte o al sur del ecuador"
+    ],
+    "correcta": 0,
+    "explicacion": "Ecuador continental está aproximadamente entre 75° y 81° de longitud oeste.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n157",
+    "pregunta": "Las coordenadas geográficas de un lugar son:",
+    "opciones": [
+      "El punto donde se cruzan su latitud y su longitud",
+      "La combinación de su altitud y su temperatura media",
+      "Su indicador de lugar OACI de cuatro letras",
+      "Su dirección postal y su código de zona"
+    ],
+    "correcta": 0,
+    "explicacion": "Se expresan en grados, minutos y segundos (o en grados decimales) con su hemisferio: N/S y E/W.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n158",
+    "pregunta": "Los meridianos son:",
+    "opciones": [
+      "Semicírculos máximos que unen los polos y miden la longitud",
+      "Círculos paralelos al ecuador que miden la latitud",
+      "Líneas que unen puntos de igual presión",
+      "Líneas que unen puntos de igual temperatura"
+    ],
+    "correcta": 0,
+    "explicacion": "Todos los meridianos convergen en los polos. El de referencia (0°) pasa por Greenwich.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n159",
+    "pregunta": "Sobre los paralelos, es correcto que:",
+    "opciones": [
+      "Marcan la latitud y solo el ecuador es un círculo máximo",
+      "Son todos círculos máximos, igual que el ecuador",
+      "Unen los dos polos y marcan la longitud de cada lugar",
+      "Son líneas paralelas al meridiano de Greenwich"
+    ],
+    "correcta": 0,
+    "explicacion": "Un círculo máximo divide la Tierra en dos mitades iguales: el ecuador y todos los meridianos completos lo son.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n160",
+    "pregunta": "Un minuto de arco de latitud equivale a:",
+    "opciones": [
+      "1 milla náutica (1 852 m)",
+      "1 kilómetro",
+      "1 milla terrestre (1 609 m)",
+      "60 kilómetros"
+    ],
+    "correcta": 0,
+    "explicacion": "1° de latitud = 60′ = 60 NM ≈ 111 km. Por eso la milla náutica es la unidad de distancia en aviación.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n161",
+    "pregunta": "La Tierra se divide en 24 husos horarios de:",
+    "opciones": [
+      "15° de longitud cada uno",
+      "10° de longitud cada uno",
+      "24° de longitud cada uno",
+      "30° de longitud cada uno"
+    ],
+    "correcta": 0,
+    "explicacion": "La Tierra gira 15° por hora. Ecuador continental usa UTC−5 y Galápagos UTC−6.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n162",
+    "pregunta": "Ecuador continental está en UTC−5. Si son las 08:30 hora local, ¿qué hora es en UTC?",
+    "opciones": [
+      "13:30Z",
+      "03:30Z",
+      "08:30Z",
+      "18:30Z"
+    ],
+    "correcta": 0,
+    "explicacion": "UTC = hora local + 5. Los METAR, TAF y NOTAM usan siempre UTC (Z).",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n163",
+    "pregunta": "¿En qué huso horario está Galápagos?",
+    "opciones": [
+      "UTC−6",
+      "UTC−5",
+      "UTC−4",
+      "UTC"
+    ],
+    "correcta": 0,
+    "explicacion": "Va una hora detrás de Ecuador continental (UTC−5).",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n164",
+    "pregunta": "Un punto con latitud 0°10′ S está:",
+    "opciones": [
+      "Al sur del ecuador, a unas 10 NM (unos 18,5 km)",
+      "Al norte del ecuador, a unas 10 NM (18,5 km)",
+      "Al sur del ecuador, a unos 10 km exactos",
+      "Al este de Greenwich, a unas 10 NM"
+    ],
+    "correcta": 0,
+    "explicacion": "Cada minuto de latitud es una milla náutica. La 'S' indica el hemisferio: cerca de la línea equinoccial es fácil confundirse de signo.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n165",
+    "pregunta": "En un mapa a escala 1:50 000, 1 cm representa:",
+    "opciones": [
+      "500 m",
+      "50 m",
+      "5 km",
+      "50 km"
+    ],
+    "correcta": 0,
+    "explicacion": "1 cm × 50 000 = 50 000 cm = 500 m.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n166",
+    "pregunta": "¿Qué mapa muestra más detalle?",
+    "opciones": [
+      "Uno a escala 1:25 000",
+      "Uno a escala 1:250 000",
+      "Uno a escala 1:500 000",
+      "Uno a escala 1:1 000 000"
+    ],
+    "correcta": 0,
+    "explicacion": "Cuanto menor es el denominador, mayor es la escala y más detalle muestra.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n167",
+    "pregunta": "Las curvas de nivel de un mapa topográfico unen puntos de igual:",
+    "opciones": [
+      "Altitud",
+      "Temperatura",
+      "Presión",
+      "Declinación magnética"
+    ],
+    "correcta": 0,
+    "explicacion": "Curvas muy juntas indican pendiente fuerte; útiles para anticipar el relieve y la altura real sobre el terreno.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n168",
+    "pregunta": "La elevación de un punto del terreno o de un aeródromo es:",
+    "opciones": [
+      "La distancia vertical entre el nivel del mar y ese punto del terreno",
+      "La distancia vertical entre el dron y el terreno que tiene debajo",
+      "El nivel de vuelo que le corresponde a ese punto del terreno",
+      "La altura de la torre de control medida sobre la pista"
+    ],
+    "correcta": 0,
+    "explicacion": "Elevación: un punto de la superficie respecto al mar. Altitud: un objeto en el aire respecto al mar. Altura: respecto a una referencia, como el terreno.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n169",
+    "pregunta": "Verdadero o falso: la altura de una aeronave sobre el terreno puede cambiar aunque mantenga una altitud constante.",
+    "opciones": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correcta": 0,
+    "explicacion": "Si el terreno sube, la altura (AGL) disminuye aunque la altitud (MSL) sea la misma, y al revés.",
+    "importa": "Circulan bancos con la clave 'la altura nunca varía' como verdadera: es un error.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true,
+    "verdaderoFalso": true
+  },
+  {
+    "id": "n170",
+    "pregunta": "¿Qué sistema de referencia geodésico usa la OACI para las coordenadas aeronáuticas (y también el GPS)?",
+    "opciones": [
+      "WGS-84",
+      "PSAD-56",
+      "Coordenadas UTM locales",
+      "El datum del Instituto Geográfico Militar de 1950"
+    ],
+    "correcta": 0,
+    "explicacion": "La OACI adoptó el WGS-84 como referencia común; así las coordenadas de cartas, AIP y GNSS coinciden.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n171",
+    "pregunta": "Un dron recorre 1,2 km a 10 m/s. ¿Cuánto tarda?",
+    "opciones": [
+      "2 minutos",
+      "12 minutos",
+      "20 segundos",
+      "1 minuto"
+    ],
+    "correcta": 0,
+    "explicacion": "t = d ÷ v = 1 200 m ÷ 10 m/s = 120 s = 2 min.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n172",
+    "pregunta": "36 km/h equivalen a:",
+    "opciones": [
+      "10 m/s",
+      "36 m/s",
+      "3,6 m/s",
+      "100 m/s"
+    ],
+    "correcta": 0,
+    "explicacion": "Para pasar de km/h a m/s se divide entre 3,6. Además, 1 m/s ≈ 1,94 kt.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n173",
+    "pregunta": "Un viento de 20 nudos equivale aproximadamente a:",
+    "opciones": [
+      "37 km/h (unos 10 m/s)",
+      "20 km/h (unos 5,6 m/s)",
+      "74 km/h (unos 20 m/s)",
+      "11 km/h (unos 3 m/s)"
+    ],
+    "correcta": 0,
+    "explicacion": "20 × 1,852 = 37 km/h ≈ 10,3 m/s. Muchos drones pequeños resisten como máximo unos 10–12 m/s de viento.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n174",
+    "pregunta": "El rumbo verdadero se mide respecto al:",
+    "opciones": [
+      "Norte geográfico (verdadero)",
+      "Norte magnético",
+      "Norte que marca la brújula del dron",
+      "Viento"
+    ],
+    "correcta": 0,
+    "explicacion": "Rumbo verdadero ± declinación magnética = rumbo magnético; rumbo magnético ± desvío de la brújula = rumbo de brújula.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n175",
+    "pregunta": "La diferencia entre el rumbo (hacia dónde apunta la nariz) y la derrota (la trayectoria real sobre el suelo) se debe sobre todo a:",
+    "opciones": [
+      "El viento, que desvía la aeronave",
+      "La temperatura, que cambia la densidad",
+      "La declinación magnética del lugar",
+      "La presión, que afecta al altímetro"
+    ],
+    "correcta": 0,
+    "explicacion": "Con viento cruzado hay que apuntar la nariz hacia el viento (corrección de deriva) para seguir la derrota deseada.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n176",
+    "pregunta": "Si al rumbo magnético le aplicas el desvío propio de la brújula (por metales y equipos a bordo), obtienes el:",
+    "opciones": [
+      "Rumbo de brújula (compás)",
+      "Rumbo verdadero (geográfico)",
+      "Derrota sobre el terreno",
+      "Rumbo magnético corregido por viento"
+    ],
+    "correcta": 0,
+    "explicacion": "El desvío depende de cada aeronave. La declinación, en cambio, depende del lugar.",
+    "fuente": "Navegación aérea",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n177",
+    "pregunta": "¿Qué indicador de lugar OACI corresponde al aeropuerto Mariscal Sucre de Quito?",
+    "opciones": [
+      "SEQM",
+      "SEQU",
+      "SEGU",
+      "SECU"
+    ],
+    "correcta": 0,
+    "explicacion": "SEQM = Quito. SEGU = Guayaquil; SECU = Cuenca; SEMT = Manta. SEQU era el antiguo aeropuerto de Quito, ya cerrado.",
+    "fuente": "Navegación aérea; OACI Doc 7910",
+    "fueraDeNorma": true
+  }
+]

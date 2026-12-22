@@ -1,0 +1,498 @@
+[
+  {
+    "id": "q59",
+    "pregunta": "El movimiento de la aeronave alrededor de su eje LONGITUDINAL (de nariz a cola) se llama:",
+    "opciones": [
+      "Cabeceo (pitch)",
+      "Alabeo (roll)",
+      "Guiñada (yaw)",
+      "Deriva"
+    ],
+    "correcta": 1,
+    "explicacion": "Eje longitudinal → alabeo (roll). Eje transversal (de lado a lado) → cabeceo (pitch). Eje vertical → guiñada (yaw).",
+    "importa": "Base de principios de vuelo; sale en casi todos los exámenes aeronáuticos.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q60",
+    "pregunta": "Las cuatro fuerzas que actúan sobre una aeronave en vuelo son:",
+    "opciones": [
+      "Sustentación, peso, empuje y resistencia",
+      "Velocidad, altura, potencia y rumbo",
+      "Gravedad, magnetismo, presión y calor",
+      "Tracción, freno, giro y viento"
+    ],
+    "correcta": 0,
+    "explicacion": "En el multirrotor, las hélices generan una fuerza que actúa como sustentación y empuje a la vez; inclinando el empuje se produce desplazamiento horizontal.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q61",
+    "pregunta": "¿Cómo gira un cuadricóptero sobre su eje vertical (guiñada)?",
+    "opciones": [
+      "Variando la velocidad de las hélices horarias frente a las antihorarias (par de giro)",
+      "Moviendo un pequeño timón de dirección ubicado en la parte trasera",
+      "Apagando por un instante uno de los cuatro motores del lado contrario al giro",
+      "Inclinando todas las hélices con un mecanismo de paso variable"
+    ],
+    "correcta": 0,
+    "explicacion": "Los rotores giran en pares contrarrotantes que anulan el par. Al acelerar un par y desacelerar el otro, el par neto hace girar el dron.",
+    "importa": "Explica por qué montar una hélice en el motor equivocado provoca que el dron vuelque al despegar.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q63",
+    "pregunta": "El 'estado de anillo de vórtices' (vortex ring state) se produce típicamente al:",
+    "opciones": [
+      "Descender en vertical y rápido dentro del propio flujo de las hélices",
+      "Volar muy rápido hacia adelante con viento de cola fuerte",
+      "Despegar desde una superficie inclinada o muy irregular",
+      "Volar con viento cruzado cerca de edificios altos de la ciudad"
+    ],
+    "correcta": 0,
+    "explicacion": "El rotor ingresa en su propia estela descendente y pierde eficiencia; el dron cae y se vuelve inestable. Se evita descendiendo más lento o en diagonal, y se sale desplazándose horizontalmente.",
+    "importa": "Es una causa real de caídas en descensos verticales rápidos.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q64",
+    "pregunta": "El 'efecto suelo' en un multirrotor:",
+    "opciones": [
+      "Aumenta la sustentación muy cerca del suelo y puede desestabilizar el aterrizaje",
+      "Aumenta la resistencia del aire y frena al dron al despegar o aterrizar",
+      "Solo afecta a los aviones de ala fija, no a los multirrotores",
+      "Descarga más rápido la batería cuando el dron se acerca al suelo"
+    ],
+    "correcta": 0,
+    "explicacion": "El aire empujado contra la superficie genera un 'colchón'. Por eso el dron flota y oscila justo antes de tocar suelo.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q65",
+    "pregunta": "¿Cómo afecta volar en Quito (≈ 2 800 m) al rendimiento del dron respecto a la costa?",
+    "opciones": [
+      "El aire es menos denso: menos empuje, motores más exigidos y menos autonomía",
+      "El aire es más denso: más empuje y más autonomía que en la costa",
+      "No hay diferencia, porque el GPS compensa la altitud",
+      "Solo cambia la exposición de la cámara por la luz"
+    ],
+    "correcta": 0,
+    "explicacion": "A mayor altitud, temperatura y humedad, menor densidad del aire (mayor 'altitud de densidad') y menor eficiencia de las hélices.",
+    "importa": "En la Sierra calcula menos minutos de vuelo y más margen de batería que en la costa.",
+    "fuente": "Principios de vuelo / Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q66",
+    "pregunta": "Una aeronave de ala fija, a diferencia de un multirrotor:",
+    "opciones": [
+      "Necesita velocidad mínima para no entrar en pérdida; da más autonomía",
+      "Puede quedarse suspendida en el aire igual que un multirrotor",
+      "No necesita GNSS porque vuela siempre en línea recta y nivelada",
+      "No está regulada por la RDAC 101 por no ser un multirrotor"
+    ],
+    "correcta": 0,
+    "explicacion": "El ala genera sustentación solo con flujo de aire suficiente; por debajo de esa velocidad o con ángulo de ataque excesivo entra en pérdida (stall).",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q150",
+    "pregunta": "Al aumentar el peso (carga útil) de un multirrotor:",
+    "opciones": [
+      "Los motores trabajan más para sostenerlo y la autonomía disminuye",
+      "Aumenta la autonomía porque el dron pesado es más estable en el aire",
+      "No cambia nada mientras no supere el MTOW",
+      "Vuela más rápido porque tiene más inercia"
+    ],
+    "correcta": 0,
+    "explicacion": "Más peso exige más empuje, más corriente en los motores y más consumo de batería; también reduce el margen para maniobrar y para soportar viento.",
+    "importa": "Por eso las especificaciones del fabricante cambian con accesorios: revisa el tiempo de vuelo real con la carga montada.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n051",
+    "pregunta": "Según el principio de Bernoulli, cuando aumenta la velocidad de un fluido:",
+    "opciones": [
+      "Disminuye su presión estática",
+      "Aumenta su presión estática",
+      "Su presión no cambia",
+      "Aumenta su temperatura"
+    ],
+    "correcta": 0,
+    "explicacion": "En un flujo, a más velocidad, menos presión estática. Sobre el extradós del ala el aire se acelera, la presión baja y aparece la sustentación.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n052",
+    "pregunta": "¿Cómo explica la tercera ley de Newton el empuje de una hélice?",
+    "opciones": [
+      "La hélice empuja aire hacia abajo y el aire la empuja hacia arriba",
+      "El aire caliente del motor sube y arrastra la hélice",
+      "La gravedad disminuye alrededor de la hélice cuando gira muy rápido",
+      "El motor crea un campo magnético que repele el suelo"
+    ],
+    "correcta": 0,
+    "explicacion": "Acción y reacción: toda fuerza tiene otra igual y opuesta. Bernoulli y Newton son dos formas de describir el mismo fenómeno.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n053",
+    "pregunta": "El ángulo de ataque es el ángulo entre:",
+    "opciones": [
+      "La cuerda del perfil y el viento relativo",
+      "La cuerda del perfil y el horizonte",
+      "El eje longitudinal y el norte magnético",
+      "La hélice y el eje del motor"
+    ],
+    "correcta": 0,
+    "explicacion": "No hay que confundirlo con la actitud (el ángulo con el horizonte). La sustentación depende del ángulo de ataque.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n054",
+    "pregunta": "Un ala entra en pérdida cuando:",
+    "opciones": [
+      "Supera el ángulo de ataque crítico, a cualquier velocidad",
+      "Supera la velocidad máxima de diseño del ala",
+      "Se detiene el motor, aunque mantenga la velocidad",
+      "Vuela a baja altura con viento de frente"
+    ],
+    "correcta": 0,
+    "explicacion": "Al superar el ángulo crítico (típicamente 15–20°) el flujo se desprende del extradós y la sustentación cae de golpe. Puede pasar a cualquier velocidad y actitud.",
+    "importa": "La pérdida es más peligrosa cerca del suelo, porque queda poca altura para recuperarse.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n055",
+    "pregunta": "En la ecuación de sustentación L = ½ · ρ · V² · S · CL, si la velocidad se duplica y lo demás no cambia, la sustentación:",
+    "opciones": [
+      "Se multiplica por 4",
+      "Se duplica",
+      "Se reduce a la mitad",
+      "No cambia"
+    ],
+    "correcta": 0,
+    "explicacion": "La sustentación es proporcional al cuadrado de la velocidad: 2² = 4.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n056",
+    "pregunta": "En la ecuación de sustentación, ρ (rho) representa:",
+    "opciones": [
+      "La densidad del aire",
+      "La superficie alar",
+      "El coeficiente de sustentación",
+      "La velocidad del viento"
+    ],
+    "correcta": 0,
+    "explicacion": "ρ es la densidad del aire. Como la sustentación es proporcional a ella, la altitud, el calor y la humedad (que la reducen) también reducen la sustentación y el empuje de las hélices.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n057",
+    "pregunta": "La resistencia inducida:",
+    "opciones": [
+      "Se debe a la sustentación y disminuye al aumentar la velocidad",
+      "Se debe a la fricción y aumenta con la velocidad al cuadrado",
+      "Se debe a la forma y solo existe en los multirrotores",
+      "Se debe a la pintura y es igual a cualquier velocidad"
+    ],
+    "correcta": 0,
+    "explicacion": "Está ligada a los torbellinos de punta de ala: es mayor a baja velocidad y gran ángulo de ataque. La resistencia parásita, en cambio, crece con la velocidad.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n058",
+    "pregunta": "La resistencia parásita (de forma, fricción e interferencia):",
+    "opciones": [
+      "Aumenta con la velocidad, aproximadamente con su cuadrado",
+      "Disminuye al aumentar la velocidad, como la inducida",
+      "Solo aparece durante el despegue y el aterrizaje",
+      "No depende de la forma ni del tamaño de la aeronave"
+    ],
+    "correcta": 0,
+    "explicacion": "La resistencia parásita (forma, fricción e interferencia) crece aproximadamente con el cuadrado de la velocidad. Por eso un dron con una carga voluminosa colgada pierde velocidad y autonomía.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n059",
+    "pregunta": "En un avión, los alerones controlan el movimiento de:",
+    "opciones": [
+      "Alabeo, alrededor del eje longitudinal",
+      "Cabeceo, alrededor del eje transversal",
+      "Guiñada, alrededor del eje vertical",
+      "Empuje del motor"
+    ],
+    "correcta": 0,
+    "explicacion": "Alerones: alabeo. Timón de profundidad: cabeceo. Timón de dirección: guiñada.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n060",
+    "pregunta": "El timón de profundidad (elevador) controla:",
+    "opciones": [
+      "El cabeceo, alrededor del eje transversal",
+      "El alabeo, alrededor del eje longitudinal",
+      "La guiñada, alrededor del eje vertical",
+      "Las revoluciones del motor y el empuje"
+    ],
+    "correcta": 0,
+    "explicacion": "Al moverlo, la cola sube o baja y la nariz cambia su ángulo respecto al horizonte.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n061",
+    "pregunta": "El movimiento alrededor del eje VERTICAL se llama:",
+    "opciones": [
+      "Guiñada (yaw)",
+      "Alabeo (roll)",
+      "Cabeceo (pitch)",
+      "Derrape"
+    ],
+    "correcta": 0,
+    "explicacion": "Eje vertical: guiñada. Eje longitudinal: alabeo. Eje transversal: cabeceo.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n062",
+    "pregunta": "¿Cómo avanza un multirrotor?",
+    "opciones": [
+      "Inclinándose: parte del empuje se dirige hacia atrás y lo impulsa",
+      "Con un motor trasero de empuje horizontal, igual que una avioneta",
+      "Cambiando a la vez el paso de todas las hélices",
+      "Invirtiendo el giro de las hélices delanteras"
+    ],
+    "correcta": 0,
+    "explicacion": "Los motores traseros aceleran y los delanteros frenan, el dron cabecea y el empuje inclinado tiene una componente horizontal. Para no perder altura, el empuje total debe aumentar.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n063",
+    "pregunta": "¿Por qué un multirrotor gasta más batería volando rápido o contra un viento fuerte?",
+    "opciones": [
+      "Porque inclinado necesita más empuje total para sostenerse y avanzar",
+      "Porque la cámara y el gimbal consumen más al grabar en movimiento",
+      "Porque el receptor GNSS trabaja más a alta velocidad",
+      "En realidad gasta menos, porque el aire lo sostiene"
+    ],
+    "correcta": 0,
+    "explicacion": "Parte del empuje se dedica a avanzar o a compensar el viento, así que los motores trabajan más para mantener la altura.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n064",
+    "pregunta": "En un viraje nivelado con 60° de inclinación, el factor de carga es aproximadamente:",
+    "opciones": [
+      "2 g",
+      "1 g",
+      "1,15 g",
+      "3 g"
+    ],
+    "correcta": 0,
+    "explicacion": "n = 1 / cos 60° = 2. El ala debe producir el doble de sustentación y la velocidad de pérdida aumenta (unas 1,4 veces).",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n065",
+    "pregunta": "Los torbellinos de punta de ala (estela turbulenta) de un avión grande son más fuertes cuando vuela:",
+    "opciones": [
+      "Pesado, lento y sin flaps, como en despegues y aproximaciones",
+      "Ligero, rápido y con flaps extendidos, como en un crucero a baja altura",
+      "En crucero a gran altitud y a máxima velocidad",
+      "Con viento fuerte de frente y con poca carga"
+    ],
+    "correcta": 0,
+    "explicacion": "Dependen de la sustentación que genera el ala. Descienden y derivan con el viento: un dron cerca de un aeródromo puede quedar atrapado en ellos.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n066",
+    "pregunta": "El chorro de aire hacia abajo del rotor de un helicóptero (downwash) puede:",
+    "opciones": [
+      "Desestabilizar a un dron cercano y hacerle perder altura o el control",
+      "Ayudar a un dron cercano a ganar altura sin esfuerzo y con menos consumo",
+      "No tener efecto si el dron está a más de 5 m",
+      "Afectar solo a drones de ala fija, no a multirrotores"
+    ],
+    "correcta": 0,
+    "explicacion": "Es un flujo potente y turbulento que se extiende bajo y alrededor del helicóptero. Mantén distancia.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n067",
+    "pregunta": "Una aeronave con estabilidad estática positiva, ante una perturbación:",
+    "opciones": [
+      "Tiende inicialmente a volver a su posición de equilibrio",
+      "Tiende a alejarse cada vez más del equilibrio",
+      "Se queda en la nueva posición sin volver",
+      "Necesita siempre que el piloto la corrija para no caer"
+    ],
+    "correcta": 0,
+    "explicacion": "Estabilidad neutra: se queda en la nueva posición. Inestabilidad: se aleja cada vez más.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n068",
+    "pregunta": "El diedro (alas inclinadas hacia arriba en forma de V) aporta estabilidad:",
+    "opciones": [
+      "Lateral, en alabeo",
+      "Longitudinal, en cabeceo",
+      "Direccional, en guiñada",
+      "Térmica"
+    ],
+    "correcta": 0,
+    "explicacion": "Si un ala baja, gana ángulo de ataque efectivo y sustentación y tiende a nivelar la aeronave. La estabilidad longitudinal depende del estabilizador horizontal y del CG; la direccional, del vertical.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n069",
+    "pregunta": "En un avión, un centro de gravedad (CG) demasiado atrasado:",
+    "opciones": [
+      "Reduce la estabilidad longitudinal y puede volverlo incontrolable",
+      "Aumenta la estabilidad y hace al avión más dócil",
+      "No tiene ningún efecto mientras no se supere el peso máximo de despegue",
+      "Solo aumenta el consumo de combustible o batería"
+    ],
+    "correcta": 0,
+    "explicacion": "Con el CG detrás de su límite, la aeronave tiende a encabritarse y los mandos pueden no bastar para recuperarla.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n070",
+    "pregunta": "Si montas una carga descentrada en un multirrotor:",
+    "opciones": [
+      "Algunos motores trabajan más y se reducen el control y la autonomía",
+      "Mejora la estabilidad porque baja y desplaza el centro de gravedad",
+      "Aumenta la velocidad máxima hacia el lado de la carga",
+      "No influye mientras no se supere el MTOW"
+    ],
+    "correcta": 0,
+    "explicacion": "El CG debe quedar lo más cerca posible del centro del dron para repartir el trabajo entre los motores.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n071",
+    "pregunta": "Un dron vuela a 12 m/s respecto al aire con 8 m/s de viento en contra. Su velocidad respecto al suelo es:",
+    "opciones": [
+      "4 m/s",
+      "20 m/s",
+      "12 m/s",
+      "8 m/s"
+    ],
+    "correcta": 0,
+    "explicacion": "Con viento en contra se resta: 12 − 8 = 4 m/s. A favor serían 20 m/s. Si el viento iguala la velocidad máxima del dron, no podrá regresar.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n072",
+    "pregunta": "¿Por qué importa en Ecuador la altitud máxima de despegue que indica el fabricante?",
+    "opciones": [
+      "El aire de la sierra es menos denso y sobre ese límite el dron puede no rendir",
+      "Porque es la altura máxima legal de vuelo para drones en Ecuador",
+      "Porque coincide con la altura de la base de las nubes en la sierra",
+      "Porque solo importa para los aviones, no para los drones pequeños"
+    ],
+    "correcta": 0,
+    "explicacion": "Muchos drones indican una altitud máxima de despegue (4 000 o 6 000 m, por ejemplo) y algunos ofrecen hélices de gran altitud. El límite legal sigue siendo 122 m sobre el terreno.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n073",
+    "pregunta": "¿Cómo se evita el estado de anillo de vórtices en un multirrotor?",
+    "opciones": [
+      "Descendiendo despacio o con desplazamiento horizontal",
+      "Bajando en vertical a la máxima velocidad posible",
+      "Apagando los motores un instante durante el descenso",
+      "Dando potencia máxima mientras desciende en vertical"
+    ],
+    "correcta": 0,
+    "explicacion": "Al bajar rápido en vertical, el dron entra en su propia estela descendente, pierde sustentación y puede caer. La salida es moverse hacia aire limpio, hacia adelante o de lado.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n074",
+    "pregunta": "Un ala de gran alargamiento (larga y estrecha, como la de un planeador):",
+    "opciones": [
+      "Reduce la resistencia inducida y mejora la autonomía",
+      "Aumenta la maniobrabilidad a alta velocidad",
+      "Aumenta la resistencia inducida y el consumo",
+      "Solo tiene un fin estético, sin efecto en el vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "El alargamiento es la envergadura al cuadrado dividida por la superficie. A mayor alargamiento, torbellinos de punta más débiles.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n075",
+    "pregunta": "Una aeronave de ala fija despega y aterriza preferentemente:",
+    "opciones": [
+      "Con viento de frente, para despegar y aterrizar con menos velocidad respecto al suelo",
+      "Con viento de cola, para alcanzar antes la velocidad necesaria de despegue",
+      "Siempre con viento cruzado, para compensar el efecto del par del motor",
+      "Sin considerar el viento, porque solo importa la potencia del motor"
+    ],
+    "correcta": 0,
+    "explicacion": "Con viento de frente la carrera de despegue y la de aterrizaje son más cortas. Lo mismo se aplica al lanzar a mano un ala fija.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n076",
+    "pregunta": "En un perfil alar, el borde de ataque es:",
+    "opciones": [
+      "El borde delantero, el primero que encuentra el aire",
+      "El borde trasero, por donde sale el aire",
+      "La superficie superior y curvada del ala",
+      "La punta exterior del ala, donde se forman torbellinos"
+    ],
+    "correcta": 0,
+    "explicacion": "Borde de ataque: delante. Borde de salida: detrás. Cuerda: la línea recta entre ambos.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n077",
+    "pregunta": "La superficie superior del ala se llama:",
+    "opciones": [
+      "Extradós",
+      "Intradós",
+      "Cuerda",
+      "Envergadura"
+    ],
+    "correcta": 0,
+    "explicacion": "Extradós: superficie superior. Intradós: inferior. Envergadura: distancia de punta a punta.",
+    "fuente": "Principios de vuelo",
+    "fueraDeNorma": true
+  }
+]

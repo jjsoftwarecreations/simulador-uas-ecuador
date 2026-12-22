@@ -1,0 +1,54 @@
+[
+  {
+    "titulo": "Las cifras viejas siguen circulando",
+    "texto": "Reglamentos de 2015 y 2020 hablaban de 9 km de aeródromos, 150 kg de máximo y prohibición total del vuelo nocturno. Hoy rigen las distancias del 101.195, el techo de 250 kg y la noche con luces. Si una opción trae 9 km, desconfía; si la plataforma la da como correcta, la clave está desactualizada."
+  },
+  {
+    "titulo": "Registro: '¿más de 250 g' o '250 g o más'?",
+    "texto": "La propia RDAC 101 se contradice: el 101.105 dice 'superior a 250 g' y el Apéndice 1 dice '250 g o más'. Un dron de exactamente 250 g quedaría en el limbo. En el examen, responde con la redacción del 101.105 (superior a 250 g) salvo que la pregunta cite el Apéndice."
+  },
+  {
+    "titulo": "Abierta: '¿hasta 4 kg' o 'inferior a 4 kg'?",
+    "texto": "101.060 dice 'hasta 4 kg'; 101.305(c) dice 'inferior a 4 kg'. Es una incoherencia menor de redacción; si aparece, la respuesta esperada casi siempre es '4 kg'."
+  },
+  {
+    "titulo": "Referencias rotas dentro de la norma",
+    "texto": "101.115(a)(15) remite a un 'Apéndice 6' que no existe (la autorización especial está en el Capítulo G y la CA-101-A), y 101.635 habla de la 'RDAC XXX'. Son errores de edición; si te preguntan dónde se regula la autorización especial, responde Capítulo G."
+  },
+  {
+    "titulo": "Bases militares: restringida, no prohibida",
+    "texto": "Por intuición muchos marcan 'prohibido', pero la RDAC 101 pone las bases militares y policiales en la lista de RESTRINGIDOS (se vuela con autorización de la institución). Lo prohibido son las 'zonas de seguridad del Estado' y las operaciones militares/policiales EN CURSO."
+  },
+  {
+    "titulo": "La nueva Ley Orgánica de Aviación Civil",
+    "texto": "Está vigente desde el 2 de octubre de 2026. Es posible que el banco de la DGAC aún no tenga preguntas sobre ella; si aparecen, recuerda: registro obligatorio desde 250 g, la DGAC regula y fiscaliza (art. 70) e infracciones leves, graves y muy graves con multas de hasta unos USD 14 460."
+  },
+  {
+    "titulo": "El METAR dice de dónde VIENE el viento",
+    "texto": "'18008KT' es viento del sur: sopla desde los 180° hacia el norte, a 8 nudos. Si una opción dice 'viento hacia el sur', es la trampa."
+  },
+  {
+    "titulo": "El aire húmedo es MENOS denso",
+    "texto": "El vapor de agua pesa menos que el aire seco. Más humedad = menos densidad = menos empuje. Por intuición mucha gente marca lo contrario."
+  },
+  {
+    "titulo": "La altura de la app no es la altura sobre el terreno",
+    "texto": "La app mide desde el punto de despegue. Desde un mirador sobre un valle puedes estar a más de 122 m AGL aunque la pantalla marque 60 m."
+  },
+  {
+    "titulo": "Techo de nubes: solo BKN y OVC",
+    "texto": "FEW y SCT no forman techo. Una capa BKN008 es un techo de 800 ft (unos 244 m)."
+  },
+  {
+    "titulo": "Claves dudosas en bancos que circulan",
+    "texto": "En bancos de la región hay ítems mal programados: 'la altura nunca varía' marcado como verdadero (es falso), 'la presión depende solo de la altitud' (también influyen la temperatura y la humedad) o 'Kp 4 = tormenta solar' (la tormenta geomagnética empieza en Kp 5). Si te sale uno así, elige la opción más completa y correcta."
+  },
+  {
+    "titulo": "Chicago no es la sede de la OACI",
+    "texto": "El Convenio se firmó en Chicago (1944), pero la sede está en Montreal."
+  },
+  {
+    "titulo": "760 no son hectopascales",
+    "texto": "La presión estándar es 1013,25 hPa = 29,92 inHg = 760 mmHg. Si te ofrecen '760 hPa', es incorrecta."
+  }
+]

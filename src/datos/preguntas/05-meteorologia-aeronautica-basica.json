@@ -1,0 +1,1374 @@
+[
+  {
+    "id": "q76",
+    "pregunta": "En un METAR, el grupo '18008KT' significa:",
+    "opciones": [
+      "Viento HACIA el 180° (sur) a 8 km/h",
+      "Viento DESDE el 180° (sur) a 8 nudos",
+      "Temperatura de 18 °C y rocío de 8 °C",
+      "Visibilidad de 8 km hacia el sur"
+    ],
+    "correcta": 1,
+    "explicacion": "Los vientos se reportan desde donde soplan, en grados verdaderos y en nudos (KT).",
+    "importa": "Leer METAR te dice si puedes volar antes de salir. 8 kt ≈ 15 km/h; compara con el límite de viento de tu dron.",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q77",
+    "pregunta": "En un METAR, '9999' indica:",
+    "opciones": [
+      "Visibilidad de 9 km",
+      "Visibilidad de 10 km o más",
+      "Techo de nubes de 9 999 ft",
+      "Presión 999 hPa"
+    ],
+    "correcta": 1,
+    "explicacion": "9999 = 10 km o más. Recuerda que la RDAC 101 exige al menos 5 km de visibilidad.",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q78",
+    "pregunta": "Cobertura 'BKN' en un METAR equivale a:",
+    "opciones": [
+      "1–2 octas",
+      "3–4 octas",
+      "5–7 octas",
+      "8 octas"
+    ],
+    "correcta": 2,
+    "explicacion": "FEW 1–2, SCT 3–4, BKN 5–7, OVC 8 octas. La altura viene en cientos de pies: BKN008 = 800 ft (≈ 240 m) sobre el aeródromo.",
+    "importa": "Con base de nubes baja no puedes subir a 122 m: la norma exige operar por debajo de la base de nubes (101.200).",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q79",
+    "pregunta": "¿Qué es CAVOK?",
+    "opciones": [
+      "Visibilidad ≥ 10 km, sin nubes bajo 5 000 ft ni CB, y sin fenómenos significativos",
+      "Viento en calma, cielo totalmente despejado y temperatura estándar",
+      "Cielo cubierto, techo por debajo de 1 500 ft y lluvia ligera continua",
+      "Aeródromo cerrado por una tormenta eléctrica en las cercanías"
+    ],
+    "correcta": 0,
+    "explicacion": "Ceiling And Visibility OK.",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q80",
+    "pregunta": "METAR vs TAF:",
+    "opciones": [
+      "METAR es la observación actual del aeródromo; TAF, su pronóstico",
+      "Son lo mismo; solo cambia el país que los emite",
+      "TAF es la observación actual; METAR, el pronóstico de 7 días",
+      "METAR es para aviones y TAF es el reporte para drones"
+    ],
+    "correcta": 0,
+    "explicacion": "El METAR se emite normalmente cada hora; el TAF cubre varias horas (p. ej. 24–30 h).",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q81",
+    "pregunta": "Un METAR con hora '1500Z' corresponde en Ecuador continental a:",
+    "opciones": [
+      "15:00",
+      "10:00",
+      "20:00",
+      "09:00"
+    ],
+    "correcta": 1,
+    "explicacion": "Z = UTC. Ecuador continental es UTC-5 (Galápagos UTC-6): 15:00Z − 5 = 10:00 locales.",
+    "importa": "La aviación trabaja siempre en UTC: NOTAM y METAR incluidos.",
+    "fuente": "Meteorología / Navegación",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q82",
+    "pregunta": "Si la temperatura y el punto de rocío están muy cercanos (p. ej. 17/16):",
+    "opciones": [
+      "Alta humedad: es probable la niebla o la nubosidad baja",
+      "Aire muy seco y caluroso durante todo el día",
+      "Viento fuerte con ráfagas durante las próximas horas de la tarde",
+      "Presión alta y cielo despejado asegurado"
+    ],
+    "correcta": 0,
+    "explicacion": "Cuando el aire se enfría hasta el punto de rocío se condensa: niebla, neblina o nubes bajas.",
+    "importa": "Típico en la costa al amanecer: con visibilidad bajo 5 km no se vuela.",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q83",
+    "pregunta": "¿Por qué no se vuela cerca de cumulonimbus (CB)?",
+    "opciones": [
+      "Generan turbulencia severa, ráfagas, rayos, lluvia intensa y granizo",
+      "Solo reducen la visibilidad, pero no generan turbulencia ni ráfagas",
+      "Bajan la temperatura y descargan las baterías",
+      "Solo afectan a los aviones grandes, no a los drones"
+    ],
+    "correcta": 0,
+    "explicacion": "Las ráfagas de salida de un CB pueden superar de lejos la capacidad del dron.",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q84",
+    "pregunta": "En general, el viento a 120 m de altura comparado con el de superficie es:",
+    "opciones": [
+      "Más fuerte, porque hay menos fricción con el terreno",
+      "Igual, porque el viento no cambia con la altura",
+      "Siempre nulo por encima de los 100 m",
+      "Más débil, porque el aire es menos denso"
+    ],
+    "correcta": 0,
+    "explicacion": "Cerca del suelo la fricción frena el aire. Un viento tranquilo en tierra puede ser fuerte arriba y dificultar el regreso.",
+    "importa": "Regla práctica: sale con el viento en contra, para regresar con viento a favor y la batería baja.",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q85",
+    "pregunta": "La brisa marina en la costa ecuatoriana:",
+    "opciones": [
+      "Sopla de mar a tierra durante el día, cuando la tierra se calienta más que el agua",
+      "Sopla de tierra a mar durante el día, cuando el mar está más caliente",
+      "Sopla solo de noche, desde el mar hacia la tierra",
+      "No existe en Ecuador por la ausencia de estaciones"
+    ],
+    "correcta": 0,
+    "explicacion": "De día: brisa de mar (mar → tierra). De noche: brisa de tierra (tierra → mar), generalmente más débil.",
+    "importa": "Si vuelas sobre el mar por la tarde, el viento puede empujar el dron hacia tierra… o dificultar el regreso si estás en tierra y el dron sobre el agua.",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q86",
+    "pregunta": "¿Qué combinación DISMINUYE la densidad del aire (empeora el rendimiento)?",
+    "opciones": [
+      "Baja altitud, frío y aire seco",
+      "Alta altitud, calor y humedad alta",
+      "Nivel del mar y frío",
+      "Presión alta y frío"
+    ],
+    "correcta": 1,
+    "explicacion": "Mayor altitud, temperatura y humedad → aire menos denso → menos empuje y más consumo.",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q87",
+    "pregunta": "El QNH es:",
+    "opciones": [
+      "El ajuste que hace que el altímetro indique la altitud sobre el nivel del mar",
+      "El ajuste que hace que el altímetro marque cero sobre la pista del aeródromo",
+      "La presión estándar de 1013,25 hPa para niveles de vuelo",
+      "La temperatura del aeródromo corregida a nivel del mar"
+    ],
+    "correcta": 0,
+    "explicacion": "QNH → altímetro marca altitud (MSL); QFE → marca altura sobre el aeródromo (cero en pista). En METAR aparece como Q1013 (hPa).",
+    "importa": "Tu dron mide altura relativa al punto de despegue (barómetro), no altitud MSL.",
+    "fuente": "Meteorología / Navegación",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q152",
+    "pregunta": "En un METAR, el grupo '27015G28KT' significa:",
+    "opciones": [
+      "Viento del 270° a 15 nudos con ráfagas de 28 nudos",
+      "Viento hacia el 270° a 15 km/h con ráfagas de 28 km/h",
+      "Viento del 270° a 15 nudos, variable entre 15 y 28°",
+      "Viento del 027° a 15 nudos con ráfagas de 28 nudos"
+    ],
+    "correcta": 0,
+    "explicacion": "Dirección de la que viene (270° = oeste), intensidad media 15 kt y ráfagas (G) de 28 kt, unos 52 km/h.",
+    "importa": "Las ráfagas, no el promedio, son las que superan la resistencia al viento de un dron pequeño.",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q153",
+    "pregunta": "En un METAR, ¿qué diferencia hay entre BR y FG?",
+    "opciones": [
+      "BR es neblina (de 1 000 a 5 000 m); FG es niebla (menos de 1 000 m)",
+      "BR es niebla (menos de 1 000 m); FG es neblina (de 1 000 a 5 000 m)",
+      "BR es lluvia ligera y FG es granizo pequeño",
+      "BR es brisa marina y FG es viento fuerte en ráfagas"
+    ],
+    "correcta": 0,
+    "explicacion": "Según la OACI, FG se informa con visibilidad menor de 1 000 m y BR con visibilidad entre 1 000 y 5 000 m.",
+    "importa": "Con BR o FG la visibilidad suele quedar por debajo de los 5 km que exige la RDAC 101.",
+    "fuente": "Meteorología; RDAC 101.215(a)(6)"
+  },
+  {
+    "id": "q154",
+    "pregunta": "El grupo '24/22' de un METAR indica:",
+    "opciones": [
+      "Hora de la observación: 24:22 UTC",
+      "Temperatura de 24 °C y punto de rocío de 22 °C",
+      "Viento de 24 nudos con ráfagas de 22 nudos",
+      "Visibilidad de 24 km y techo a 2 200 ft"
+    ],
+    "correcta": 1,
+    "explicacion": "Temperatura / punto de rocío. Una diferencia de solo 2 °C indica aire muy húmedo.",
+    "importa": "Diferencia pequeña entre temperatura y punto de rocío = riesgo de niebla o nubes bajas.",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q155",
+    "pregunta": "El código 'TS' en un METAR o TAF significa:",
+    "opciones": [
+      "Temperatura de superficie",
+      "Tormenta (thunderstorm)",
+      "Turbulencia severa",
+      "Viento del sur"
+    ],
+    "correcta": 1,
+    "explicacion": "TS indica tormenta eléctrica; suele ir con CB (cumulonimbus), ráfagas fuertes, lluvia intensa y a veces granizo.",
+    "importa": "Con TS en el área no se vuela.",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q156",
+    "pregunta": "En el grupo de viento de un METAR, 'VRB' indica:",
+    "opciones": [
+      "Viento de dirección variable",
+      "Viento muy fuerte con ráfagas",
+      "Visibilidad reducida por bruma",
+      "Viento de velocidad variable"
+    ],
+    "correcta": 0,
+    "explicacion": "VRB se usa cuando la dirección del viento es variable, normalmente con viento débil (por ejemplo, VRB03KT).",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q157",
+    "pregunta": "¿Qué efecto tienen las montañas y lomas sobre el viento?",
+    "opciones": [
+      "Generan turbulencia mecánica y corrientes descendentes a sotavento",
+      "Eliminan las ráfagas y estabilizan el viento a sotavento",
+      "Calman siempre el viento a ambos lados de la montaña",
+      "Solo desvían el viento sin generar turbulencia"
+    ],
+    "correcta": 0,
+    "explicacion": "El aire que cruza un relieve se vuelve turbulento y desciende del lado opuesto al viento (sotavento).",
+    "importa": "Volando en la Sierra, detrás de una loma el dron puede perder altura de golpe por una corriente descendente.",
+    "fuente": "Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q158",
+    "pregunta": "En un METAR, el grupo 'Q1012' corresponde a:",
+    "opciones": [
+      "QNH de 1012 hPa",
+      "Visibilidad de 1012 m",
+      "Hora 10:12",
+      "Nubes a 1012 ft"
+    ],
+    "correcta": 0,
+    "explicacion": "Q seguido de cuatro cifras es el QNH en hectopascales: el ajuste que hace que el altímetro indique la altitud sobre el nivel del mar.",
+    "fuente": "Navegación / Meteorología",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q161",
+    "pregunta": "En un METAR, la altura de la base de las nubes se expresa en:",
+    "opciones": [
+      "Metros",
+      "Cientos de pies",
+      "Kilómetros",
+      "Millas náuticas"
+    ],
+    "correcta": 1,
+    "explicacion": "Tres cifras en cientos de pies sobre el aeródromo: BKN008 = 800 ft, unos 244 m; SCT015 = 1 500 ft.",
+    "importa": "Si la base está a 300 ft (≈ 91 m), no puedes subir a 122 m: debes quedarte debajo de las nubes.",
+    "fuente": "Meteorología; RDAC 101.200(b)(5)"
+  },
+  {
+    "id": "n078",
+    "pregunta": "¿Cuál es la composición aproximada del aire seco?",
+    "opciones": [
+      "78 % nitrógeno, 21 % oxígeno y 1 % otros gases (argón, CO₂…)",
+      "78 % oxígeno, 21 % nitrógeno y 1 % otros gases (argón, vapor…)",
+      "50 % nitrógeno y 50 % oxígeno",
+      "21 % nitrógeno y 78 % dióxido de carbono"
+    ],
+    "correcta": 0,
+    "explicacion": "El vapor de agua es variable (de 0 a 4 %) y, aunque escaso, es el responsable de nubes, niebla y precipitación.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n079",
+    "pregunta": "¿En qué capa de la atmósfera ocurren casi todos los fenómenos meteorológicos?",
+    "opciones": [
+      "Troposfera",
+      "Estratosfera",
+      "Mesosfera",
+      "Termosfera"
+    ],
+    "correcta": 0,
+    "explicacion": "La troposfera va desde la superficie hasta la tropopausa. Contiene casi todo el vapor de agua y en ella la temperatura baja con la altura.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n080",
+    "pregunta": "El límite superior de la troposfera se llama:",
+    "opciones": [
+      "Tropopausa",
+      "Estratopausa",
+      "Ionosfera",
+      "Capa de ozono"
+    ],
+    "correcta": 0,
+    "explicacion": "Encima está la estratosfera, donde la temperatura deja de bajar y luego aumenta por el ozono.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n081",
+    "pregunta": "Sobre la zona ecuatorial, como Ecuador, la tropopausa está:",
+    "opciones": [
+      "Más alta que en los polos: alrededor de 16–18 km",
+      "Más baja que en los polos: alrededor de 8 km",
+      "A 11 km exactos en todo el planeta",
+      "A unos 50 km, igual que la estratopausa"
+    ],
+    "correcta": 0,
+    "explicacion": "El calentamiento ecuatorial eleva la tropopausa (unos 8 km en los polos). La atmósfera estándar usa 11 km como valor medio.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n082",
+    "pregunta": "La capa de ozono se encuentra principalmente en la:",
+    "opciones": [
+      "Estratosfera",
+      "Troposfera",
+      "Exosfera",
+      "Mesosfera"
+    ],
+    "correcta": 0,
+    "explicacion": "El ozono absorbe radiación ultravioleta y calienta la estratosfera.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n083",
+    "pregunta": "En la Atmósfera Estándar Internacional (ISA), al nivel del mar la temperatura y la presión son:",
+    "opciones": [
+      "15 °C y 1013,25 hPa",
+      "0 °C y 1000 hPa",
+      "20 °C y 1013,25 hPa",
+      "15 °C y 760 hPa"
+    ],
+    "correcta": 0,
+    "explicacion": "ISA al nivel medio del mar: 15 °C, 1013,25 hPa (29,92 inHg o 760 mmHg) y densidad de 1,225 kg/m³.",
+    "importa": "760 es la presión en milímetros de mercurio, no en hectopascales: es un distractor clásico.",
+    "fuente": "OACI, Atmósfera tipo (Doc 7488)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n084",
+    "pregunta": "En la atmósfera estándar, la temperatura en la troposfera disminuye con la altura a razón de:",
+    "opciones": [
+      "6,5 °C por km (unos 2 °C cada 1 000 ft)",
+      "1 °C por km",
+      "10 °C cada 100 m",
+      "No disminuye: se mantiene constante"
+    ],
+    "correcta": 0,
+    "explicacion": "Es el gradiente térmico vertical estándar, válido hasta la tropopausa (11 km), donde la ISA fija −56,5 °C.",
+    "fuente": "OACI, Atmósfera tipo (Doc 7488)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n085",
+    "pregunta": "Según la ISA, ¿qué temperatura corresponde a 3 000 m de altitud?",
+    "opciones": [
+      "Unos −4,5 °C",
+      "15 °C",
+      "Unos −20 °C",
+      "Unos 5 °C"
+    ],
+    "correcta": 0,
+    "explicacion": "15 °C − 6,5 °C × 3 = −4,5 °C. Es un valor teórico: en Ecuador la atmósfera real suele ser más cálida que la estándar.",
+    "fuente": "OACI, Atmósfera tipo (Doc 7488)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n086",
+    "pregunta": "La presión atmosférica es:",
+    "opciones": [
+      "La fuerza por unidad de superficie que ejerce el peso del aire",
+      "La cantidad de vapor de agua que contiene cada metro cúbico de aire",
+      "La velocidad del viento medida en superficie",
+      "La temperatura del aire medida a la sombra"
+    ],
+    "correcta": 0,
+    "explicacion": "Se mide con el barómetro, en hectopascales (hPa) o milibares (1 hPa = 1 mb), y también en pulgadas de mercurio.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n087",
+    "pregunta": "Al ascender en la atmósfera, la presión:",
+    "opciones": [
+      "Disminuye: cerca del mar, unos 1 hPa cada 8–9 m",
+      "Aumenta: unos 1 hPa cada 8–9 m",
+      "Se mantiene constante hasta los 3 000 m",
+      "Disminuye: unos 1 hPa cada kilómetro de ascenso"
+    ],
+    "correcta": 0,
+    "explicacion": "Cada vez hay menos aire encima. Hacia los 5 500 m (18 000 ft) la presión es más o menos la mitad que al nivel del mar.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n088",
+    "pregunta": "¿De qué depende la presión atmosférica en un lugar?",
+    "opciones": [
+      "De la altitud, la temperatura y la humedad del aire",
+      "Solo de la altitud del lugar sobre el nivel del mar",
+      "Solo de la hora del día y de la radiación del sol",
+      "Solo de la distancia al mar y de la marea"
+    ],
+    "correcta": 0,
+    "explicacion": "La altitud es el factor principal, pero el aire caliente y el húmedo son menos densos y modifican la presión: de ahí las zonas de alta y baja presión.",
+    "importa": "Hay bancos que dan como correcta 'solo la altitud'. La respuesta completa incluye temperatura y humedad: si la clave dice otra cosa, está incompleta.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n089",
+    "pregunta": "A igual presión y temperatura, el aire húmedo comparado con el aire seco es:",
+    "opciones": [
+      "Menos denso",
+      "Más denso",
+      "Igual de denso",
+      "Más pesado, porque el agua pesa más"
+    ],
+    "correcta": 0,
+    "explicacion": "La molécula de vapor de agua (18 g/mol) es más liviana que el aire seco (unos 29 g/mol). Al reemplazar aire seco por vapor, la mezcla pesa menos: la humedad reduce la densidad y el rendimiento.",
+    "importa": "Trampa clásica: por intuición se cree que el aire húmedo es 'más pesado'.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n090",
+    "pregunta": "La altitud densidad es:",
+    "opciones": [
+      "La altitud estándar que corresponde a la densidad real del aire",
+      "La altura sobre el terreno corregida por el viento y la temperatura",
+      "La altitud que indica el altímetro con el QNH",
+      "La altura de la base de las nubes más bajas"
+    ],
+    "correcta": 0,
+    "explicacion": "Con calor y humedad la altitud densidad es mayor que la real: la aeronave 'siente' que vuela más alto y rinde menos.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n091",
+    "pregunta": "En Quito (unos 2 850 m), la densidad del aire comparada con la del nivel del mar es aproximadamente:",
+    "opciones": [
+      "Un 25 % menor (cerca del 75 %)",
+      "Igual",
+      "El doble",
+      "Un 75 % menor (cerca del 25 %)"
+    ],
+    "correcta": 0,
+    "explicacion": "Según la atmósfera estándar, a 2 850 m la densidad ronda el 75 % de la del nivel del mar, y es menor aún en un día caluroso. Las hélices deben girar más rápido para dar el mismo empuje.",
+    "fuente": "OACI, Atmósfera tipo (Doc 7488)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n092",
+    "pregunta": "El ajuste QFE hace que el altímetro indique:",
+    "opciones": [
+      "Cero sobre la pista: altura sobre el aeródromo",
+      "La altitud sobre el nivel medio del mar",
+      "El nivel de vuelo con 1013,25 hPa",
+      "La elevación del punto más alto de la zona"
+    ],
+    "correcta": 0,
+    "explicacion": "QNH: altitud sobre el nivel medio del mar. QFE: altura sobre el aeródromo. 1013,25 hPa (QNE): niveles de vuelo.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n093",
+    "pregunta": "Con el altímetro ajustado a 1013,25 hPa, se vuela por:",
+    "opciones": [
+      "Niveles de vuelo (FL)",
+      "Altura sobre el terreno",
+      "Altitud QNH",
+      "Altura sobre el aeródromo"
+    ],
+    "correcta": 0,
+    "explicacion": "Al ajustar todos la presión estándar, las aeronaves en ruta comparten la misma referencia y se separan verticalmente aunque el QNH local cambie.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n094",
+    "pregunta": "Si una aeronave vuela de una zona de alta presión a otra de baja sin reajustar el altímetro, en realidad estará:",
+    "opciones": [
+      "Más baja de lo que indica el altímetro",
+      "Más alta de lo que indica el altímetro",
+      "Exactamente a la altitud indicada",
+      "Más baja solo si hace calor"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla: 'de alta a baja, cuidado abajo'. Algo parecido ocurre con el frío: en aire más frío que el estándar, la altitud real es menor que la indicada.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n095",
+    "pregunta": "La cantidad máxima de vapor de agua que puede contener el aire depende sobre todo de:",
+    "opciones": [
+      "Su temperatura: el aire caliente admite más vapor",
+      "Su presión: el aire a baja presión admite más vapor",
+      "La velocidad del viento que lo transporta",
+      "La hora del día, sin importar la temperatura"
+    ],
+    "correcta": 0,
+    "explicacion": "El aire caliente admite más vapor que el frío. Por eso el aire se satura al enfriarse, aunque no se le añada agua.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n096",
+    "pregunta": "El punto de rocío es:",
+    "opciones": [
+      "La temperatura a la que hay que enfriar el aire para que se sature",
+      "La temperatura máxima que alcanza el aire durante el día",
+      "La temperatura a la que la humedad relativa es del 50 %",
+      "La temperatura a la que el agua se congela en el suelo"
+    ],
+    "correcta": 0,
+    "explicacion": "Cuanto más cerca están la temperatura y el punto de rocío, mayor es la humedad relativa y más probable la niebla o las nubes bajas.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n097",
+    "pregunta": "Cuando el aire está saturado:",
+    "opciones": [
+      "Humedad relativa del 100 %: el vapor sobrante se condensa",
+      "Humedad relativa del 0 %: está completamente seco",
+      "Su temperatura es de 0 °C y se forma hielo",
+      "Está lloviendo en ese mismo momento"
+    ],
+    "correcta": 0,
+    "explicacion": "La saturación es necesaria para que se formen nubes, niebla o precipitación, pero no implica que llueva.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n098",
+    "pregunta": "Durante una noche despejada, si la cantidad de vapor no cambia, la humedad relativa:",
+    "opciones": [
+      "Aumenta, porque la temperatura baja hacia el punto de rocío",
+      "Disminuye, porque el aire nocturno es siempre más seco que el diurno",
+      "No cambia, porque el vapor es el mismo",
+      "Llega a cero al amanecer"
+    ],
+    "correcta": 0,
+    "explicacion": "Al bajar la temperatura, el aire se acerca a su punto de rocío y la humedad relativa sube. Por eso al amanecer es habitual el rocío y, a veces, la niebla.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n099",
+    "pregunta": "Los núcleos de condensación son:",
+    "opciones": [
+      "Partículas (sal, polvo, humo) sobre las que se condensa el vapor",
+      "Gotas grandes de lluvia que caen desde la base de las nubes",
+      "Cristales de hielo que se forman en el suelo durante la noche",
+      "Centros de baja presión que generan nubes a su alrededor"
+    ],
+    "correcta": 0,
+    "explicacion": "Sin ellos, el vapor necesitaría una sobresaturación muy alta para formar gotas.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n100",
+    "pregunta": "Las nubes, la niebla y el rocío tienen el mismo origen:",
+    "opciones": [
+      "La condensación del vapor al enfriarse el aire",
+      "La evaporación del agua del mar al calentarse",
+      "El aumento de la presión durante la noche",
+      "El calentamiento del suelo por el sol"
+    ],
+    "correcta": 0,
+    "explicacion": "Cambia solo el lugar donde ocurre: en altura (nubes), junto al suelo (niebla) o sobre las superficies (rocío).",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n101",
+    "pregunta": "¿Cuál es el principal mecanismo de formación de las nubes?",
+    "opciones": [
+      "El enfriamiento del aire húmedo que asciende y se expande",
+      "La compresión del aire húmedo que desciende",
+      "El calentamiento del aire húmedo por el sol",
+      "La disminución de la humedad del aire al subir en la atmósfera"
+    ],
+    "correcta": 0,
+    "explicacion": "El aire que sube se expande y se enfría hasta su punto de rocío. Puede subir por convección, por el relieve (orográfico), por un frente o por convergencia.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n102",
+    "pregunta": "El 'nivel de condensación' es:",
+    "opciones": [
+      "La altura donde el aire que sube llega a su punto de rocío",
+      "La altura del nivel medio del mar frente a la costa",
+      "La altura de la tropopausa sobre la zona ecuatorial",
+      "La altura de la cima de las nubes de tormenta (el yunque)"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la altura a la que el aire que sube se enfría hasta su punto de rocío y empieza a condensarse: la base de la nube. Por eso las nubes de convección tienen bases planas y bastante uniformes.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n103",
+    "pregunta": "Con 26 °C de temperatura y 18 °C de punto de rocío en superficie, la base aproximada de las nubes de convección es:",
+    "opciones": [
+      "Unos 1 000 m (alrededor de 3 200 ft)",
+      "Unos 100 m (alrededor de 330 ft)",
+      "Unos 3 000 m (alrededor de 10 000 ft)",
+      "Unos 8 000 m (alrededor de 26 000 ft)"
+    ],
+    "correcta": 0,
+    "explicacion": "Regla práctica: (T − Td) × 125 m (o × 400 ft). (26 − 18) × 125 = 1 000 m.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n104",
+    "pregunta": "¿Qué nubes son bajas (hasta unos 2 000 m)?",
+    "opciones": [
+      "Estratos, estratocúmulos y nimboestratos",
+      "Cirros, cirrocúmulos y cirroestratos",
+      "Altocúmulos y altoestratos",
+      "Solo los cumulonimbos"
+    ],
+    "correcta": 0,
+    "explicacion": "Altas (sobre unos 6 000 m, de hielo): Ci, Cc, Cs. Medias: Ac, As. Bajas: St, Sc y Ns (de base baja). De desarrollo vertical: Cu y Cb.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n105",
+    "pregunta": "Las nubes altas, de cristales de hielo y aspecto fibroso, son los:",
+    "opciones": [
+      "Cirros",
+      "Estratos",
+      "Cúmulos",
+      "Nimboestratos"
+    ],
+    "correcta": 0,
+    "explicacion": "No producen precipitación que llegue al suelo, pero su aumento puede anunciar un cambio de tiempo.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n106",
+    "pregunta": "¿Cuál es la nube más peligrosa para el vuelo?",
+    "opciones": [
+      "El cumulonimbo (Cb)",
+      "El cirro",
+      "El altoestrato",
+      "El estratocúmulo"
+    ],
+    "correcta": 0,
+    "explicacion": "Concentra turbulencia severa, corrientes verticales, ráfagas, rayos, granizo y lluvia intensa.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n107",
+    "pregunta": "La nube gris oscura, de base baja, que produce lluvia continua sobre una zona extensa, es el:",
+    "opciones": [
+      "Nimboestrato",
+      "Cúmulo de buen tiempo",
+      "Cirrocúmulo",
+      "Altocúmulo lenticular"
+    ],
+    "correcta": 0,
+    "explicacion": "El Ns da precipitación continua; el Cb da chubascos y tormentas; el St, llovizna.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n108",
+    "pregunta": "Los altocúmulos lenticulares (en forma de lente) sobre una cordillera indican:",
+    "opciones": [
+      "Ondas de montaña: viento fuerte en altura y posible turbulencia",
+      "Buen tiempo, calma y aire muy estable en todas las capas",
+      "Niebla de radiación inminente en los valles cercanos",
+      "Llovizna débil y continua durante el resto del día"
+    ],
+    "correcta": 0,
+    "explicacion": "Se forman en las crestas de las ondas que genera el viento al cruzar las montañas. A sotavento puede haber rotores muy turbulentos.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n109",
+    "pregunta": "Los cúmulos de buen tiempo (pequeños, de base plana) indican:",
+    "opciones": [
+      "Convección moderada: aire algo inestable y turbulencia ligera",
+      "Tormenta eléctrica inminente en menos de una hora sobre la zona",
+      "Aire totalmente estable y sin turbulencia",
+      "Niebla en formación sobre la superficie"
+    ],
+    "correcta": 0,
+    "explicacion": "Si crecen en vertical durante la tarde, pueden convertirse en cúmulos congestos y en cumulonimbos.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n110",
+    "pregunta": "Una masa de aire INESTABLE se caracteriza por:",
+    "opciones": [
+      "Nubes de desarrollo vertical, turbulencia y chubascos",
+      "Nubes en capas, aire tranquilo y mala visibilidad",
+      "Niebla persistente y llovizna durante todo el día",
+      "Cielo totalmente despejado y sin turbulencia"
+    ],
+    "correcta": 0,
+    "explicacion": "El aire que sube sigue subiendo solo: forma cúmulos y, con humedad, tormentas.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n111",
+    "pregunta": "El aire húmedo e inestable suele producir:",
+    "opciones": [
+      "Turbulencia y chubascos, incluso tormentas",
+      "Calma, cielo despejado y buena visibilidad",
+      "Niebla de radiación y calima al amanecer",
+      "Calima seca, sin nubes ni precipitación"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la combinación que favorece el desarrollo de cúmulos y cumulonimbos.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n112",
+    "pregunta": "Una inversión térmica es una capa en la que:",
+    "opciones": [
+      "La temperatura aumenta con la altura",
+      "La temperatura baja muy rápido con la altura",
+      "La presión aumenta con la altura",
+      "No hay humedad"
+    ],
+    "correcta": 0,
+    "explicacion": "Es una capa muy estable: atrapa humo, polvo y humedad (mala visibilidad, smog, niebla) y en su límite puede haber cizalladura.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n113",
+    "pregunta": "Con aire ESTABLE se espera:",
+    "opciones": [
+      "Nubes en capas, poca turbulencia y visibilidad reducida",
+      "Cumulonimbos, granizo y fuertes corrientes verticales",
+      "Ráfagas fuertes y turbulencia térmica intensa",
+      "Excelente visibilidad y cúmulos de gran desarrollo"
+    ],
+    "correcta": 0,
+    "explicacion": "El aire estable se resiste a subir: las nubes se extienden en capas y los contaminantes quedan cerca del suelo.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n114",
+    "pregunta": "La escala de Beaufort mide:",
+    "opciones": [
+      "La fuerza del viento por sus efectos visibles (0 a 12)",
+      "La temperatura del aire por la sensación térmica",
+      "La visibilidad horizontal en kilómetros",
+      "La humedad relativa del aire en porcentaje"
+    ],
+    "correcta": 0,
+    "explicacion": "0 es calma; 12, huracán. Ayuda a estimar el viento sin anemómetro, por ejemplo mirando árboles, banderas o el mar.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n115",
+    "pregunta": "El viento se origina principalmente por:",
+    "opciones": [
+      "Diferencias de presión por el calentamiento desigual",
+      "La atracción gravitatoria de la Luna sobre el aire",
+      "El arrastre de las corrientes marinas sobre el aire",
+      "La rotación de la Tierra, sin importar la presión"
+    ],
+    "correcta": 0,
+    "explicacion": "El sol calienta de forma desigual tierra, mar y latitudes; eso crea diferencias de presión y el aire se mueve para compensarlas.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n116",
+    "pregunta": "De forma general, el viento sopla:",
+    "opciones": [
+      "De las altas presiones hacia las bajas presiones",
+      "De las bajas presiones hacia las altas",
+      "Siempre desde el norte hacia el ecuador",
+      "Siempre paralelo a la costa, de norte a sur"
+    ],
+    "correcta": 0,
+    "explicacion": "La fuerza del gradiente de presión empuja el aire de alta a baja. La rotación terrestre (Coriolis) lo desvía, salvo cerca del ecuador, donde ese efecto es casi nulo.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n117",
+    "pregunta": "En una carta meteorológica, isobaras muy juntas indican:",
+    "opciones": [
+      "Viento fuerte",
+      "Calma",
+      "Lluvia segura",
+      "Temperatura alta"
+    ],
+    "correcta": 0,
+    "explicacion": "Las isobaras unen puntos de igual presión. Si están juntas, la presión cambia mucho en poca distancia y el viento es intenso.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n118",
+    "pregunta": "Una ráfaga es:",
+    "opciones": [
+      "Un aumento brusco y breve de la velocidad del viento respecto a su media",
+      "Un viento constante que sopla desde el mar por la tarde",
+      "Un cambio lento y permanente de la dirección y la fuerza del viento",
+      "Una caída rápida de la presión antes de una tormenta"
+    ],
+    "correcta": 0,
+    "explicacion": "En el METAR se indica con 'G' cuando la velocidad máxima supera la media en 10 nudos o más, por ejemplo 15G28KT.",
+    "fuente": "Meteorología aeronáutica general; OACI, Anexo 3 (códigos METAR/TAF)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n119",
+    "pregunta": "La cizalladura del viento (wind shear) es:",
+    "opciones": [
+      "Un cambio brusco del viento (dirección o velocidad) en poca distancia",
+      "Un viento que sopla siempre del este en la zona tropical",
+      "Un viento constante y uniforme en toda la capa de aire",
+      "El viento medido a 10 m de altura sobre la pista principal"
+    ],
+    "correcta": 0,
+    "explicacion": "Puede darse a cualquier altura y en cualquier dirección: bajo tormentas, en frentes, en inversiones térmicas y cerca del relieve.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n120",
+    "pregunta": "Una microrráfaga (microburst) es:",
+    "opciones": [
+      "Una descendente intensa y localizada que se expande al llegar al suelo",
+      "Un viento suave que baja por las laderas de las montañas de noche",
+      "Una corriente ascendente que forma cúmulos pequeños de buen tiempo",
+      "La brisa marina que sopla del mar hacia la tierra al mediodía"
+    ],
+    "correcta": 0,
+    "explicacion": "Suele asociarse a tormentas y dura pocos minutos (5 a 15), pero sus vientos pueden derribar un dron o una aeronave.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n121",
+    "pregunta": "La brisa de tierra (terral) sopla:",
+    "opciones": [
+      "De noche, de tierra al mar, porque la tierra se enfría más rápido",
+      "De día, del mar a la tierra, porque la tierra se calienta más",
+      "De noche, del mar a la tierra, porque el mar se enfría más",
+      "Siempre paralela a la costa, sin importar la hora"
+    ],
+    "correcta": 0,
+    "explicacion": "De día la tierra se calienta más que el mar y la brisa marina entra hacia tierra; de noche el proceso se invierte.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n122",
+    "pregunta": "Durante el día, el viento de valle (anabático):",
+    "opciones": [
+      "Sube por las laderas porque el sol las calienta",
+      "Baja por las laderas porque el aire se enfría",
+      "Sopla de un valle a otro cruzando la cordillera",
+      "Sopla solo de noche, desde las cumbres"
+    ],
+    "correcta": 0,
+    "explicacion": "De día el aire calentado asciende por las laderas (anabático). De noche el aire frío y denso desciende (catabático).",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n123",
+    "pregunta": "El efecto Venturi del viento se nota:",
+    "opciones": [
+      "Entre edificios o en un cañón: el viento se acelera",
+      "En campo abierto: el viento se frena",
+      "Detrás de un edificio: el viento se calma",
+      "Bajo la lluvia: el viento cambia de dirección"
+    ],
+    "correcta": 0,
+    "explicacion": "Al estrecharse el paso, el aire acelera. Entre edificios altos un dron puede encontrar rachas mucho más fuertes que en la calle abierta.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n124",
+    "pregunta": "La turbulencia mecánica se produce por:",
+    "opciones": [
+      "El paso del viento sobre obstáculos: edificios, árboles, relieve",
+      "El calentamiento del suelo por el sol fuerte del mediodía",
+      "La caída de la presión atmosférica antes de una tormenta",
+      "El exceso de humedad en las capas bajas de la atmósfera"
+    ],
+    "correcta": 0,
+    "explicacion": "La turbulencia térmica, en cambio, se debe al calentamiento del suelo (convección), sobre todo al mediodía.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n125",
+    "pregunta": "Para evitar la turbulencia térmica conviene volar:",
+    "opciones": [
+      "Temprano en la mañana o al final de la tarde",
+      "Al mediodía, cuando el sol está más alto",
+      "Sobre asfalto caliente y con sol directo",
+      "Sobre terrenos oscuros recién quemados"
+    ],
+    "correcta": 0,
+    "explicacion": "La convección es más intensa cuando el sol está más alto y el suelo más caliente.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n126",
+    "pregunta": "Cerca del ecuador, como en Ecuador, el efecto Coriolis es:",
+    "opciones": [
+      "Prácticamente nulo: por eso no se forman huracanes aquí",
+      "Máximo: por eso los vientos giran tan rápido",
+      "Igual que en los polos, en toda la Tierra",
+      "Contrario al de los polos, desviando a la izquierda"
+    ],
+    "correcta": 0,
+    "explicacion": "Coriolis vale cero en el ecuador y es máximo en los polos. Sin él, los ciclones tropicales no se organizan a menos de unos 5° de latitud.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n127",
+    "pregunta": "Una zona de baja presión (borrasca) se asocia normalmente a:",
+    "opciones": [
+      "Aire ascendente, nubosidad y mal tiempo",
+      "Aire descendente, cielo despejado y buen tiempo",
+      "Calma total y cielo despejado durante días",
+      "Heladas seguras en la sierra y la costa"
+    ],
+    "correcta": 0,
+    "explicacion": "En las altas presiones (anticiclones) el aire desciende, se calienta y se seca: tiempo estable.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n128",
+    "pregunta": "La niebla es:",
+    "opciones": [
+      "Una nube en contacto con el suelo, con visibilidad menor de 1 000 m",
+      "Humo de incendios que reduce la visibilidad a menos de 5 km",
+      "Lluvia muy intensa que reduce la visibilidad a menos de 1 000 m",
+      "Polvo en suspensión que reduce la visibilidad a menos de 1 km"
+    ],
+    "correcta": 0,
+    "explicacion": "Está formada por gotitas de agua (o cristales de hielo). Con visibilidad entre 1 000 y 5 000 m se llama neblina (BR).",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n129",
+    "pregunta": "La niebla de radiación se forma típicamente:",
+    "opciones": [
+      "En noches despejadas, con viento débil y humedad alta",
+      "Con viento fuerte y cielo cubierto por la tarde",
+      "Al mediodía sobre el mar, con sol intenso",
+      "Solo en las montañas nevadas de la sierra"
+    ],
+    "correcta": 0,
+    "explicacion": "Se disipa por la mañana, cuando el sol calienta el suelo. Es frecuente en valles y zonas bajas.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n130",
+    "pregunta": "La niebla de advección se forma cuando:",
+    "opciones": [
+      "Aire cálido y húmedo se desplaza sobre una superficie más fría",
+      "Aire seco desciende y se calienta por compresión",
+      "El sol calienta el suelo húmedo por la mañana y lo evapora",
+      "Llueve con intensidad sobre un terreno caliente"
+    ],
+    "correcta": 0,
+    "explicacion": "Es habitual en costas y, a diferencia de la de radiación, puede persistir aunque haya viento.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n131",
+    "pregunta": "La niebla orográfica (de ladera) se produce cuando:",
+    "opciones": [
+      "El aire húmedo sube por una montaña y se enfría hasta saturarse",
+      "El aire baja por la ladera y se calienta por compresión",
+      "Un incendio forestal llena el valle de humo",
+      "El agua del suelo se evapora durante la noche"
+    ],
+    "correcta": 0,
+    "explicacion": "Es muy común en las estribaciones andinas: la nube 'se pega' a la ladera.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n132",
+    "pregunta": "La calima (bruma seca, código HZ) se debe a:",
+    "opciones": [
+      "Partículas secas en suspensión: polvo, humo o sal",
+      "Gotitas de agua en suspensión cerca del suelo",
+      "Cristales de hielo en suspensión a baja altura",
+      "Granizo pequeño que cae de los cúmulos"
+    ],
+    "correcta": 0,
+    "explicacion": "Reduce la visibilidad sin que haya humedad alta. La neblina (BR), en cambio, es de gotitas de agua.",
+    "fuente": "Meteorología aeronáutica general; OACI, Anexo 3 (códigos METAR/TAF)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n133",
+    "pregunta": "Después del paso de un frente frío, la visibilidad suele ser:",
+    "opciones": [
+      "Buena",
+      "Muy mala por niebla",
+      "Nula",
+      "Igual que antes del frente"
+    ],
+    "correcta": 0,
+    "explicacion": "Llega aire más frío y limpio, en general inestable: buena visibilidad fuera de los chubascos.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n134",
+    "pregunta": "Al paso de un frente frío es típico:",
+    "opciones": [
+      "Cumulonimbos, chubascos, ráfagas, rolada del viento y bajada de temperatura",
+      "Estratos y lluvia débil y continua durante varios días seguidos",
+      "Cielo despejado, viento en calma y aumento de la temperatura",
+      "Niebla de radiación y calima persistente durante toda la mañana"
+    ],
+    "correcta": 0,
+    "explicacion": "El aire frío, más denso, levanta de golpe al aire cálido. Durante el paso el viento aumenta y rola; después, aire más frío, presión en ascenso y buena visibilidad.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n135",
+    "pregunta": "Un frente cálido suele traer:",
+    "opciones": [
+      "Nubes en capas que bajan poco a poco y lluvia continua",
+      "Tormentas fuertes y breves con ráfagas y granizo",
+      "Aire muy seco, cielo despejado y buena visibilidad",
+      "Cúmulos aislados y chubascos dispersos por la tarde"
+    ],
+    "correcta": 0,
+    "explicacion": "El aire cálido sube suavemente sobre el frío a lo largo de cientos de kilómetros.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n136",
+    "pregunta": "Un halo alrededor del Sol o de la Luna se debe a:",
+    "opciones": [
+      "Cirroestratos (cristales de hielo); puede anunciar un frente cálido",
+      "Niebla de radiación; anuncia buen tiempo al día siguiente",
+      "Cúmulos de buen tiempo; indica aire inestable",
+      "Polvo del suelo; anuncia viento fuerte en superficie"
+    ],
+    "correcta": 0,
+    "explicacion": "La luz se refracta en los cristales de hielo de los Cs.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n137",
+    "pregunta": "Para que se forme una tormenta se necesitan:",
+    "opciones": [
+      "Humedad abundante, aire inestable y un mecanismo de ascenso",
+      "Aire seco, aire estable y una zona de alta presión",
+      "Viento fuerte, aire frío y cielo totalmente despejado",
+      "Alta presión, calma y temperatura baja en superficie"
+    ],
+    "correcta": 0,
+    "explicacion": "El ascenso puede venir del calentamiento del suelo, del relieve, de un frente o de la convergencia de vientos.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n138",
+    "pregunta": "En la etapa de cúmulo (desarrollo) de una tormenta predominan:",
+    "opciones": [
+      "Las corrientes ascendentes",
+      "Las corrientes descendentes",
+      "La calma",
+      "La lluvia intensa"
+    ],
+    "correcta": 0,
+    "explicacion": "La nube crece rápido hacia arriba alimentada por el aire cálido y húmedo que sube.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n139",
+    "pregunta": "La etapa de madurez de una tormenta comienza cuando:",
+    "opciones": [
+      "Empieza a caer precipitación de la base de la nube",
+      "Aparece el primer cúmulo en el cielo",
+      "La nube empieza a disiparse por arriba",
+      "Se forma el yunque y cesan las descendentes"
+    ],
+    "correcta": 0,
+    "explicacion": "En madurez conviven corrientes ascendentes y descendentes: es la fase más violenta (rayos, granizo, ráfagas, microrráfagas). En la disipación predominan las descendentes.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n140",
+    "pregunta": "¿Qué fenómeno se asocia siempre a una tormenta?",
+    "opciones": [
+      "El rayo, con su trueno",
+      "La niebla de advección",
+      "La nieve",
+      "La calma total"
+    ],
+    "correcta": 0,
+    "explicacion": "Por definición, una tormenta tiene actividad eléctrica (código TS en el METAR).",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n141",
+    "pregunta": "Ves un relámpago y oyes el trueno 6 segundos después. La tormenta está aproximadamente a:",
+    "opciones": [
+      "2 km",
+      "6 km",
+      "600 m",
+      "20 km"
+    ],
+    "correcta": 0,
+    "explicacion": "El sonido recorre unos 340 m/s, unos 3 segundos por kilómetro: 6 s ≈ 2 km. Suspende el vuelo y espera unos 30 minutos después del último trueno.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n142",
+    "pregunta": "El granizo es característico de:",
+    "opciones": [
+      "Los cumulonimbos, incluso fuera de la nube bajo el yunque",
+      "Los estratos bajos que cubren la costa en la mañana",
+      "La niebla de radiación que se forma en los valles",
+      "Los cirros de gran altura formados por hielo"
+    ],
+    "correcta": 0,
+    "explicacion": "Las fuertes corrientes ascendentes mantienen las piedras de hielo creciendo hasta que su peso las hace caer.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n143",
+    "pregunta": "Para que se forme hielo (engelamiento) en hélices o estructura se necesita:",
+    "opciones": [
+      "Humedad visible y temperatura igual o inferior a 0 °C",
+      "Aire seco y temperatura superior a 10 °C",
+      "Viento fuerte y racheado con cualquier temperatura",
+      "Alta presión y cielo despejado"
+    ],
+    "correcta": 0,
+    "explicacion": "Las gotas subfundidas se congelan al chocar. Puede ocurrir en páramos o en vuelos altos de la sierra, y casi ningún dron está preparado para ello.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n144",
+    "pregunta": "En un TAF, el grupo 'TEMPO' indica:",
+    "opciones": [
+      "Fluctuaciones temporales durante parte del período pronosticado",
+      "Un cambio gradual y permanente de las condiciones",
+      "La temperatura máxima prevista para el día",
+      "Que el aeródromo estará cerrado temporalmente por mal tiempo"
+    ],
+    "correcta": 0,
+    "explicacion": "TEMPO: cambios temporales (cada uno de menos de una hora). BECMG: cambio gradual que se mantiene. FM: a partir de una hora. PROB30/40: probabilidad.",
+    "fuente": "OACI, Anexo 3 (códigos METAR/TAF)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n145",
+    "pregunta": "En un TAF, 'BECMG' significa:",
+    "opciones": [
+      "Cambio gradual a nuevas condiciones que se mantienen",
+      "Probabilidad del 30 % de que ocurra el fenómeno",
+      "Fluctuaciones temporales de menos de una hora",
+      "Informe especial por cambio brusco del tiempo"
+    ],
+    "correcta": 0,
+    "explicacion": "El cambio ocurre poco a poco dentro del intervalo indicado y las nuevas condiciones continúan después.",
+    "fuente": "OACI, Anexo 3 (códigos METAR/TAF)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n146",
+    "pregunta": "Decodifica 'SEMT 171500Z 22012KT 9999 SCT020 28/22 Q1010 NOSIG'. ¿Cuál es la base de las nubes?",
+    "opciones": [
+      "2 000 ft (unos 610 m), nubes dispersas (3–4 octas)",
+      "200 ft (unos 61 m), nubes dispersas (3–4 octas)",
+      "20 000 ft (unos 6 100 m), cielo cubierto (8 octas)",
+      "2 000 m (unos 6 560 ft), pocas nubes (1–2 octas)"
+    ],
+    "correcta": 0,
+    "explicacion": "SCT020 = dispersas a 020 × 100 = 2 000 ft. El resto: día 17 a las 15:00 UTC, viento del 220° a 12 kt, visibilidad de 10 km o más, 28 °C con rocío de 22 °C, QNH 1010 hPa y sin cambios importantes previstos (NOSIG).",
+    "fuente": "OACI, Anexo 3 (códigos METAR/TAF)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n147",
+    "pregunta": "En un METAR, '-RA' significa:",
+    "opciones": [
+      "Lluvia ligera",
+      "Lluvia fuerte",
+      "Llovizna",
+      "Fin de la lluvia"
+    ],
+    "correcta": 0,
+    "explicacion": "'-' ligera, sin signo moderada, '+' fuerte. RA lluvia, DZ llovizna, SHRA chubascos de lluvia, TSRA tormenta con lluvia.",
+    "fuente": "OACI, Anexo 3 (códigos METAR/TAF)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n148",
+    "pregunta": "En un METAR, 'VC' (por ejemplo VCSH) indica que el fenómeno está:",
+    "opciones": [
+      "En las proximidades del aeródromo (8–16 km), no sobre él",
+      "Justo sobre la pista o en el punto de referencia del aeródromo",
+      "A más de 50 km, fuera del área de control terminal",
+      "Pronosticado para las próximas 24 horas en el TAF"
+    ],
+    "correcta": 0,
+    "explicacion": "VCSH: chubascos en las cercanías. VCTS: tormenta en las cercanías.",
+    "fuente": "OACI, Anexo 3 (códigos METAR/TAF)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n149",
+    "pregunta": "El techo de nubes es la base de la capa más baja que:",
+    "opciones": [
+      "Cubre más de la mitad del cielo (BKN u OVC) bajo 6 000 m",
+      "Tiene cualquier cantidad de nubes, incluso FEW",
+      "Contiene cumulonimbos, sin importar su cobertura",
+      "Cubre 1 o 2 octas (FEW) por debajo de 1 500 m"
+    ],
+    "correcta": 0,
+    "explicacion": "FEW y SCT no forman techo. Una capa BKN a 008 (800 ft, unos 244 m) es un techo bajo.",
+    "fuente": "OACI, Anexo 2 (definición de techo de nubes)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n150",
+    "pregunta": "Un METAR informa 'VA'. ¿Qué significa?",
+    "opciones": [
+      "Ceniza volcánica: no se vuela",
+      "Viento variable en dirección",
+      "Visibilidad en aumento",
+      "Vapor de agua en altura"
+    ],
+    "correcta": 0,
+    "explicacion": "En Ecuador las erupciones (Sangay, Reventador, Cotopaxi) pueden afectar zonas amplias. La ceniza es abrasiva y conductora: daña motores, sensores y lentes.",
+    "fuente": "OACI, Anexo 3 (códigos METAR/TAF)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n151",
+    "pregunta": "Un SPECI es:",
+    "opciones": [
+      "Un informe especial que se emite cuando el tiempo cambia de forma importante",
+      "Un pronóstico de área para los vuelos a baja altura de la región",
+      "Un aviso temporal sobre cambios en instalaciones o servicios",
+      "Un informe de un piloto sobre turbulencia o hielo en ruta"
+    ],
+    "correcta": 0,
+    "explicacion": "El METAR es periódico (cada hora o media hora); el SPECI se emite cuando las condiciones cambian de forma importante.",
+    "fuente": "OACI, Anexo 3 (códigos METAR/TAF)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n152",
+    "pregunta": "En un METAR, 'NSC' significa:",
+    "opciones": [
+      "Sin nubes significativas",
+      "Nubes de tormenta",
+      "Niebla sobre la costa",
+      "Nieve"
+    ],
+    "correcta": 0,
+    "explicacion": "Se usa cuando no hay nubes de importancia operacional ni CB/TCU, y no corresponde CAVOK.",
+    "fuente": "OACI, Anexo 3 (códigos METAR/TAF)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n153",
+    "pregunta": "En la costa ecuatoriana, durante la temporada seca (más o menos de junio a noviembre), es frecuente:",
+    "opciones": [
+      "Estratos y garúa, por la corriente fría de Humboldt",
+      "Tormentas eléctricas diarias por la tarde",
+      "Cielo despejado y calor extremo todos los días",
+      "Paso frecuente de huracanes desde el Caribe"
+    ],
+    "correcta": 0,
+    "explicacion": "El agua fría estabiliza el aire costero: se forman nubes bajas y llovizna (garúa). Ojo con la base de nubes baja y la humedad en los equipos.",
+    "fuente": "Meteorología aeronáutica general (clima de Ecuador)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n154",
+    "pregunta": "La Zona de Convergencia Intertropical (ZCIT) es:",
+    "opciones": [
+      "La franja ecuatorial donde convergen los alisios, con nubes convectivas y lluvias",
+      "Una franja de altas presiones con cielo despejado y viento en calma permanente",
+      "Una corriente marina fría que baja por la costa del Pacífico",
+      "El límite superior de la atmósfera sobre la línea ecuatorial"
+    ],
+    "correcta": 0,
+    "explicacion": "Su desplazamiento estacional marca las épocas lluviosas de la región ecuatorial.",
+    "fuente": "Meteorología aeronáutica general",
+    "fueraDeNorma": true
+  }
+]

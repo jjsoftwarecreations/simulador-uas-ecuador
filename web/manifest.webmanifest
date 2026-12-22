@@ -1,0 +1,15 @@
+{
+  "name": "Simulador UAS Ecuador",
+  "short_name": "Simulador UAS",
+  "description": "Estudia para el examen teórico de piloto a distancia (drones) en Ecuador.",
+  "lang": "es-EC",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0E2340",
+  "theme_color": "#0E2340",
+  "icons": [
+    { "src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "iconos/icono-relleno-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

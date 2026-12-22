@@ -1,0 +1,407 @@
+[
+  {
+    "id": "q99",
+    "pregunta": "Un piloto a distancia capacitado bajo la RDAC 101, ¿puede transmitir en las frecuencias ATC?",
+    "opciones": [
+      "No; solo mantiene escucha permanente cuando se le exige",
+      "Sí, siempre que tenga una radio VHF homologada",
+      "Sí, pero únicamente en una emergencia",
+      "Sí, si la torre lo autoriza por teléfono antes del vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "101.425 (nota): ningún piloto a distancia capacitado bajo esta regulación está autorizado a transmitir en frecuencias aeronáuticas ATC.",
+    "importa": "Pregunta trampa: la radio VHF es para ESCUCHAR y conocer el tráfico, no para hablar.",
+    "fuente": "RDAC 101.425"
+  },
+  {
+    "id": "q100",
+    "pregunta": "Cerca de pistas, helipuertos o aeródromos SIN ATS (fuera de espacio controlado), ¿qué frecuencia se escucha?",
+    "opciones": [
+      "121,5 MHz",
+      "123,45 MHz",
+      "126,3 MHz",
+      "118,1 MHz"
+    ],
+    "correcta": 1,
+    "explicacion": "101.425(a)(2): 123,45 MHz con escucha permanente.",
+    "fuente": "RDAC 101.425(a)(2)"
+  },
+  {
+    "id": "q101",
+    "pregunta": "En zonas con fumigación agrícola tripulada, ¿qué frecuencia se escucha?",
+    "opciones": [
+      "123,45 MHz",
+      "121,5 MHz",
+      "126,3 MHz",
+      "130,0 MHz"
+    ],
+    "correcta": 2,
+    "explicacion": "101.425(a)(3): 126,3 MHz, ampliamente usada por la aviación agrícola en Ecuador.",
+    "importa": "Si llegas a hacer aspersión con drones en zonas bananeras, esta es la frecuencia.",
+    "fuente": "RDAC 101.425(a)(3)"
+  },
+  {
+    "id": "q102",
+    "pregunta": "La frecuencia internacional de emergencia aeronáutica VHF es:",
+    "opciones": [
+      "118,0 MHz",
+      "121,5 MHz",
+      "123,45 MHz",
+      "136,975 MHz"
+    ],
+    "correcta": 1,
+    "explicacion": "121,5 MHz (guardia de emergencia).",
+    "fuente": "Radiotelefonía",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q103",
+    "pregunta": "La banda VHF aeronáutica de comunicaciones está en el rango aproximado de:",
+    "opciones": [
+      "88–108 MHz",
+      "118–137 MHz",
+      "2,4 GHz",
+      "430–440 MHz"
+    ],
+    "correcta": 1,
+    "explicacion": "Para escuchar ATC necesitas un receptor portátil de banda aérea (101.410(e)).",
+    "fuente": "Radiotelefonía; RDAC 101.410(e)"
+  },
+  {
+    "id": "q104",
+    "pregunta": "En alfabeto fonético OACI, 'SEMT' se deletrea:",
+    "opciones": [
+      "Sam – Eco – Mike – Tom",
+      "Sierra – Echo – Mike – Tango",
+      "Sugar – Easy – Mary – Tare",
+      "Sierra – Edward – Mike – Tango"
+    ],
+    "correcta": 1,
+    "explicacion": "Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu. El 9 se pronuncia 'niner'.",
+    "fuente": "Radiotelefonía",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q105",
+    "pregunta": "Diferencia entre MAYDAY y PAN PAN:",
+    "opciones": [
+      "MAYDAY = socorro (peligro grave e inminente); PAN PAN = urgencia",
+      "Son equivalentes: cualquiera de las dos indica socorro inmediato",
+      "PAN PAN = socorro (peligro grave e inminente); MAYDAY = urgencia",
+      "MAYDAY solo se usa en el mar y PAN PAN solo en la aviación"
+    ],
+    "correcta": 0,
+    "explicacion": "Se repiten tres veces al inicio del mensaje.",
+    "importa": "Si escuchas un MAYDAY en la frecuencia mientras vuelas, aterriza y libera el espacio.",
+    "fuente": "Radiotelefonía",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q163",
+    "pregunta": "En fraseología aeronáutica, 'WILCO' significa:",
+    "opciones": [
+      "He comprendido su mensaje y lo cumpliré",
+      "He recibido toda su última transmisión",
+      "Repita su mensaje, no lo entendí",
+      "Espere, lo llamaré en un momento"
+    ],
+    "correcta": 0,
+    "explicacion": "WILCO es la abreviatura de 'will comply'. ROGER solo confirma la recepción; para sí o no se usa AFFIRM o NEGATIVE.",
+    "fuente": "Radiotelefonía",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q164",
+    "pregunta": "En fraseología aeronáutica, 'ROGER' significa:",
+    "opciones": [
+      "He recibido toda su última transmisión",
+      "He comprendido su mensaje y lo cumpliré",
+      "Sí, afirmativo a su pregunta",
+      "Fin de la comunicación, no espero respuesta"
+    ],
+    "correcta": 0,
+    "explicacion": "ROGER solo confirma que se recibió el mensaje. No responde una pregunta ni implica cumplimiento (eso es WILCO).",
+    "fuente": "Radiotelefonía",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q165",
+    "pregunta": "Una aeronave que selecciona el código de transpondedor 7700 indica:",
+    "opciones": [
+      "Falla de comunicaciones",
+      "Emergencia",
+      "Interferencia ilícita",
+      "Vuelo VFR normal"
+    ],
+    "correcta": 1,
+    "explicacion": "7700 = emergencia; 7600 = falla de comunicaciones; 7500 = interferencia ilícita.",
+    "importa": "Si en la frecuencia que escuchas se declara una emergencia, aterriza y libera el espacio.",
+    "fuente": "Radiotelefonía",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q166",
+    "pregunta": "¿Cómo se transmite la frecuencia 123,45 MHz?",
+    "opciones": [
+      "Ciento veintitrés coma cuarenta y cinco",
+      "Uno dos tres decimal cuatro cinco",
+      "Doce tres cuarenta y cinco",
+      "Uno veintitrés cuarenta y cinco"
+    ],
+    "correcta": 1,
+    "explicacion": "En radiotelefonía los números se transmiten cifra por cifra y la coma decimal se dice 'decimal'.",
+    "fuente": "Radiotelefonía",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "q167",
+    "pregunta": "Operando en espacio aéreo controlado, ¿qué hace el piloto a distancia con su receptor VHF de banda aérea?",
+    "opciones": [
+      "Escucha la frecuencia ATC para conocer el tránsito, sin transmitir",
+      "Pide por radio autorización a la torre antes de cada despegue",
+      "Transmite su posición y altura a la torre cada cinco minutos",
+      "Lo deja apagado, porque solo se usa en caso de emergencia"
+    ],
+    "correcta": 0,
+    "explicacion": "101.425(a)(1): escucha permanente en la frecuencia ATC correspondiente e identificación del tránsito. La nota de esa sección prohíbe transmitir en frecuencias ATC.",
+    "fuente": "RDAC 101.425(a)(1)"
+  },
+  {
+    "id": "n199",
+    "pregunta": "En el alfabeto fonético OACI, la letra 'J' se dice:",
+    "opciones": [
+      "Juliett",
+      "Jaguar",
+      "Jota",
+      "Júpiter"
+    ],
+    "correcta": 0,
+    "explicacion": "El alfabeto OACI usa palabras que se entienden en cualquier idioma, incluso con mala recepción.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n200",
+    "pregunta": "¿Qué secuencia del alfabeto OACI es correcta?",
+    "opciones": [
+      "Golf, Hotel, India, Juliett, Kilo",
+      "Gato, Hotel, Italia, Juliet, Kilo",
+      "Golf, Honduras, India, Jamaica, Kilo",
+      "George, Henry, Item, Jack, King"
+    ],
+    "correcta": 0,
+    "explicacion": "Alfa, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n201",
+    "pregunta": "La sigla 'DGAC' se deletrea:",
+    "opciones": [
+      "Delta – Golf – Alfa – Charlie",
+      "Delta – Gamma – Alfa – Charlie",
+      "David – Golf – Alfa – Charlie",
+      "Delta – Golf – Ana – Carlos"
+    ],
+    "correcta": 0,
+    "explicacion": "Solo valen las palabras del alfabeto OACI.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n202",
+    "pregunta": "La palabra normalizada 'COLACIONE' (READ BACK) significa:",
+    "opciones": [
+      "Repítame el mensaje exactamente como lo recibió",
+      "He recibido toda su última transmisión",
+      "Espere, lo llamaré en un momento",
+      "Anule la autorización que se le transmitió antes"
+    ],
+    "correcta": 0,
+    "explicacion": "Se usa para confirmar autorizaciones e instrucciones: el que recibe las repite y el emisor verifica que sean correctas.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n203",
+    "pregunta": "La palabra 'CORRECCIÓN' se usa para:",
+    "opciones": [
+      "Hubo un error y se dirá la versión correcta",
+      "Pida que repitan el último mensaje",
+      "Terminó la comunicación sin respuesta",
+      "Se confirma que el mensaje se recibió"
+    ],
+    "correcta": 0,
+    "explicacion": "Por ejemplo: '…rumbo uno ocho cero, CORRECCIÓN, uno nueve cero'.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n204",
+    "pregunta": "'REPITA' (SAY AGAIN) significa:",
+    "opciones": [
+      "Repita todo o parte de su última transmisión",
+      "Repítame lo que yo le dije para verificarlo",
+      "Hable más rápido, la frecuencia está saturada",
+      "Cambie a la frecuencia de emergencia"
+    ],
+    "correcta": 0,
+    "explicacion": "No se debe confundir con COLACIONE, que pide al otro repetir lo que recibió para comprobarlo.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n205",
+    "pregunta": "'ESPERE' (STAND BY) significa:",
+    "opciones": [
+      "Aguarde, lo llamaré",
+      "Aterrice de inmediato",
+      "Afirmativo",
+      "Fin de la comunicación"
+    ],
+    "correcta": 0,
+    "explicacion": "La estación pide tiempo antes de responder; no implica aprobación ni negativa.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n206",
+    "pregunta": "En la escala de legibilidad, '5' significa:",
+    "opciones": [
+      "Perfectamente legible",
+      "Ilegible",
+      "Legible con dificultad",
+      "Legible de vez en cuando"
+    ],
+    "correcta": 0,
+    "explicacion": "1 ilegible; 2 legible de vez en cuando; 3 legible con dificultad; 4 legible; 5 perfectamente legible.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n207",
+    "pregunta": "Un mensaje de socorro empieza con:",
+    "opciones": [
+      "MAYDAY, repetido tres veces",
+      "PAN PAN, una sola vez",
+      "SOS, repetido tres veces",
+      "'Atención, atención'"
+    ],
+    "correcta": 0,
+    "explicacion": "Socorro: peligro grave e inminente que requiere ayuda inmediata. El de urgencia empieza con PAN PAN, también tres veces.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n208",
+    "pregunta": "Un mensaje de urgencia empieza con:",
+    "opciones": [
+      "PAN PAN, repetido tres veces",
+      "MAYDAY, repetido tres veces",
+      "SECURITÉ, una vez",
+      "'Urgente, urgente'"
+    ],
+    "correcta": 0,
+    "explicacion": "Urgencia: situación que afecta a la seguridad de una aeronave o persona pero no exige ayuda inmediata.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n209",
+    "pregunta": "¿Cuál es el orden de prioridad de los mensajes aeronáuticos?",
+    "opciones": [
+      "Socorro, urgencia, radiogoniometría, seguridad del vuelo, meteorológicos y regularidad",
+      "Urgencia, socorro, seguridad del vuelo, meteorológicos, radiogoniometría y regularidad",
+      "Seguridad del vuelo, socorro, urgencia, regularidad, meteorológicos y radiogoniometría",
+      "Meteorológicos, socorro, urgencia, seguridad del vuelo, regularidad y radiogoniometría"
+    ],
+    "correcta": 0,
+    "explicacion": "Los de socorro siempre van primero, seguidos de los de urgencia.",
+    "fuente": "OACI, Anexo 10, Vol. II",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n210",
+    "pregunta": "Antes de transmitir por radio se debe:",
+    "opciones": [
+      "Escuchar la frecuencia y pensar el mensaje",
+      "Pulsar el botón y empezar a hablar enseguida",
+      "Subir el volumen y hablar lo más fuerte posible",
+      "Hablar lo más rápido posible para no ocupar la frecuencia"
+    ],
+    "correcta": 0,
+    "explicacion": "Técnica básica: escuchar, pensar, pulsar, hablar con claridad a ritmo normal y soltar el botón al terminar.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n211",
+    "pregunta": "En las comunicaciones aeronáuticas, la hora se expresa en:",
+    "opciones": [
+      "UTC, con cuatro cifras (horas y minutos)",
+      "Hora local de Ecuador",
+      "Formato de 12 horas con a. m. y p. m.",
+      "UTC con horas, minutos y segundos"
+    ],
+    "correcta": 0,
+    "explicacion": "Por ejemplo, 'uno cinco tres cero' = 15:30 UTC = 10:30 en Ecuador continental.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n212",
+    "pregunta": "El código de transpondedor 7600 indica:",
+    "opciones": [
+      "Falla de comunicaciones por radio",
+      "Emergencia general",
+      "Interferencia ilícita (secuestro)",
+      "Vuelo VFR normal"
+    ],
+    "correcta": 0,
+    "explicacion": "7700: emergencia. 7600: falla de radio. 7500: interferencia ilícita. Una UA no puede llevar transpondedor operativo en Ecuador, pero el tema entra como conocimiento general.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía); RDAC 101.220",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n213",
+    "pregunta": "El código de transpondedor 7500 indica:",
+    "opciones": [
+      "Interferencia ilícita (apoderamiento)",
+      "Falla de comunicaciones por radio",
+      "Emergencia médica a bordo",
+      "Vuelo VFR sin plan de vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "Es el código que se selecciona ante un secuestro o apoderamiento.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n214",
+    "pregunta": "En radiotelefonía en inglés, el número 9 se pronuncia:",
+    "opciones": [
+      "Niner",
+      "Nine",
+      "Nueve",
+      "Nain"
+    ],
+    "correcta": 0,
+    "explicacion": "Se pronuncia así para no confundirlo con 'nein' (no, en alemán) ni con 'five'.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n215",
+    "pregunta": "¿Qué significa 'AFIRMO' (AFFIRM)?",
+    "opciones": [
+      "Sí",
+      "No",
+      "Repita",
+      "Recibido"
+    ],
+    "correcta": 0,
+    "explicacion": "AFIRMO = sí; NEGATIVO = no. 'RECIBIDO' (ROGER) solo confirma que el mensaje llegó.",
+    "fuente": "OACI, Anexo 10 y Doc 9432 (radiotelefonía)",
+    "fueraDeNorma": true
+  }
+]

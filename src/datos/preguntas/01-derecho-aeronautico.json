@@ -1,0 +1,780 @@
+[
+  {
+    "id": "q0",
+    "pregunta": "¿Qué norma regula hoy la operación de drones (UAS) en Ecuador?",
+    "opciones": [
+      "RDAC 102 – Aeronaves Pilotadas a Distancia (2020)",
+      "RDAC 101 – Sistemas de Aeronaves No Tripuladas (UAS)",
+      "RDAC 61 – Licencias de pilotos",
+      "Reglamento de Tránsito Terrestre"
+    ],
+    "correcta": 1,
+    "explicacion": "La RDAC 101 fue aprobada con la Resolución DGAC-DGAC-2024-0100-R del 11 de diciembre de 2024. Derogó las normas generales de RPAS de marzo de 2024 y reutilizó el número 101 (antes era 'Globos libres no tripulados') para armonizar con la región (LAR 101).",
+    "importa": "Es la base de casi todo el examen. Si en una opción ves 'RDAC 102' o el reglamento de 2015/2020, es una trampa: son normas anteriores con cifras distintas (p. ej. los antiguos 9 km de aeródromos).",
+    "fuente": "Resolución DGAC-DGAC-2024-0100-R"
+  },
+  {
+    "id": "q1",
+    "pregunta": "¿Hasta qué peso máximo de despegue (MTOW) aplica la RDAC 101?",
+    "opciones": [
+      "25 kg",
+      "150 kg",
+      "250 kg",
+      "Sin límite"
+    ],
+    "correcta": 2,
+    "explicacion": "101.001(a): aplica a UAS hasta un MTOW de 250 kg. Por encima de 250 kg se sigue el Registro Aeronáutico de la aviación tripulada (Anexo 7 OACI).",
+    "importa": "La norma antigua (2020) usaba 0,25–150 kg. Si te preguntan el techo actual, es 250 kg; 150 kg es la cifra vieja.",
+    "fuente": "RDAC 101.001(a); 101.105 Nota 2"
+  },
+  {
+    "id": "q2",
+    "pregunta": "¿A cuál de estas operaciones NO se aplica la RDAC 101?",
+    "opciones": [
+      "Operaciones militares, policiales y de aduanas lejos de aeródromos",
+      "Fotografía comercial con un dron de 600 g en zona rural",
+      "Uso recreativo de un dron de 900 g en un parque",
+      "Fumigación agrícola con un dron de 40 kg"
+    ],
+    "correcta": 0,
+    "explicacion": "101.001(b): no aplica al transporte aéreo ni a operaciones de entidades militares, policía y aduanas, EXCEPTO cuando operen en espacio aéreo controlado o cerca de aeródromos, donde sí deben cumplir el Capítulo B.",
+    "importa": "Un dron institucional en una operación militar o policial queda fuera de la RDAC 101; volado como civil, la cumple completa. Y cerca de un aeródromo la cumplen todos.",
+    "fuente": "RDAC 101.001(b)"
+  },
+  {
+    "id": "q3",
+    "pregunta": "¿En cuántas categorías clasifica la RDAC 101 las operaciones?",
+    "opciones": [
+      "Tres: abierta, específica y certificada (esta última reservada)",
+      "Dos: recreativa (hasta 4 kg) y comercial (hasta 250 kg)",
+      "Cuatro: A1, A2, A3 y escenarios estándar (STS)",
+      "Tres: básica, avanzada y profesional, según el peso"
+    ],
+    "correcta": 0,
+    "explicacion": "101.060: abierta, específica y certificada. La certificada está 'RESERVADA': la DGAC no la autoriza hasta que la OACI termine sus SARPS. A1/A2/A3 son categorías europeas (EASA), no ecuatorianas.",
+    "importa": "Saber en qué categoría cae un vuelo determina qué papeles necesitas. Es la pregunta 'madre' de la que salen muchas otras.",
+    "fuente": "RDAC 101.060"
+  },
+  {
+    "id": "q4",
+    "pregunta": "La categoría ABIERTA corresponde a operaciones…",
+    "opciones": [
+      "De hasta 4 kg, por personas naturales, sin fines comerciales",
+      "De hasta 25 kg, por personas naturales o jurídicas, con fines comerciales",
+      "De cualquier peso, siempre que se vuele en VLOS y de día",
+      "De hasta 250 g, sin registro ni autorización de ningún tipo"
+    ],
+    "correcta": 0,
+    "explicacion": "101.060(a)(1): UAS de hasta 4 kg, personas naturales, fines no comerciales, cumpliendo las limitaciones de la norma y las instrucciones del fabricante. Solo se exige el registro del UAS.",
+    "importa": "Es la frontera clave: en el momento en que cobras, trabajas para alguien o te sales de una restricción de la abierta, pasas a específica y necesitas todo el paquete (autorización, permiso, UOC, seguro).",
+    "fuente": "RDAC 101.060(a)(1); 101.305"
+  },
+  {
+    "id": "q5",
+    "pregunta": "¿Edad mínima para volar en categoría abierta?",
+    "opciones": [
+      "14 años, con supervisión de un adulto",
+      "12 años, con supervisión de un adulto",
+      "16 años, sin necesidad de supervisión",
+      "18 años, igual que la autorización de piloto"
+    ],
+    "correcta": 0,
+    "explicacion": "101.305(b): al menos 14 años con supervisión de un adulto, habiendo revisado el material de inducción de la DGAC. Lo que haga un menor es responsabilidad de padres/tutores y del titular del registro.",
+    "importa": "Contrasta con los 18 años de la autorización de piloto (específica). Los examinadores suelen mezclar ambas cifras.",
+    "fuente": "RDAC 101.305(b); 101.060 Nota"
+  },
+  {
+    "id": "q6",
+    "pregunta": "Para operar en categoría ESPECÍFICA se requiere todo lo siguiente EXCEPTO:",
+    "opciones": [
+      "Registro del UAS",
+      "Autorización de piloto a distancia",
+      "Permiso de operación y Certificado de Operación UAS (UOC)",
+      "Certificado médico aeronáutico clase 2"
+    ],
+    "correcta": 3,
+    "explicacion": "101.060(a)(2) exige: registro, autorización de piloto, permiso de operación y UOC (más el seguro de RC según 101.410). El certificado médico aeronáutico es requisito de la futura categoría CERTIFICADA (licencia de piloto a distancia).",
+    "importa": "Pregunta típica de 'cuál NO'. Memoriza los 4 requisitos + seguro.",
+    "fuente": "RDAC 101.060(a)(2); 101.410"
+  },
+  {
+    "id": "q7",
+    "pregunta": "Requisitos de elegibilidad para la autorización de piloto a distancia:",
+    "opciones": [
+      "18 años y saber leer, hablar, escribir y comprender español",
+      "16 años, bachillerato completo y certificado médico clase 2",
+      "21 años y licencia de conducir vigente",
+      "18 años, certificado médico clase 1 y dominio del inglés"
+    ],
+    "correcta": 0,
+    "explicacion": "101.610: mayoría de edad (18) y dominio del español. Además (101.615) acreditar el curso teórico-práctico en una Organización de Instrucción UAS certificada (o curso del fabricante aceptado) y aprobar la prueba teórica ante la DGAC.",
+    "importa": "Es el camino a este examen: primero el curso y después la prueba de conocimientos.",
+    "fuente": "RDAC 101.610; 101.615"
+  },
+  {
+    "id": "q8",
+    "pregunta": "¿Cuál de estas materias NO forma parte de la prueba teórica oficial?",
+    "opciones": [
+      "Motores a reacción y sistemas de presurización",
+      "Meteorología aeronáutica básica y principios de vuelo",
+      "Radiotelefonía aeronáutica y servicios de tránsito aéreo",
+      "Conocimientos generales de SMS y factores humanos"
+    ],
+    "correcta": 0,
+    "explicacion": "101.615(a)(2) fija 10 materias: conocimiento general de UAS, principios de vuelo, operaciones de vuelo, meteorología básica, derecho aeronáutico, factores humanos, navegación aérea, servicios de tránsito aéreo, radiotelefonía y conocimientos generales de SMS.",
+    "importa": "El simulador está organizado según esas materias: si dominas cada bloque, cubres todo el temario.",
+    "fuente": "RDAC 101.615(a)(2)"
+  },
+  {
+    "id": "q9",
+    "pregunta": "¿Nota mínima para aprobar la prueba de conocimientos?",
+    "opciones": [
+      "60 %",
+      "70 %",
+      "75 %",
+      "80 %"
+    ],
+    "correcta": 2,
+    "explicacion": "101.620(c): 75 % de la puntuación total.",
+    "importa": "En un examen de 40 preguntas son 30 correctas; en uno de 20, 15. Calcula tu margen de error antes de entrar.",
+    "fuente": "RDAC 101.620(c)"
+  },
+  {
+    "id": "q10",
+    "pregunta": "Si repruebas el examen, ¿cuándo puedes volver a rendirlo?",
+    "opciones": [
+      "2 días hábiles después; si fallas de nuevo, 15 días después",
+      "Al día siguiente; si fallas de nuevo, a los 30 días",
+      "15 días después; si fallas de nuevo, debes repetir el curso",
+      "30 días después; si fallas de nuevo, un año después"
+    ],
+    "correcta": 0,
+    "explicacion": "101.630: nuevo intento a los 2 días hábiles; si fallas el segundo, los siguientes intentos 15 días después de la falla.",
+    "importa": "Si rindes un lunes y repruebas, podrías repetir el miércoles.",
+    "fuente": "RDAC 101.630"
+  },
+  {
+    "id": "q11",
+    "pregunta": "Un postulante es sorprendido usando apuntes durante la prueba. Consecuencia:",
+    "opciones": [
+      "Queda 1 año sin poder solicitar la autorización ni rendir pruebas",
+      "Se le anula solo la pregunta en la que copió y sigue el examen",
+      "Debe repetir el examen a los 15 días con otro examinador",
+      "Recibe una multa de un salario básico y repite el curso"
+    ],
+    "correcta": 0,
+    "explicacion": "101.625: está prohibido copiar, dar o recibir ayuda, suplantar o usar material no autorizado. Sanción: 1 año sin poder solicitar ni rendir pruebas; y si ya tiene autorización, puede suspenderse o revocarse.",
+    "importa": "Por eso NO lleves acordeones ni consultes el celular: el riesgo es perder un año.",
+    "fuente": "RDAC 101.625"
+  },
+  {
+    "id": "q12",
+    "pregunta": "¿Vigencia de la autorización de piloto a distancia?",
+    "opciones": [
+      "24 meses, renovable aprobando un examen teórico",
+      "12 meses, renovable con un vuelo práctico ante la DGAC",
+      "5 años, renovable con un certificado médico",
+      "Indefinida, mientras el piloto no cometa infracciones"
+    ],
+    "correcta": 0,
+    "explicacion": "101.635: 24 meses, renovable por otro período igual aprobando un examen de conocimientos teóricos ante la DGAC.",
+    "importa": "Pon un recordatorio a los 22 meses. Ojo: el UOC sí es por tiempo ilimitado; no los confundas.",
+    "fuente": "RDAC 101.635"
+  },
+  {
+    "id": "q13",
+    "pregunta": "¿Necesitas ser dueño de un dron registrado para obtener la autorización de piloto?",
+    "opciones": [
+      "No: la autorización es individual e independiente del registro y del UOC",
+      "Sí: debes presentar el registro de al menos un dron a tu nombre",
+      "Solo si vas a operar en categoría específica con tu propio dron",
+      "Solo si el dron con el que vas a volar pesa más de 4 kg"
+    ],
+    "correcta": 0,
+    "explicacion": "101.600(b): la autorización es personal, independiente del registro del UAS y del certificado de operador, y no exige ser propietario.",
+    "importa": "Puedes sacar la autorización ahora y registrar el equipo después, o volar el de otra persona.",
+    "fuente": "RDAC 101.600(b)"
+  },
+  {
+    "id": "q14",
+    "pregunta": "¿Qué drones deben registrarse ante la DGAC según la RDAC 101?",
+    "opciones": [
+      "Los de MTOW superior a 250 g y hasta 250 kg",
+      "Todos, desde el primer gramo y sin límite de peso",
+      "Solo los de uso comercial, sin importar su peso",
+      "Solo los de más de 4 kg, es decir, los de categoría específica"
+    ],
+    "correcta": 0,
+    "explicacion": "101.105(a): toda UA con MTOW superior a 250 g pero inferior a 250 kg. El registro es en línea y gratuito (portal DGAC → Aeronaves no tripuladas → Registro UAS). La nueva Ley Orgánica de Aviación Civil (2026) ratifica el registro obligatorio desde 250 g.",
+    "importa": "Volar sin registro es una infracción en la nueva ley. Un DJI Mini de 249 g queda fuera… salvo que le pongas accesorios que lo hagan pasar de 250 g.",
+    "fuente": "RDAC 101.105; Apéndice 1"
+  },
+  {
+    "id": "q15",
+    "pregunta": "¿Quién puede ser titular del registro de un UAS?",
+    "opciones": [
+      "Mayor de 18 años, ecuatoriano o extranjero residente, o persona jurídica ecuatoriana",
+      "Cualquier persona desde los 14 años, con autorización de sus padres",
+      "Solo empresas con RUC y permiso de operación vigente",
+      "Solo pilotos con Autorización de Piloto a Distancia vigente y mayores de 21 años"
+    ],
+    "correcta": 0,
+    "explicacion": "Apéndice 1, num. 2. Además, quien registra se considera titular y operador de la UA, y toda transferencia de dominio debe reportarse inmediatamente.",
+    "importa": "El titular del registro responde por la aeronave; si vendes el dron, reporta el traspaso.",
+    "fuente": "RDAC 101 Apéndice 1"
+  },
+  {
+    "id": "q16",
+    "pregunta": "¿Cuál de estos datos NO figura entre los requisitos de registro del Apéndice 1?",
+    "opciones": [
+      "Número de serie de la aeronave",
+      "Fotografías superior, frontal y lateral",
+      "Finalidad de uso del UAS",
+      "Factura notarizada de compra"
+    ],
+    "correcta": 3,
+    "explicacion": "El Apéndice 1 pide: identificación del propietario, documento de identidad, domicilio, correo, teléfono, fabricante, modelo, MTOW, finalidad, número de serie y fotos (superior, frente y costado). La DGAC emite un certificado con número único que debe marcarse en la aeronave.",
+    "importa": "Ten listas las fotos y el número de serie antes de entrar al sistema; ahorra tiempo.",
+    "fuente": "RDAC 101 Apéndice 1, num. 3–6"
+  },
+  {
+    "id": "q17",
+    "pregunta": "¿En qué plazo se notifica a la DGAC un accidente, incidente o la pérdida del dron?",
+    "opciones": [
+      "24 horas, por el sistema de notificación del Estado (NSSP)",
+      "5 días hábiles, por escrito en las oficinas de la DGAC",
+      "15 días, mediante un informe firmado por el operador",
+      "48 horas, por llamada telefónica a la torre más cercana"
+    ],
+    "correcta": 0,
+    "explicacion": "101.045: máximo 24 horas por el NSSP, ante lesiones, daños a propiedad, al ambiente/fauna, colisiones con infraestructura aeronáutica o con otra aeronave, y pérdida/extravío/destrucción del dron.",
+    "importa": "Incluye perder el dron (por ejemplo, que se vaya al mar). Mucha gente no sabe que también se reporta.",
+    "fuente": "RDAC 101.045"
+  },
+  {
+    "id": "q18",
+    "pregunta": "Si en una emergencia te desvías de la norma, ¿qué debes hacer después?",
+    "opciones": [
+      "Notificar la desviación en 5 días mediante el NSSP",
+      "Nada: la emergencia justifica la desviación por sí sola",
+      "Notificarla en 24 horas por correo a la Policía Nacional",
+      "Notificarla en 15 días y pagar la tasa de autorización especial"
+    ],
+    "correcta": 0,
+    "explicacion": "101.135: en emergencia puedes desviarte lo necesario, sin afectar a personas, fauna o bienes, y debes reportarlo en 5 días vía NSSP.",
+    "importa": "Diferencia típica de examen: accidente = 24 h; desviación por emergencia = 5 días.",
+    "fuente": "RDAC 101.135"
+  },
+  {
+    "id": "q19",
+    "pregunta": "¿Cuánto tiempo debe pasar tras consumir alcohol o sustancias psicotrópicas para operar o participar en la operación?",
+    "opciones": [
+      "4 horas",
+      "8 horas",
+      "12 horas",
+      "24 horas"
+    ],
+    "correcta": 2,
+    "explicacion": "101.050: no operar ni participar bajo sus efectos ni dentro de las 12 horas posteriores. Violarlo es causa de suspensión o revocatoria de la autorización.",
+    "importa": "Aplica también al observador visual ('toda persona que participe').",
+    "fuente": "RDAC 101.050"
+  },
+  {
+    "id": "q20",
+    "pregunta": "¿Ante quién estás obligado a mostrar los documentos que respaldan tu operación?",
+    "opciones": [
+      "Ante un inspector de la DGAC o un miembro de la Fuerza Pública",
+      "Solo ante un juez que lo ordene por escrito",
+      "Ante cualquier ciudadano que se sienta afectado",
+      "Solo ante funcionarios del municipio del cantón donde estás volando"
+    ],
+    "correcta": 0,
+    "explicacion": "101.010: inspector DGAC o Fuerza Pública. Negarse a la inspección da lugar a acciones sancionatorias.",
+    "importa": "Lleva en el celular, en PDF: autorización de piloto, certificado de registro y póliza (si aplica).",
+    "fuente": "RDAC 101.010"
+  },
+  {
+    "id": "q21",
+    "pregunta": "En categoría abierta, si tu dron daña a un tercero, ¿quién responde?",
+    "opciones": [
+      "El piloto a distancia, como responsable civil directo",
+      "La DGAC, porque autorizó la operación del piloto",
+      "El fabricante del dron, por responsabilidad del producto",
+      "Nadie, si el daño fue accidental y sin intención"
+    ],
+    "correcta": 0,
+    "explicacion": "101.305(k): el piloto es el responsable civil directo y responde por culpa o negligencia según el Art. 2229 del Código Civil. En específica, si el daño supera la póliza, el operador responde por el excedente (101.410(a)(5)).",
+    "importa": "Aunque el seguro de RC solo se exige en específica, es buena idea tenerlo siempre.",
+    "fuente": "RDAC 101.305(k); 101.410(a)(5)"
+  },
+  {
+    "id": "q22",
+    "pregunta": "Una operación de servicio público o de investigación científica de una universidad se considera:",
+    "opciones": [
+      "Servicio aéreo privado (categoría específica)",
+      "Operación recreativa (categoría abierta)",
+      "Transporte aéreo comercial (fuera de la RDAC 101)",
+      "Operación exenta por ser de interés público"
+    ],
+    "correcta": 0,
+    "explicacion": "101.025(b): las actividades de servicio público e investigación científica, innovación y desarrollo son servicios aéreos privados → categoría específica, con permiso de operación y registro.",
+    "importa": "Que no haya lucro no significa que sea 'abierta'. Abierta es solo lo recreativo personal.",
+    "fuente": "RDAC 101.025"
+  },
+  {
+    "id": "q23",
+    "pregunta": "¿Qué pasa si en categoría abierta incumples una de sus condiciones (por ejemplo, vuelas BVLOS)?",
+    "opciones": [
+      "Pasa a considerarse categoría específica, sujeta al Capítulo D",
+      "No pasa nada mientras el dron pese menos de 4 kg",
+      "Se cancela automáticamente el registro del dron",
+      "Pasa a ser categoría certificada, que exige certificado de tipo"
+    ],
+    "correcta": 0,
+    "explicacion": "101.305(l): cualquier incumplimiento de las condiciones de la abierta hace que la operación se considere específica, con todos sus requisitos.",
+    "importa": "Por eso un vuelo 'recreativo' fuera de reglas termina siendo una operación específica sin papeles = infracción.",
+    "fuente": "RDAC 101.305(l)"
+  },
+  {
+    "id": "q24",
+    "pregunta": "Sobre el Certificado de Operación UAS (UOC), es correcto que:",
+    "opciones": [
+      "No caduca y no es transferible; sus Términos y Condiciones duran lo que el permiso de operación",
+      "Vence a los 24 meses y se renueva junto con la autorización de piloto del jefe de pilotos",
+      "Lo emite el municipio y es válido solo en el cantón donde opera la empresa",
+      "Se transfiere al comprador cuando se venden los drones registrados en él"
+    ],
+    "correcta": 0,
+    "explicacion": "101.505 y 101.545: UOC ilimitado mientras no se devuelva o cancele; T&C con la vigencia del permiso de operación; no transferible entre operadores. Requisitos (101.510): permiso de operación, seguros y certificado de registro de cada UAS.",
+    "importa": "Te sirve si algún día quieres operar comercialmente (por ejemplo, fotografía o servicios).",
+    "fuente": "RDAC 101.505–101.545"
+  },
+  {
+    "id": "q25",
+    "pregunta": "Un operador con 10 o más UAS registrados debe contar con:",
+    "opciones": [
+      "Jefe de pilotos a distancia (o jefe de instructores) y jefe de mantenimiento",
+      "Un solo piloto responsable y un seguro por cada dron",
+      "Un abogado acreditado, un contador y un médico registrados ante la DGAC",
+      "Un controlador de tránsito aéreo y un meteorólogo propios"
+    ],
+    "correcta": 0,
+    "explicacion": "101.560: con 10 o más UAS, jefe de pilotos/instructores y jefe de mantenimiento. Con menos de 10, el propietario puede asumir esas funciones.",
+    "importa": "Pregunta de detalle; aparece en bancos de examen porque tiene un número concreto.",
+    "fuente": "RDAC 101.560"
+  },
+  {
+    "id": "q26",
+    "pregunta": "¿Una autorización especial de vuelo UAS sirve para…?",
+    "opciones": [
+      "Operar fuera de los requisitos o límites de la norma, en las condiciones que fije la DGAC",
+      "Reemplazar el registro del dron mientras el trámite está en curso en la DGAC",
+      "Volar en categoría certificada mientras se emite el certificado de tipo",
+      "Volar sin autorización de piloto cuando la operación dura un solo día"
+    ],
+    "correcta": 0,
+    "explicacion": "Capítulo G (101.700): para operaciones que exceden límites de abierta o específica o se desvían de la norma o del UOC. Se solicita con formulario, análisis de riesgo y mitigaciones; se adjuntan obligatoriamente la autorización de piloto y la póliza de RC (KMZ preferible), al correo recepciondocumentos@aviacioncivil.gob.ec.",
+    "importa": "Ejemplos: volar más de un dron a la vez, despegar desde una embarcación en movimiento, entrar al cono de un aeródromo.",
+    "fuente": "RDAC 101.700–101.730"
+  },
+  {
+    "id": "q27",
+    "pregunta": "Según la Ley Orgánica de Aviación Civil (Registro Oficial, 2 de octubre de 2026), operar un dron sin registro ante la DGAC es:",
+    "opciones": [
+      "Una conducta permitida si es recreativa",
+      "Una infracción sancionada con multa",
+      "Un delito penal automático",
+      "Responsabilidad solo del vendedor"
+    ],
+    "correcta": 1,
+    "explicacion": "La nueva ley (art. 70) da a la DGAC la regulación, registro, autorización, control y fiscalización de drones, y clasifica las infracciones en leves, graves y muy graves; las leves van de 3 a 6 SBU y el máximo llega a unos USD 14 460. Entre las conductas sancionadas: operar sin registro, hacer trabajos sin permiso, transportar carga sin permiso y volar en zonas prohibidas de aeródromos.",
+    "importa": "Es la norma más reciente (vigente desde el 2 de octubre de 2026). Puede no estar aún en el banco de preguntas, pero conviene conocerla.",
+    "fuente": "Ley Orgánica de Aviación Civil, RO 6.º Supl. 382"
+  },
+  {
+    "id": "q28",
+    "pregunta": "El tratado internacional que dio origen a la OACI es:",
+    "opciones": [
+      "Convenio de Varsovia (1929)",
+      "Convenio de Chicago (1944)",
+      "Convenio de Montreal (1999)",
+      "Convenio de Tokio (1963)"
+    ],
+    "correcta": 1,
+    "explicacion": "El Convenio sobre Aviación Civil Internacional (Chicago, 1944) creó la OACI. Sus Anexos (p. ej. Anexo 2 Reglamento del aire, Anexo 7 Marcas, Anexo 13 Investigación de accidentes, Anexo 19 Gestión de la seguridad operacional) inspiran las RDAC.",
+    "importa": "Derecho aeronáutico general: es casi seguro que salga una pregunta sobre OACI/Chicago.",
+    "fuente": "Convenio de Chicago; RDAC 101 Bibliografía"
+  },
+  {
+    "id": "q29",
+    "pregunta": "Falsificar o alterar un registro, autorización o informe puede llevar a:",
+    "opciones": [
+      "Negar o revocar autorizaciones y abrir un proceso sancionador, sin perjuicio de la responsabilidad civil o penal",
+      "Una amonestación escrita y la corrección del documento, sin otros efectos sobre las autorizaciones",
+      "Una multa leve, sin efectos sobre las autorizaciones ni responsabilidad civil o penal",
+      "Nada, siempre que el dato falso se corrija antes de la siguiente inspección de la DGAC"
+    ],
+    "correcta": 0,
+    "explicacion": "101.055: falsificaciones → negativa de solicitudes, suspensión o revocación definitiva y sanción administrativa, además de posible responsabilidad civil, penal o administrativa.",
+    "importa": "Incluye la bitácora: no inventes horas de vuelo.",
+    "fuente": "RDAC 101.055"
+  },
+  {
+    "id": "q30",
+    "pregunta": "¿Quién puede aplicar tecnología anti-dron (inhibición) contra un UAS que ingresa a una zona restringida o prohibida?",
+    "opciones": [
+      "Las autoridades o instituciones responsables de ese espacio aéreo",
+      "Cualquier ciudadano que se sienta afectado por el dron",
+      "Solo la DGAC, y únicamente cerca de aeródromos",
+      "Nadie: el uso de inhibidores está prohibido en todos los casos"
+    ],
+    "correcta": 0,
+    "explicacion": "101.190(c)(3): las entidades responsables de los espacios restringidos y prohibidos pueden fijar distancias de seguridad y aplicar el derecho de inhibición. La Ley Orgánica para el Control del Espacio Aéreo y su reglamento (Decreto 46, 2025) refuerzan la neutralización de drones por la FAE en áreas sensibles.",
+    "importa": "Volar cerca de una cárcel o base no solo es infracción: te pueden derribar o inhibir el dron.",
+    "fuente": "RDAC 101.190(c)"
+  },
+  {
+    "id": "q123",
+    "pregunta": "Un creador de contenido graba con su dron videos para su canal monetizado. ¿En qué categoría opera?",
+    "opciones": [
+      "Específica: la creación de contenidos figura en 101.405",
+      "Abierta, porque el dron pesa menos de 4 kg y vuela en VLOS",
+      "Certificada, porque es una actividad comercial con ingresos",
+      "Ninguna: es contenido personal y no requiere permisos"
+    ],
+    "correcta": 0,
+    "explicacion": "101.405(a)(3) incluye expresamente la captura de imágenes, videos o datos para medios de comunicación, creación de contenidos y producción audiovisual. Además hay fin de lucro, que por sí solo excluye la categoría abierta.",
+    "importa": "Es la confusión más común en la vida real: el peso no define la categoría, la define el fin. Monetizar o trabajar para alguien te saca de la abierta.",
+    "fuente": "RDAC 101.405(a)(3); 101.060"
+  },
+  {
+    "id": "q124",
+    "pregunta": "¿Cuál de estas actividades está PROHIBIDA en categoría abierta?",
+    "opciones": [
+      "Volar de día en condiciones VMC",
+      "Dar vuelos de instrucción a otra persona",
+      "Usar la función de geobarrera",
+      "Volar un dron de 1,2 kg con fines recreativos"
+    ],
+    "correcta": 1,
+    "explicacion": "101.310(a)(6) prohíbe los vuelos de instrucción en categoría abierta, y 101.410(c) dispone que la instrucción en UAS solo la imparte una Organización de Instrucción UAS certificada.",
+    "importa": "Enseñar a volar es una actividad regulada: no se puede hacer como un favor dentro de la categoría abierta.",
+    "fuente": "RDAC 101.310(a)(6); 101.410(c)"
+  },
+  {
+    "id": "q125",
+    "pregunta": "Además del material de inducción de la DGAC, ¿qué debe conocer un piloto de categoría abierta según 101.315?",
+    "opciones": [
+      "Las instrucciones del fabricante y las partes y mandos de su UAS",
+      "Las reglas de vuelo por instrumentos y las cartas de navegación",
+      "La meteorología sinóptica avanzada y los mapas de superficie",
+      "El reglamento interno de los aeropuertos y sus frecuencias"
+    ],
+    "correcta": 0,
+    "explicacion": "101.315(b): procedimientos de operación y seguridad del fabricante, procedimientos de mantenimiento del fabricante y las partes o componentes generales del UAS, incluidos sus mandos.",
+    "importa": "Leer el manual de tu dron no es opcional: la norma lo convierte en conocimiento mínimo exigible.",
+    "fuente": "RDAC 101.315"
+  },
+  {
+    "id": "q126",
+    "pregunta": "Para convertir en Ecuador una licencia o certificado de piloto de drones extranjero se exige, entre otros requisitos:",
+    "opciones": [
+      "Que la emita un Estado OACI, identificación, español y un examen teórico en la DGAC",
+      "Nada: se reconoce de forma automática si la emitió un Estado OACI",
+      "Repetir el curso completo en Ecuador y aprobar un vuelo práctico",
+      "Solo pagar una tasa y presentar una traducción notarizada de la licencia"
+    ],
+    "correcta": 0,
+    "explicacion": "101.640: solicitud según el procedimiento DGAC, copia de la licencia emitida por un Estado contratante de la OACI, documento de identidad, aprobar un examen teórico y leer, hablar y comprender español. La DGAC consulta a la autoridad extranjera sobre validez, limitaciones y sanciones.",
+    "importa": "Aunque tengas una licencia de otro país, el examen teórico de la DGAC no se salta.",
+    "fuente": "RDAC 101.640"
+  },
+  {
+    "id": "q127",
+    "pregunta": "Las atribuciones de la autorización de piloto a distancia NO pueden ejercerse cuando:",
+    "opciones": [
+      "Si el titular renunció, si fue suspendida o cancelada, o si hay una condición que afecte la operación",
+      "Cuando el dron es nuevo y todavía no acumula horas de vuelo registradas en la bitácora del piloto",
+      "Los fines de semana y feriados nacionales, salvo permiso adicional de la DGAC",
+      "Cuando se vuela en zona rural, porque allí solo rige la categoría abierta"
+    ],
+    "correcta": 0,
+    "explicacion": "101.635(b): no se ejercen si el titular renunció, si fue suspendida o cancelada, o cuando se conoce o sospecha una condición física o mental que podría afectar la operación segura.",
+    "importa": "Una autorización vigente en papel no te habilita si no estás en condiciones de volar.",
+    "fuente": "RDAC 101.635(b)"
+  },
+  {
+    "id": "q128",
+    "pregunta": "El titular de un Certificado de Operación UAS (UOC), dentro de sus Términos y Condiciones, puede:",
+    "opciones": [
+      "Autorizar sus propias operaciones sin pedir autorización especial",
+      "Volar en cualquier lugar del país, incluso en zonas prohibidas",
+      "Transferir el certificado a otra empresa del mismo grupo",
+      "Emitir autorizaciones de piloto a distancia a su personal"
+    ],
+    "correcta": 0,
+    "explicacion": "101.535: opera según las especificaciones de sus Términos y Condiciones y, dentro de ellas, autoriza sus propias operaciones. Si una operación no está cubierta, solicita una autorización especial de vuelo.",
+    "fuente": "RDAC 101.535"
+  },
+  {
+    "id": "q129",
+    "pregunta": "Un operador UAS certificado debe reportar a la DGAC los cambios en aeronaves, pilotos, organización o instalaciones dentro de:",
+    "opciones": [
+      "24 horas",
+      "5 días",
+      "15 días",
+      "30 días"
+    ],
+    "correcta": 2,
+    "explicacion": "101.540(i): dentro de los 15 días siguientes a su ocurrencia.",
+    "importa": "Cifra de la tabla de memoria. No la confundas con las 24 horas de los accidentes ni con los 5 días del desvío por emergencia.",
+    "fuente": "RDAC 101.540(i)"
+  },
+  {
+    "id": "q130",
+    "pregunta": "¿Con qué frecuencia mínima debe el operador UAS certificar a cada piloto su tiempo de vuelo acumulado?",
+    "opciones": [
+      "Después de cada vuelo",
+      "Al menos una vez al año",
+      "Cada 24 meses",
+      "Solo cuando el piloto lo pida"
+    ],
+    "correcta": 1,
+    "explicacion": "101.540(d): certificar a cada piloto a distancia el tiempo de vuelo acumulado, al menos una vez al año.",
+    "fuente": "RDAC 101.540(d)"
+  },
+  {
+    "id": "q131",
+    "pregunta": "Una Organización de Instrucción UAS debe avisar a la DGAC que dictará un curso de piloto a distancia con al menos:",
+    "opciones": [
+      "24 horas hábiles de anticipación",
+      "5 días hábiles de anticipación",
+      "15 días calendario de anticipación",
+      "30 días de anticipación"
+    ],
+    "correcta": 1,
+    "explicacion": "101.540(k): aviso por escrito con mínimo 5 días hábiles de anticipación, y reporte de los aprobados (nombres completos y documento) máximo 2 días hábiles después de terminar la instrucción.",
+    "importa": "Si el sistema de la DGAC no reconoce tu curso, ese reporte es lo primero que hay que verificar.",
+    "fuente": "RDAC 101.540(k)"
+  },
+  {
+    "id": "q132",
+    "pregunta": "Si la DGAC cancela un UOC, el titular debe devolverlo dentro de:",
+    "opciones": [
+      "24 horas",
+      "7 días",
+      "15 días",
+      "30 días"
+    ],
+    "correcta": 1,
+    "explicacion": "101.550(d): devolverlo dentro de los 7 días siguientes a la cancelación. La cancelación procede, por ejemplo, por reincidir en una suspensión con la misma causal dentro de un año (101.550(b)).",
+    "fuente": "RDAC 101.550"
+  },
+  {
+    "id": "q133",
+    "pregunta": "Según 101.040, además de la RDAC 101, todo operador de drones debe cumplir:",
+    "opciones": [
+      "Las normas sobre seguridad, privacidad, propiedad intelectual, biodiversidad y comunidades ancestrales",
+      "Nada más: la RDAC 101 sustituye a cualquier otra ley u ordenanza local sobre drones",
+      "Solo las normas de tránsito terrestre vigentes en el lugar donde se realiza el despegue",
+      "Solo las instrucciones del fabricante y los límites de la aplicación del dron"
+    ],
+    "correcta": 0,
+    "explicacion": "101.040 obliga a cumplir todas las normativas, regulaciones, ordenanzas y disposiciones legales vigentes, incluidas las de seguridad nacional, seguridad pública, privacidad e intimidad, propiedad intelectual, protección ciudadana, biodiversidad, cuerpos de agua y asentamientos ancestrales.",
+    "importa": "Grabar a personas sin su consentimiento puede violar su privacidad aunque cumplas todas las reglas de vuelo (101.115(a)(14)).",
+    "fuente": "RDAC 101.040"
+  },
+  {
+    "id": "q134",
+    "pregunta": "Cuando un menor de edad vuela un dron, ¿quién responde por esa actividad?",
+    "opciones": [
+      "Sus padres o quien tenga su custodia, además del propietario o titular del registro",
+      "Solo el menor, porque es quien maneja el control remoto del dron",
+      "La DGAC, porque es la autoridad que permite volar en categoría abierta desde los 14 años",
+      "Nadie, porque los vuelos recreativos no generan responsabilidad"
+    ],
+    "correcta": 0,
+    "explicacion": "Nota de 101.060(a)(1): toda actividad de vuelo desarrollada por menores es responsabilidad de los padres o de quien tenga su custodia legal, así como del propietario o titular del registro.",
+    "fuente": "RDAC 101.060, Nota"
+  },
+  {
+    "id": "n001",
+    "pregunta": "Según la Ley Orgánica de Aviación Civil (2026), ¿qué entidad regula, registra, autoriza, controla y fiscaliza los drones civiles en Ecuador?",
+    "opciones": [
+      "La Dirección General de Aviación Civil (DGAC)",
+      "El Ministerio de Defensa Nacional",
+      "Los gobiernos autónomos descentralizados (GAD)",
+      "La Agencia de Regulación y Control de las Telecomunicaciones"
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo 70 de la ley encarga a la DGAC regular, registrar, autorizar, controlar y fiscalizar la operación de aeronaves no tripuladas públicas y privadas.",
+    "importa": "Los municipios pueden tener ordenanzas (la RDAC exige respetarlas en zona urbana), pero la autoridad aeronáutica es solo la DGAC.",
+    "fuente": "Ley Orgánica de Aviación Civil (RO 6.º Supl. 382, 2-oct-2026), art. 70"
+  },
+  {
+    "id": "n002",
+    "pregunta": "¿Qué drones quedan fuera de la competencia de la DGAC según el artículo 70 de la Ley Orgánica de Aviación Civil?",
+    "opciones": [
+      "Los de las Fuerzas Armadas, la Policía Nacional y el Servicio Nacional de Aduana",
+      "Los de menos de 4 kg usados con fines recreativos, deportivos o de aprendizaje",
+      "Los de universidades e institutos públicos de investigación",
+      "Los de bomberos, Cruz Roja y gobiernos municipales"
+    ],
+    "correcta": 0,
+    "explicacion": "La ley excluye expresamente las aeronaves no tripuladas de las Fuerzas Armadas, la Policía Nacional y el Servicio Nacional de Aduana. Todas las demás, públicas o privadas, están bajo la DGAC.",
+    "importa": "Coincide con la RDAC 101.001(b): no aplica a operaciones militares, policiales o de aduanas, salvo cerca de aeródromos o en espacio controlado.",
+    "fuente": "Ley Orgánica de Aviación Civil (RO 6.º Supl. 382, 2-oct-2026), art. 70; RDAC 101.001(b)"
+  },
+  {
+    "id": "n003",
+    "pregunta": "Según la Ley Orgánica de Aviación Civil, operar un dron que no está registrado ante la DGAC es una infracción:",
+    "opciones": [
+      "Leve: multa de 3 a 6 salarios básicos unificados",
+      "Grave: multa de 11 a 20 salarios básicos unificados",
+      "Muy grave: multa de 21 a 30 salarios básicos unificados",
+      "Que solo da lugar a una amonestación escrita"
+    ],
+    "correcta": 0,
+    "explicacion": "Son leves (3 a 6 SBU, unos USD 1 446 a 2 892 en 2026): operar sin registro, no exhibir el número de identificación o el código QR asignado, y hacer uso comercial o profesional sin el permiso requerido o con una autorización especial vencida o fuera de sus términos.",
+    "importa": "'Leve' no significa barata: la multa mínima ya supera los mil dólares.",
+    "fuente": "Ley Orgánica de Aviación Civil (RO 6.º Supl. 382, 2-oct-2026), infracciones de aeronaves no tripuladas"
+  },
+  {
+    "id": "n004",
+    "pregunta": "Volar un dron en espacio aéreo RESTRINGIDO sin la autorización correspondiente es, según la Ley Orgánica de Aviación Civil:",
+    "opciones": [
+      "Grave: 11 a 20 SBU o suspensión de permisos hasta por tres meses",
+      "Leve: 3 a 6 SBU, sin suspensión de permisos",
+      "Muy grave: 21 a 30 SBU y suspensión de permisos de 3 a 6 meses",
+      "Grave: 21 a 30 SBU y retiro definitivo del registro"
+    ],
+    "correcta": 0,
+    "explicacion": "Entre las graves están: volar en espacio restringido sin autorización, transportar carga sin permiso de la DGAC, operar comercialmente sin los seguros exigidos (o con ellos vencidos) y exceder los límites de diseño del dron o modificar sus características originales.",
+    "fuente": "Ley Orgánica de Aviación Civil (RO 6.º Supl. 382, 2-oct-2026), infracciones de aeronaves no tripuladas"
+  },
+  {
+    "id": "n005",
+    "pregunta": "¿Cuál de estas conductas es una infracción MUY GRAVE según la Ley Orgánica de Aviación Civil?",
+    "opciones": [
+      "Volar en las zonas prohibidas alrededor de un aeródromo",
+      "No exhibir en el dron el código QR o el número de registro",
+      "Transportar carga sin permiso de la DGAC",
+      "Operar comercialmente con el seguro vencido"
+    ],
+    "correcta": 0,
+    "explicacion": "Las muy graves (21 a 30 SBU, hasta unos USD 14 460, más suspensión de 3 a 6 meses) son volar en zonas prohibidas alrededor de aeródromos y volar cerca de incendios forestales, salvo los drones de servicio público que participan en el combate del incendio. Las otras opciones son leves o graves.",
+    "fuente": "Ley Orgánica de Aviación Civil (RO 6.º Supl. 382, 2-oct-2026), infracciones de aeronaves no tripuladas"
+  },
+  {
+    "id": "n006",
+    "pregunta": "Verdadero o falso: un dron de un servicio público que participa en el combate de un incendio forestal puede volar en esa zona.",
+    "opciones": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la excepción que hacen tanto la ley como la RDAC 101: en una emergencia en curso solo vuelan los drones de las instituciones que la atienden. Un particular que quiere grabar el incendio comete una infracción muy grave.",
+    "fuente": "Ley Orgánica de Aviación Civil (RO 6.º Supl. 382, 2-oct-2026); RDAC 101.190(b)",
+    "verdaderoFalso": true
+  },
+  {
+    "id": "n007",
+    "pregunta": "¿Qué organismo adopta las normas y métodos recomendados (SARPS) en los que se basan las regulaciones aeronáuticas de Ecuador (RDAC)?",
+    "opciones": [
+      "La Organización de Aviación Civil Internacional (OACI)",
+      "La Asociación de Transporte Aéreo Internacional (IATA)",
+      "La Administración Federal de Aviación de EE. UU. (FAA)",
+      "La Agencia de la Unión Europea para la Seguridad Aérea (EASA)"
+    ],
+    "correcta": 0,
+    "explicacion": "La OACI, agencia de la ONU creada por el Convenio de Chicago (1944), publica los SARPS en los Anexos al Convenio. Cada Estado los incorpora en su normativa; en Ecuador, las RDAC.",
+    "importa": "IATA agrupa aerolíneas; FAA y EASA son autoridades de otros Estados. Ninguna dicta normas para Ecuador.",
+    "fuente": "Convenio de Chicago (1944); OACI",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n008",
+    "pregunta": "¿Dónde tiene su sede la OACI?",
+    "opciones": [
+      "Montreal, Canadá",
+      "Chicago, Estados Unidos",
+      "Ginebra, Suiza",
+      "Nueva York, Estados Unidos"
+    ],
+    "correcta": 0,
+    "explicacion": "El Convenio se firmó en Chicago en 1944, pero la sede permanente de la OACI está en Montreal.",
+    "importa": "Trampa típica: confundir el lugar de la firma (Chicago) con la sede (Montreal).",
+    "fuente": "OACI",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n009",
+    "pregunta": "¿Qué Anexo al Convenio de Chicago contiene el Reglamento del Aire (reglas de vuelo y derecho de paso)?",
+    "opciones": [
+      "Anexo 2",
+      "Anexo 6",
+      "Anexo 11",
+      "Anexo 19"
+    ],
+    "correcta": 0,
+    "explicacion": "Anexo 2: Reglamento del aire. Anexo 6: operación de aeronaves. Anexo 11: servicios de tránsito aéreo. Anexo 19: gestión de la seguridad operacional.",
+    "fuente": "Convenio de Chicago, Anexos 2, 6, 11 y 19",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n010",
+    "pregunta": "La gestión de la seguridad operacional (SMS) está normada por la OACI en el:",
+    "opciones": [
+      "Anexo 19",
+      "Anexo 17",
+      "Anexo 13",
+      "Anexo 1"
+    ],
+    "correcta": 0,
+    "explicacion": "Anexo 19: gestión de la seguridad operacional. Anexo 17: seguridad de la aviación (protección contra actos de interferencia ilícita). Anexo 13: investigación de accidentes. Anexo 1: licencias al personal.",
+    "importa": "'Seguridad operacional' (safety) es el Anexo 19; 'seguridad' como protección (security) es el Anexo 17.",
+    "fuente": "Convenio de Chicago, Anexos 1, 13, 17 y 19",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n011",
+    "pregunta": "¿Qué Anexo de la OACI regula el servicio meteorológico para la navegación aérea (METAR, TAF)?",
+    "opciones": [
+      "Anexo 3",
+      "Anexo 10",
+      "Anexo 14",
+      "Anexo 15"
+    ],
+    "correcta": 0,
+    "explicacion": "Anexo 3: servicio meteorológico. Anexo 10: telecomunicaciones aeronáuticas (incluye la radiotelefonía). Anexo 14: aeródromos. Anexo 15: servicios de información aeronáutica (AIP, NOTAM).",
+    "fuente": "Convenio de Chicago, Anexos 3, 10, 14 y 15",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n012",
+    "pregunta": "¿Qué autoridad expidió en 2026 la normativa específica para el uso de drones en las áreas naturales protegidas de Galápagos?",
+    "opciones": [
+      "La Dirección del Parque Nacional Galápagos (Ministerio del Ambiente y Energía)",
+      "La Armada del Ecuador",
+      "El Consejo de Gobierno del Régimen Especial de Galápagos, sin intervención ambiental",
+      "La DGAC, mediante una enmienda de la RDAC 101"
+    ],
+    "correcta": 0,
+    "explicacion": "La Resolución MAE-PNG/DIR-2026-0006-RM (enero de 2026, publicada en marzo) regula y restringe los drones en las áreas protegidas de Galápagos, armonizada con la RDAC 101. Volar allí exige cumplir ambas.",
+    "importa": "La RDAC 101.040 ya obliga a respetar las normas de biodiversidad y áreas protegidas; Galápagos es el caso más claro.",
+    "fuente": "Resolución MAE-PNG/DIR-2026-0006-RM; RDAC 101.040"
+  },
+  {
+    "id": "n013",
+    "pregunta": "¿En qué sistema de la DGAC se solicita la Autorización de Piloto a Distancia?",
+    "opciones": [
+      "SIPA, el Sistema Informático del Personal Aeronáutico",
+      "El portal de trámites del municipio",
+      "El sistema de registro de aeronaves no tripuladas",
+      "La ventanilla de la Fuerza Aérea Ecuatoriana"
+    ],
+    "correcta": 0,
+    "explicacion": "Se crea la cuenta en SIPA, se suben los datos y el certificado del curso, y luego se agenda el examen teórico por teléfono. El registro del dron es un trámite distinto.",
+    "fuente": "DGAC, requisitos para la Autorización de Piloto a Distancia"
+  }
+]

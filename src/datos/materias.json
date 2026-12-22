@@ -1,0 +1,170 @@
+[
+  {
+    "nombre": "Derecho aeronáutico",
+    "resumen": "RDAC 101, Ley de Aviación Civil, OACI y trámites",
+    "puntos": [
+      "<b>Norma:</b> RDAC 101 'Sistemas de Aeronaves No Tripuladas (UAS)', Resolución DGAC-DGAC-2024-0100-R del 11-dic-2024. Aplica a UAS de hasta 250 kg de MTOW. No aplica al transporte aéreo ni a drones militares, policiales o de aduanas, salvo cerca de aeródromos o en espacio controlado. Sin enmiendas publicadas hasta diciembre de 2026.",
+      "<b>Ley Orgánica de Aviación Civil</b> (6.º Suplemento del Registro Oficial 382, 2-oct-2026), art. 70: la DGAC regula, registra, autoriza, controla y fiscaliza los drones públicos y privados. Excluye los de Fuerzas Armadas, Policía Nacional y Servicio Nacional de Aduana.",
+      "<b>Infracciones de la Ley:</b> <b>leves</b> (3–6 SBU, unos USD 1 446–2 892): operar sin registro, no exhibir el número o código QR, uso comercial sin permiso. <b>Graves</b> (11–20 SBU o suspensión hasta 3 meses): espacio restringido sin autorización, carga sin permiso, operación comercial sin seguros, exceder límites de diseño o modificar el dron. <b>Muy graves</b> (21–30 SBU, hasta unos USD 14 460, más suspensión de 3 a 6 meses): zonas prohibidas de aeródromos e incendios forestales.",
+      "<b>Categoría abierta:</b> hasta 4 kg, persona natural, fines recreativos, desde 14 años con un adulto; solo exige registro. Cualquier incumplimiento la convierte en específica.",
+      "<b>Categoría específica:</b> hasta 250 kg; trabajos aéreos, servicios aéreos privados (incluye servicio público e investigación) o cualquier desvío de la abierta. Exige registro, autorización de piloto, permiso de operación, UOC y seguro de responsabilidad civil.",
+      "<b>Categoría certificada:</b> reservada; la DGAC no la autoriza todavía.",
+      "<b>Autorización de piloto:</b> 18 años, español, curso en una organización certificada (o del fabricante aceptado) y examen teórico con 75 %. Reintento a los 2 días hábiles, luego a los 15 días. Copiar = 1 año sin poder rendir. Vigencia 24 meses, renovable con examen. Se tramita en SIPA y es independiente del registro del dron.",
+      "<b>Registro:</b> UA de más de 250 g y menos de 250 kg; titular mayor de 18, ecuatoriano o extranjero residente, o persona jurídica. En línea y gratuito; número único marcado en la aeronave; los traspasos se reportan.",
+      "<b>Plazos de reporte (NSSP):</b> accidente, incidente o pérdida del dron en 24 h; desvío por emergencia en 5 días; cambios del operador en 15 días.",
+      "<b>Responsabilidad:</b> 12 h sin alcohol ni psicotrópicos; mostrar documentos a la DGAC o a la Fuerza Pública; el piloto responde civilmente por los daños (Art. 2229 del Código Civil).",
+      "<b>UOC:</b> tiempo ilimitado, no transferible; sus Términos y Condiciones duran lo que el permiso de operación. Con 10 o más UAS: jefe de pilotos (o instructores) y jefe de mantenimiento.",
+      "<b>Autorización especial de vuelo (Capítulo G):</b> para desviarse de la norma. Formulario, análisis de riesgo, póliza y autorización de piloto, enviados a recepciondocumentos@aviacioncivil.gob.ec.",
+      "<b>OACI:</b> nace del Convenio de Chicago (1944); sede en Montreal. Anexos clave: 1 licencias, 2 Reglamento del aire, 3 meteorología, 10 telecomunicaciones, 11 servicios de tránsito aéreo, 13 investigación de accidentes, 15 información aeronáutica, 17 seguridad (security), 19 gestión de la seguridad operacional.",
+      "<b>Galápagos:</b> además de la RDAC 101, rige la normativa del Parque Nacional Galápagos (Resolución MAE-PNG/DIR-2026-0006-RM) para sus áreas protegidas."
+    ]
+  },
+  {
+    "nombre": "Operaciones de vuelo",
+    "resumen": "Alturas, distancias, zonas, VLOS, noche, personas, carga y emergencias",
+    "puntos": [
+      "<b>Altura:</b> 122 m / 400 ft AGL. Junto a una estructura más alta: radio de 50 m y hasta 15 m sobre su tope.",
+      "<b>Altura en la app:</b> casi siempre es relativa al punto de despegue. Si despegas en una loma y sobrevuelas un valle, la altura real sobre el terreno puede superar los 122 m. Planifica con el relieve.",
+      "<b>Visibilidad:</b> VLOS = contacto visual directo sin ayudas; EVLOS = con observador de igual capacitación, máximo 500 m entre ambos; BVLOS = categoría específica con UOC o autorización especial.",
+      "<b>Observador obligatorio:</b> EVLOS, FPV y visión nocturna. Briefing previo: funciones, avisos, límites y emergencias.",
+      "<b>Horario:</b> diurno por defecto. Noche y crepúsculo civil (30 min antes y después del sol) con luces de posición o anticolisión.",
+      "<b>Condiciones:</b> visibilidad de al menos 5 km, por debajo de la base de nubes y dentro de los límites del fabricante (viento, humedad, alcance C2, batería).",
+      "<b>Zona urbana:</b> 30 m de personas ajenas y de edificaciones, análisis de riesgo y ordenanzas del municipio (GAD).",
+      "<b>Personas:</b> no sobrevolarlas, salvo participantes, personas bajo una estructura protectora o cumpliendo los requisitos de la categoría.",
+      "<b>Aeródromos:</b> controlado, rectángulo de 600 m a cada lado del eje por 3 km desde cada umbral más conos de 5 km; dentro de 5 km, hasta 40 m AGL con coordinación. No controlado o pista sin ATS: 1,8 km (1 NM). Helipuerto: 0,9 km (0,5 NM).",
+      "<b>Zonas restringidas</b> (con autorización del responsable): espacio segregado, espacio controlado B–E, hospitales, bases militares y policiales, infraestructura estratégica, ADIZ, eventos al aire libre, zonas intangibles.",
+      "<b>Zonas prohibidas:</b> zonas de seguridad del Estado, entorno de aeródromos y helipuertos, Carondelet, Asamblea, Función Judicial, CNE, CPCCS, cárceles, emergencias y operaciones militares o policiales en curso, zonas NOTAM, incendios combatidos con aeronaves y vuelos que vulneren la privacidad.",
+      "<b>Una sola UA a la vez.</b> Desde vehículo o embarcación en movimiento, solo con autorización especial y a 500 m de personas; nunca desde una aeronave en movimiento.",
+      "<b>Vuelo autónomo:</b> máximo 1 000 m del punto de despegue, con capacidad de retomar el control en todo momento.",
+      "<b>Derecho de paso:</b> el dron cede siempre a la aviación tripulada; no pasa por encima, por debajo ni por delante.",
+      "<b>Prohibido:</b> transpondedor, ADS-B Out y ELT; transportar mercancías peligrosas, medicamentos, armas, animales o carga por pago sin UOC; arrojar objetos en categoría abierta; volar en espacios cubiertos sin autorización especial.",
+      "<b>Emergencias:</b> pérdida de C2 → el failsafe (RTH, aterrizaje o espera) debe estar configurado; batería baja con viento en contra → regresar o aterrizar ya; flyaway → intentar recuperar, alertar y reportar a la DGAC en 24 h."
+    ]
+  },
+  {
+    "nombre": "Conocimiento general de los UAS",
+    "resumen": "Componentes, sensores, enlaces, baterías y configuración",
+    "puntos": [
+      "<b>Términos:</b> UA es la aeronave; UAS, la aeronave más sus elementos conexos. RPA/RPAS, la versión pilotada desde una estación remota. C2 = enlace de mando y control.",
+      "<b>Componentes:</b> controladora de vuelo (el 'cerebro'), ESC o variadores (regulan cada motor), motores sin escobillas (KV = rpm por voltio), hélices (dos horarias y dos antihorarias), gimbal (estabiliza la cámara), telemetría (datos al piloto).",
+      "<b>Sensores:</b> IMU (acelerómetros y giroscopios), GNSS, barómetro (altura) y magnetómetro (rumbo). Sin GNSS (modo ATTI) el dron deriva con el viento. Calibra la brújula lejos de metal.",
+      "<b>GNSS:</b> GPS (EE. UU.), GLONASS (Rusia), Galileo (UE) y BeiDou (China). Mínimo 4 satélites para una posición 3D. ADS-B no es GNSS. Índice Kp ≥ 5 (tormenta geomagnética) degrada el GNSS.",
+      "<b>Radiocontrol Modo 2:</b> stick izquierdo, potencia y guiñada; derecho, cabeceo y alabeo. El modo 'sin cabeza' toma como referencia al piloto, no la nariz.",
+      "<b>Baterías LiPo:</b> 3,7 V nominal y 4,2 V cargada por celda; '4S' = 4 celdas en serie (14,8 V). Wh = V × Ah. 'C' = corriente máxima en múltiplos de la capacidad. No bajar de unos 3,0–3,3 V; almacenar cerca de 3,8 V. Si está hinchada, se retira. El frío reduce su capacidad.",
+      "<b>Carga y transporte:</b> cargar vigilado, en superficie no inflamable o bolsa ignífuga y a temperatura ambiente. En avión (IATA): repuestos en cabina; hasta 100 Wh libre; 100–160 Wh con aprobación; más de 160 Wh prohibidas.",
+      "<b>RTH:</b> altura de retorno por encima del obstáculo más alto y sin pasar de 122 m; confirma el punto de origen antes de despegar. Revisa la configuración tras cada actualización de firmware.",
+      "<b>Enlaces:</b> 2,4 GHz (más alcance y penetración) y 5,8 GHz (más datos, menos alcance). Obstáculos e interferencias reducen el alcance. El MTOW incluye todo lo que va a bordo.",
+      "<b>Categoría específica:</b> C2, piloto automático y navegación satelital operativos; modificaciones aprobadas por el fabricante; con C2 celular, mapa de cobertura."
+    ]
+  },
+  {
+    "nombre": "Principios de vuelo",
+    "resumen": "Fuerzas, ejes, sustentación, pérdida, multirrotor y viento",
+    "puntos": [
+      "<b>Cuatro fuerzas:</b> sustentación, peso, empuje y resistencia.",
+      "<b>Ejes:</b> longitudinal → alabeo (roll, alerones); transversal → cabeceo (pitch, timón de profundidad); vertical → guiñada (yaw, timón de dirección).",
+      "<b>Bernoulli y Newton:</b> a más velocidad, menos presión estática (extradós); la hélice empuja aire hacia abajo y el aire la empuja hacia arriba.",
+      "<b>Ángulo de ataque:</b> entre la cuerda y el viento relativo. Pasado el ángulo crítico (≈ 15–20°) el ala entra en pérdida, a cualquier velocidad.",
+      "<b>Sustentación:</b> L = ½ · ρ · V² · S · CL. Doble de velocidad = cuatro veces la sustentación. Menos densidad (ρ) = menos sustentación y empuje.",
+      "<b>Resistencia:</b> inducida (por producir sustentación; baja con la velocidad) y parásita (forma, fricción, interferencia; sube con la velocidad al cuadrado).",
+      "<b>Multirrotor:</b> avanza inclinándose; gira (guiñada) variando el par entre pares de hélices contrarrotantes. Inclinado necesita más empuje total: más consumo con viento o velocidad.",
+      "<b>Fenómenos:</b> anillo de vórtices en descensos verticales rápidos (salir con desplazamiento horizontal); efecto suelo muy cerca de la superficie.",
+      "<b>Densidad del aire:</b> altitud, calor y humedad reducen el empuje y la autonomía (en Quito rinde menos que en la costa). Revisa la altitud máxima de despegue del fabricante. Más carga = menos autonomía.",
+      "<b>Factor de carga:</b> en viraje, n = 1 / cos (inclinación). A 60° son 2 g y la velocidad de pérdida sube.",
+      "<b>Estelas y downwash:</b> los torbellinos de aviones pesados y lentos (despegue, aproximación) y el chorro de los helicópteros pueden derribar un dron.",
+      "<b>Estabilidad:</b> diedro → lateral; estabilizador vertical → direccional; CG y estabilizador horizontal → longitudinal. Carga descentrada = motores sobrecargados.",
+      "<b>Viento:</b> velocidad respecto al suelo = velocidad respecto al aire ± viento. Sal contra el viento y regresa a favor. El ala fija despega y aterriza con viento de frente."
+    ]
+  },
+  {
+    "nombre": "Meteorología aeronáutica básica",
+    "resumen": "Atmósfera, presión, humedad, nubes, viento, tormentas y METAR",
+    "puntos": [
+      "<b>Atmósfera:</b> 78 % nitrógeno, 21 % oxígeno, 1 % otros; vapor de agua variable (0–4 %). Capas: troposfera (el tiempo ocurre aquí), tropopausa (8 km en los polos, 16–18 km en el ecuador), estratosfera (ozono).",
+      "<b>Atmósfera estándar (ISA):</b> al nivel del mar 15 °C, 1013,25 hPa (29,92 inHg, 760 mmHg) y 1,225 kg/m³. La temperatura baja 6,5 °C por km (≈ 2 °C cada 1 000 ft) hasta los 11 km (−56,5 °C).",
+      "<b>Presión:</b> baja cerca de 1 hPa cada 8–9 m junto al mar; a unos 5 500 m es la mitad. Depende de la altitud, la temperatura y la humedad.",
+      "<b>Densidad:</b> baja con la altitud, el calor y la humedad (el aire húmedo es MENOS denso). En Quito es ≈ 75 % de la del nivel del mar. Altitud densidad alta = peor rendimiento.",
+      "<b>Altímetro:</b> QNH → altitud sobre el mar; QFE → altura sobre el aeródromo; 1013,25 → niveles de vuelo. 'De alta a baja, cuidado abajo' (y con frío, también).",
+      "<b>Humedad:</b> el aire caliente admite más vapor. Punto de rocío = temperatura de saturación. T y Td cercanos → niebla o nubes bajas. Base de nubes convectivas ≈ (T − Td) × 125 m. Núcleos de condensación: partículas donde se forma la gota.",
+      "<b>Nubes:</b> altas Ci, Cc, Cs (hielo; el halo es de Cs); medias Ac, As; bajas St, Sc, Ns; de desarrollo vertical Cu y Cb. El Cb es la más peligrosa. Los lenticulares indican ondas de montaña. Ns = lluvia continua; St = llovizna.",
+      "<b>Estabilidad:</b> aire inestable → cúmulos, turbulencia, chubascos, buena visibilidad. Aire estable → estratos, aire suave, calima o niebla. Inversión térmica = temperatura que sube con la altura; atrapa humo y humedad.",
+      "<b>Viento:</b> va de alta a baja presión; isobaras juntas = viento fuerte. Coriolis casi nulo en el ecuador. Ráfaga (G) si supera la media en 10 kt o más. Cizalladura = cambio brusco en poca distancia. Microrráfaga = descendente violenta bajo tormentas.",
+      "<b>Vientos locales:</b> brisa de mar de día (del mar a tierra) y de tierra de noche; anabático (sube laderas) de día, catabático (baja) de noche; efecto Venturi entre edificios y cañones; turbulencia mecánica a sotavento de obstáculos y térmica al mediodía.",
+      "<b>Niebla:</b> FG < 1 000 m; neblina BR 1 000–5 000 m; calima HZ = partículas secas. De radiación (noches despejadas y sin viento), de advección (aire húmedo sobre superficie fría, costas) y orográfica (laderas).",
+      "<b>Frentes:</b> frío → Cb, chubascos, ráfagas, rolada del viento y buena visibilidad después. Cálido → nubes en capas que bajan (Ci, Cs, As, Ns), lluvia continua y mala visibilidad.",
+      "<b>Tormentas:</b> humedad + aire inestable + ascenso. Etapas: cúmulo (ascendentes), madurez (empieza la precipitación; ascendentes y descendentes; la más violenta) y disipación (descendentes). Rayo: 3 s ≈ 1 km; espera 30 min tras el último trueno. Granizo bajo el yunque. Hielo con humedad visible y ≤ 0 °C.",
+      "<b>METAR y TAF:</b> METAR = observación; TAF = pronóstico; SPECI = informe especial. Horas en UTC (Ecuador continental UTC−5). Viento: dirección DE la que sopla, en grados verdaderos, y nudos; G ráfagas; VRB variable.",
+      "<b>Códigos:</b> 9999 = 10 km o más; FEW 1–2, SCT 3–4, BKN 5–7 y OVC 8 octas, altura en cientos de pies (techo = BKN/OVC); -/+ intensidad; RA lluvia, DZ llovizna, SH chubascos, TS tormenta, VA ceniza volcánica, VC proximidades (8–16 km); NSC sin nubes significativas; CAVOK; TEMPO, BECMG, FM y PROB en el TAF.",
+      "<b>Ecuador:</b> costa seca (jun–nov) con estratos y garúa por la corriente de Humboldt; ZCIT y época lluviosa; ceniza volcánica (Sangay, Reventador, Cotopaxi); en la sierra, menor densidad, ondas de montaña y nieblas de ladera."
+    ]
+  },
+  {
+    "nombre": "Navegación aérea",
+    "resumen": "Coordenadas, husos, unidades, cartas y rumbos",
+    "puntos": [
+      "<b>Altura y altitud:</b> altura se mide desde una referencia (AGL, sobre el terreno); altitud, desde el nivel medio del mar (MSL); elevación, un punto de la superficie respecto al mar.",
+      "<b>Coordenadas:</b> latitud 0°–90° N/S desde el ecuador (paralelos); longitud 0°–180° E/W desde Greenwich (meridianos). Cuidado con N/S cerca de la línea equinoccial. Referencia OACI y GPS: WGS-84.",
+      "<b>Distancias:</b> 1′ de latitud = 1 NM = 1 852 m; 1° = 60 NM ≈ 111 km.",
+      "<b>Husos horarios:</b> 24 de 15°. Ecuador continental UTC−5; Galápagos UTC−6. UTC = hora local + 5.",
+      "<b>Conversiones:</b> 1 ft = 0,3048 m; 400 ft ≈ 122 m; 1 kt = 1,852 km/h; 1 m/s = 3,6 km/h ≈ 1,94 kt; 1 NM ≈ 1,8 km y 0,5 NM ≈ 0,9 km.",
+      "<b>Cartas:</b> escala 1:50 000 → 1 cm = 500 m; menor denominador = más detalle. Curvas de nivel = puntos de igual altitud; juntas = pendiente fuerte.",
+      "<b>Rumbos:</b> verdadero (norte geográfico) ± declinación = magnético; magnético ± desvío = rumbo de brújula. El viento separa el rumbo de la derrota.",
+      "<b>Cálculos:</b> tiempo = distancia ÷ velocidad (1,2 km a 10 m/s = 2 min).",
+      "<b>Indicadores OACI:</b> SEQM Quito, SEGU Guayaquil, SEMT Manta, SECU Cuenca."
+    ]
+  },
+  {
+    "nombre": "Servicios de tránsito aéreo",
+    "resumen": "Espacio aéreo, dependencias ATS, AIP, NOTAM y reglas del aire",
+    "puntos": [
+      "<b>FIR Guayaquil (SEFG):</b> comprende el espacio aéreo de Ecuador; el Centro de Control de Área está en Guayaquil.",
+      "<b>ATS:</b> control de tránsito aéreo (área ACC, aproximación APP y torre TWR), información de vuelo (FIS), asesoramiento y alerta (búsqueda y salvamento).",
+      "<b>Clases de espacio aéreo:</b> controlado = A a E; A solo IFR; D IFR y VFR con autorización; E solo los IFR son controlados; G no controlado, solo información. Para drones, B–E es zona restringida.",
+      "<b>Estructuras:</b> CTR (nace en la superficie), TMA (área terminal), ATZ (alrededor de un aeródromo), ADIZ; zonas prohibidas, restringidas y peligrosas; espacio segregado.",
+      "<b>Información aeronáutica:</b> AIP = información duradera (incluye las horas oficiales de salida y puesta del sol). NOTAM = avisos temporales; una zona NOTAM es prohibida para drones.",
+      "<b>Reglas del aire (Anexo 2):</b> convergiendo, cede quien tiene al otro a su derecha; de frente, ambos a la derecha; quien adelanta se aparta por la derecha; prioridad: globo > planeador > dirigible > avión. Emergencia: prioridad total. El dron cede a todos.",
+      "<b>Luces:</b> roja en el ala izquierda, verde en la derecha, blanca en la cola. VMC = condiciones visuales; IMC = instrumentos."
+    ]
+  },
+  {
+    "nombre": "Radiotelefonía aeronáutica",
+    "resumen": "Frecuencias, escucha, alfabeto, fraseología y emergencias",
+    "puntos": [
+      "<b>El piloto a distancia no transmite</b> en frecuencias ATC; solo escucha, con un receptor VHF portátil, cuando se le exige.",
+      "<b>Frecuencias:</b> banda VHF aeronáutica 118–137 MHz; 121,5 emergencia; 123,45 cerca de pistas y helipuertos sin ATS; 126,3 fumigación agrícola.",
+      "<b>Alfabeto OACI:</b> Alfa, Bravo, Charlie… Zulu. El 9 se dice 'niner'. Las frecuencias se dicen cifra por cifra: 'uno dos tres decimal cuatro cinco'. Hora en UTC con cuatro cifras.",
+      "<b>Fraseología:</b> RECIBIDO (ROGER) = recibí; COMPRENDIDO (WILCO) = entendí y cumpliré; AFIRMO / NEGATIVO; COLACIONE = repítame para verificar; REPITA = repita su mensaje; CORRECCIÓN = me equivoqué, la versión correcta es…; ESPERE = aguarde, lo llamaré.",
+      "<b>Legibilidad:</b> 1 ilegible; 2 a ratos; 3 con dificultad; 4 legible; 5 perfectamente legible.",
+      "<b>Emergencias:</b> MAYDAY ×3 = socorro; PAN PAN ×3 = urgencia. Prioridad: socorro, urgencia, radiogoniometría, seguridad del vuelo, meteorología, regularidad. Transpondedor: 7700 emergencia, 7600 falla de radio, 7500 interferencia ilícita.",
+      "<b>Técnica:</b> escuchar antes de transmitir, pensar el mensaje, hablar claro y a ritmo normal."
+    ]
+  },
+  {
+    "nombre": "Factores humanos",
+    "resumen": "Aptitud, fatiga, actitudes, error, percepción y decisiones",
+    "puntos": [
+      "<b>Aptitud:</b> no volar con una condición física o mental que afecte la operación ni con fatiga (101.120); 12 h sin alcohol ni psicotrópicos (101.050). Antigripales y antihistamínicos dan sueño.",
+      "<b>Herramientas:</b> IMSAFE (enfermedad, medicación, estrés, alcohol, fatiga, emoción y alimentación); PAVE (piloto, aeronave, entorno, presiones externas); DECIDE; modelo SHELL; la 'docena sucia'.",
+      "<b>Actitudes peligrosas y antídotos:</b> antiautoridad → sigue las reglas; impulsividad → piensa primero; invulnerabilidad → me puede pasar; machismo → arriesgarse es tonto; resignación → puedo hacer algo.",
+      "<b>Error humano (Reason):</b> deslices (atención), lapsus (memoria), equivocaciones (plan) y violaciones (intencionales). No se elimina: se previene, se detecta y se contienen sus consecuencias.",
+      "<b>Fatiga y estrés:</b> menor alerta de 02:00 a 06:00; la cafeína no elimina el cansancio. Estrés moderado ayuda, demasiado bloquea (Yerkes-Dodson). Signos: sudor, respiración rápida, pupilas dilatadas.",
+      "<b>Percepción:</b> con la nariz del dron hacia ti, los mandos se perciben invertidos. A distancia se juzga mal la profundidad. De noche, mira de lado (bastones), adaptación de 30 min, autocinesis.",
+      "<b>Altura y clima:</b> hipoxia leve en Quito y páramos (dolor de cabeza, peor juicio); deshidratación al sol en la costa.",
+      "<b>Equipo y decisión:</b> briefing y comunicación estandarizada con el observador (CRM). Volar, navegar, comunicar. Fija en tierra tus límites para suspender y respétalos. Conciencia situacional: percibir, comprender, proyectar."
+    ]
+  },
+  {
+    "nombre": "Conocimientos generales de SMS",
+    "resumen": "Gestión de la seguridad operacional, riesgos y cultura",
+    "puntos": [
+      "<b>SMS:</b> enfoque sistemático con estructura, rendición de cuentas, políticas y procedimientos (OACI, Anexo 19). Seguridad operacional = riesgos reducidos y controlados a un nivel aceptable.",
+      "<b>Cuatro componentes y 12 elementos:</b> política y objetivos (compromiso, responsabilidades, personal clave, plan de respuesta ante emergencias, documentación); gestión de riesgos (identificación de peligros, evaluación y mitigación); aseguramiento (medición del rendimiento, gestión del cambio, mejora continua); promoción (instrucción y comunicación).",
+      "<b>Peligro y riesgo:</b> peligro es lo que puede causar daño (el cable); riesgo, la probabilidad y la gravedad previstas de sus consecuencias (chocar).",
+      "<b>Matriz:</b> probabilidad 5 frecuente, 4 ocasional, 3 remoto, 2 improbable, 1 sumamente improbable; gravedad A catastrófico, B peligroso, C grave, D leve, E insignificante. 5A intolerable; 1E aceptable.",
+      "<b>Mitigación:</b> evitación (no exponerse), reducción (menos frecuencia o gravedad), segregación (aislar, acordonar).",
+      "<b>Medición:</b> indicadores (SPI) y metas (SPT). El Estado tiene su SSP; los operadores, su SMS.",
+      "<b>Modelos:</b> queso suizo de Reason (fallas activas y condiciones latentes); cultura justa; reportes voluntarios de casi-accidentes; deriva práctica.",
+      "<b>Definiciones RDAC:</b> accidente (lesiones graves o mortales, daños sustanciales por colisión, daños significativos a terceros), incidente e incidente grave. Todos se reportan en 24 h por el NSSP."
+    ]
+  }
+]

@@ -1,0 +1,672 @@
+[
+  {
+    "id": "q31",
+    "pregunta": "Altura máxima de operación en categorías abierta y específica:",
+    "opciones": [
+      "122 m (400 ft) AGL",
+      "100 m (330 ft) AGL",
+      "150 m (500 ft) MSL",
+      "152 m (500 ft) AGL"
+    ],
+    "correcta": 0,
+    "explicacion": "101.185(a): hasta 122 m / 400 ft sobre el nivel de la superficie (AGL).",
+    "importa": "Es LA cifra del examen. Fíjate que es AGL (sobre el terreno), no MSL: en Quito estás a ~2 800 m sobre el mar, pero el límite se mide desde el suelo bajo el dron.",
+    "fuente": "RDAC 101.185(a)"
+  },
+  {
+    "id": "q32",
+    "pregunta": "Necesitas inspeccionar una antena de 150 m de alto. La norma permite:",
+    "opciones": [
+      "Volar dentro de 50 m de la estructura y hasta 15 m sobre su tope",
+      "Volar dentro de 100 m de la estructura y sin límite sobre su tope",
+      "Volar solo hasta 122 m, aunque la antena sea más alta",
+      "Volar dentro de 30 m de la estructura y hasta 30 m sobre su tope"
+    ],
+    "correcta": 0,
+    "explicacion": "101.185(a)(1): radio de 50 m y no más de 15 m sobre el límite superior de la estructura.",
+    "importa": "Número fácil de confundir con los 30 m de zonas urbanas. Memoriza el par 50 m / 15 m.",
+    "fuente": "RDAC 101.185(a)(1)"
+  },
+  {
+    "id": "q33",
+    "pregunta": "Alrededor de un aeródromo CONTROLADO, la zona prohibida (sin autorización especial) comprende:",
+    "opciones": [
+      "Rectángulo de 600 m a cada lado del eje y 3 km desde cada umbral, más conos de 5 km",
+      "Un círculo de 9 km de radio alrededor del punto de referencia",
+      "Un círculo de 1,8 km (1 NM) alrededor del aeródromo",
+      "Rectángulo de 300 m a cada lado del eje y 1 km desde cada umbral, sin conos"
+    ],
+    "correcta": 0,
+    "explicacion": "101.195(a)(1)-(2). Fuera de esas áreas, dentro de 5 km (2,7 NM) puedes volar hasta 40 m AGL con autorización o coordinación del operador del aeródromo (101.195(a)(3)).",
+    "importa": "Los '9 km' son del reglamento de 2015/2020: hoy es falso. Muy probable trampa.",
+    "fuente": "RDAC 101.195(a)"
+  },
+  {
+    "id": "q34",
+    "pregunta": "Distancia de prohibición alrededor de un aeródromo NO controlado o pista sin ATS:",
+    "opciones": [
+      "0,9 km (0,5 NM)",
+      "1,8 km (1 NM)",
+      "3 km",
+      "5 km"
+    ],
+    "correcta": 1,
+    "explicacion": "101.195(b): 1,8 km (1 NM) a la redonda desde el centro de la pista, salvo autorización o coordinación con su operador.",
+    "importa": "Regla mnemotécnica: controlado 600 m/3 km/5 km; no controlado 1 NM; helipuerto ½ NM.",
+    "fuente": "RDAC 101.195(b)"
+  },
+  {
+    "id": "q35",
+    "pregunta": "Distancia de prohibición alrededor de un helipuerto:",
+    "opciones": [
+      "0,9 km (0,5 NM)",
+      "0,5 km (0,3 NM)",
+      "1,8 km (1 NM)",
+      "3 km (1,6 NM)"
+    ],
+    "correcta": 0,
+    "explicacion": "101.195(c): 0,9 km (0,5 NM) desde el centro del área de despegue/aterrizaje, salvo coordinación.",
+    "importa": "Hospitales y edificios con helipuerto: revisa siempre el mapa antes de volar.",
+    "fuente": "RDAC 101.195(c)"
+  },
+  {
+    "id": "q36",
+    "pregunta": "¿Cuál de estos espacios es PROHIBIDO (no se sobrevuela bajo ninguna circunstancia)?",
+    "opciones": [
+      "Un centro de privación de libertad (cárcel)",
+      "Un concierto multitudinario al aire libre",
+      "Un hospital en zona urbana",
+      "Un espacio aéreo segregado para pruebas"
+    ],
+    "correcta": 0,
+    "explicacion": "101.190(b): prohibidos — zonas de seguridad del Estado, entorno de aeródromos y helipuertos, Palacio de Gobierno, Asamblea, Función Judicial, CNE, CPCCS, cárceles, emergencias públicas y operaciones militares/policiales en curso, zonas NOTAM, incendios forestales con aeronaves tripuladas y vuelos que vulneren la privacidad. Conciertos y hospitales son RESTRINGIDOS (requieren autorización de la autoridad responsable).",
+    "importa": "Ejemplo práctico: el entorno de cualquier cárcel o centro de privación de libertad es espacio prohibido para drones civiles.",
+    "fuente": "RDAC 101.190(b)"
+  },
+  {
+    "id": "q37",
+    "pregunta": "Diferencia entre zona RESTRINGIDA y zona PROHIBIDA para UA:",
+    "opciones": [
+      "En la restringida se vuela con autorización del responsable; en la prohibida, nunca",
+      "Son lo mismo: en ninguna de las dos se puede volar",
+      "La prohibida rige solo de noche y la restringida solo de día",
+      "La restringida es solo para ala fija y la prohibida para multirrotores"
+    ],
+    "correcta": 0,
+    "explicacion": "101.190(a) y (b). Restringidas: espacio segregado, controlado (B, C, D, E), alrededor de hospitales, bases militares y policiales, infraestructura estratégica, ADIZ, reuniones al aire libre y zonas intangibles. Prohibidas: lista de la pregunta anterior.",
+    "importa": "Clasificar correctamente una zona es pregunta segura de examen. Ojo: bases militares están en RESTRINGIDAS; zonas de seguridad del Estado en PROHIBIDAS.",
+    "fuente": "RDAC 101.190"
+  },
+  {
+    "id": "q38",
+    "pregunta": "En zonas urbanas o residenciales, ¿a qué distancia mínima de personas ajenas y edificaciones debes volar?",
+    "opciones": [
+      "30 m horizontales y verticales",
+      "10 m horizontales y verticales",
+      "50 m solo en horizontal",
+      "150 m horizontales y verticales"
+    ],
+    "correcta": 0,
+    "explicacion": "101.160(a): 30 m de cualquier persona ajena a la operación y 30 m de cualquier edificación, sin superar 122 m, y demostrar con análisis de riesgo que se mitigan los daños. Excepciones: emergencias civiles atendidas por organismos públicos o autorización especial. También se cumplen ordenanzas del GAD.",
+    "importa": "Tomar fotos de una casa en zona urbana te obliga a respetar estos 30 m.",
+    "fuente": "RDAC 101.160"
+  },
+  {
+    "id": "q39",
+    "pregunta": "¿Cuándo se permite volar SOBRE personas?",
+    "opciones": [
+      "Si participan en la operación, si los protege una estructura o si lo permite la categoría",
+      "Nunca, en ninguna categoría ni con ningún tipo de protección o permiso especial",
+      "Siempre que el dron vuele a más de 50 m de altura sobre ellas y con observador",
+      "Solo en eventos deportivos con permiso escrito del organizador y del municipio"
+    ],
+    "correcta": 0,
+    "explicacion": "101.180. En la abierta, además, no debes sobrevolar ni poner en peligro a personas no participantes (101.305(a)).",
+    "importa": "La caída de un dron de 900 g desde 50 m puede ser letal: es la razón de fondo de esta regla.",
+    "fuente": "RDAC 101.180; 101.305(a)"
+  },
+  {
+    "id": "q40",
+    "pregunta": "¿Qué horario aplica por defecto para operaciones VLOS/EVLOS?",
+    "opciones": [
+      "Diurno: entre la salida y la puesta del sol",
+      "Las 24 horas, si el dron tiene luces",
+      "De 06:00 a 18:00, sin excepciones",
+      "Solo en la mañana, hasta el mediodía"
+    ],
+    "correcta": 0,
+    "explicacion": "101.155(a). La noche y el crepúsculo civil se permiten (101.155(b)) si la UA tiene luces de posición/anticolisión visibles que permitan saber su dirección, y con observador visual si se usan sistemas de visión nocturna. Las horas oficiales de salida y puesta del sol están en el AIP.",
+    "importa": "Que el vuelo nocturno esté permitido con luces es una novedad frente al reglamento de 2015 (que lo prohibía). Pregunta trampa probable.",
+    "fuente": "RDAC 101.155"
+  },
+  {
+    "id": "q41",
+    "pregunta": "El crepúsculo civil se define como:",
+    "opciones": [
+      "Los 30 minutos antes de la salida y después de la puesta del sol",
+      "La hora antes de la salida y después de la puesta del sol",
+      "Los 15 minutos antes de la salida y después de la puesta del sol",
+      "El periodo entre las 18:00 y las 19:00 en todo el país"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005: 30 min antes de la salida del sol / 30 min después de la puesta. Volar en ese período exige las condiciones de la operación nocturna.",
+    "importa": "En Ecuador el sol sale y se pone casi a la misma hora todo el año (≈06:15 / 18:20), lo que facilita la planificación.",
+    "fuente": "RDAC 101.005"
+  },
+  {
+    "id": "q42",
+    "pregunta": "Visibilidad mínima para operar, observada desde la posición del piloto:",
+    "opciones": [
+      "1 km",
+      "3 km",
+      "5 km",
+      "10 km"
+    ],
+    "correcta": 2,
+    "explicacion": "101.215(a)(6): no inferior a 5 km. Además: no superar alcance del enlace C2 del fabricante, mantener VLOS/EVLOS, respetar rendimiento y límites meteorológicos (viento, humedad) del fabricante.",
+    "importa": "En la costa con neblina matinal y en la Sierra con nubosidad baja, este límite te puede dejar en tierra.",
+    "fuente": "RDAC 101.215"
+  },
+  {
+    "id": "q43",
+    "pregunta": "La operación VLOS exige que el piloto mantenga contacto visual con la UA…",
+    "opciones": [
+      "De forma directa, sin ayuda de dispositivos ópticos o electrónicos",
+      "Usando binoculares si el dron está a más de 500 m",
+      "A través de la pantalla del control remoto o de unas gafas FPV homologadas",
+      "Solo durante el despegue y el aterrizaje"
+    ],
+    "correcta": 0,
+    "explicacion": "101.200(a). Durante todo el vuelo el piloto (y observador) deben conocer posición, actitud, altura y dirección, vigilar tráfico y peligros y operar por debajo de la base de nubes.",
+    "importa": "Mirar la pantalla del celular NO es VLOS. Es el error más común de pilotos recreativos.",
+    "fuente": "RDAC 101.200"
+  },
+  {
+    "id": "q44",
+    "pregunta": "En operación EVLOS, ¿distancia máxima entre piloto y observador visual?",
+    "opciones": [
+      "100 m",
+      "300 m",
+      "500 m",
+      "1 000 m"
+    ],
+    "correcta": 2,
+    "explicacion": "101.205: el observador debe tener la misma capacitación que el piloto, máximo 500 m entre ambos y comunicación por un sistema acordado.",
+    "importa": "Combinación clásica de examen: EVLOS = observador + 500 m + misma capacitación.",
+    "fuente": "RDAC 101.205"
+  },
+  {
+    "id": "q45",
+    "pregunta": "Sobre la operación BVLOS, es correcto que:",
+    "opciones": [
+      "Es categoría específica y requiere UOC o autorización especial, además de capacitación",
+      "Está permitida en categoría abierta si el dron tiene GPS, RTH y buena señal",
+      "Solo requiere un observador visual a menos de 500 m y luces anticolisión",
+      "Está totalmente prohibida en Ecuador, incluso con autorización de la DGAC"
+    ],
+    "correcta": 0,
+    "explicacion": "101.210. Y 101.310(a)(2) prohíbe BVLOS en la abierta.",
+    "importa": "Rutas automáticas largas (mapeo) suelen volverse BVLOS sin que el piloto lo note.",
+    "fuente": "RDAC 101.210; 101.310"
+  },
+  {
+    "id": "q46",
+    "pregunta": "Si vuelas con gafas FPV:",
+    "opciones": [
+      "No necesitas a nadie más",
+      "Es obligatorio un observador visual",
+      "Solo puedes volar de noche",
+      "Debes estar en zona controlada"
+    ],
+    "correcta": 1,
+    "explicacion": "101.125(b) y 101.130: observador obligatorio en FPV, EVLOS y visión nocturna, para detectar peligros fuera del campo de visión de la cámara.",
+    "importa": "Las tres situaciones que obligan observador: FPV, EVLOS y visión nocturna.",
+    "fuente": "RDAC 101.125; 101.130"
+  },
+  {
+    "id": "q47",
+    "pregunta": "¿Puedes controlar dos drones al mismo tiempo?",
+    "opciones": [
+      "No, salvo autorización especial de vuelo de la DGAC",
+      "Sí, si ambos son del mismo modelo y fabricante",
+      "Sí, en categoría abierta, si pesan menos de 4 kg",
+      "Sí, si cada dron tiene su propio observador visual"
+    ],
+    "correcta": 0,
+    "explicacion": "101.150. Los enjambres son categoría específica (101.405) y están prohibidos en abierta (101.310).",
+    "fuente": "RDAC 101.150"
+  },
+  {
+    "id": "q48",
+    "pregunta": "¿Se puede operar el dron desde una embarcación o vehículo en movimiento?",
+    "opciones": [
+      "Desde una aeronave en movimiento, nunca; desde vehículo o embarcación, con autorización especial",
+      "Sí, desde cualquier vehículo o aeronave, siempre que el piloto no sea quien conduce",
+      "Solo desde vehículos terrestres a baja velocidad; desde embarcaciones, nunca",
+      "Sí, sin autorización especial, si el vehículo o la embarcación va a menos de 10 nudos"
+    ],
+    "correcta": 0,
+    "explicacion": "101.145: nunca desde una aeronave en movimiento. Desde un vehículo terrestre o una embarcación en movimiento, solo con autorización especial y sobre zonas escasamente pobladas o a 500 m de personas y bienes.",
+    "importa": "Despegar desde una lancha en navegación es una operación que necesita autorización especial.",
+    "fuente": "RDAC 101.145"
+  },
+  {
+    "id": "q49",
+    "pregunta": "Vuelo autónomo (misión programada). Límite de distancia sin UOC ni autorización especial:",
+    "opciones": [
+      "1 000 m desde el punto de despegue",
+      "500 m desde el punto de despegue",
+      "2 000 m desde el punto de despegue",
+      "Sin límite, si el dron tiene GPS y RTH"
+    ],
+    "correcta": 0,
+    "explicacion": "101.165: debes poder retomar el control en todo momento, seguir la trayectoria en tiempo real y no pasar de 1 000 m horizontales del punto de despegue. La responsabilidad recae en quien diseñó o programó el vuelo.",
+    "importa": "Las apps de mapeo hacen fácil pasar de 1 km sin darte cuenta.",
+    "fuente": "RDAC 101.165"
+  },
+  {
+    "id": "q50",
+    "pregunta": "'Ceder el derecho de paso' a una aeronave tripulada significa:",
+    "opciones": [
+      "No pasar por encima, por debajo ni por delante de ella",
+      "Descender siempre hasta aterrizar, sin excepción",
+      "Encender las luces para que el piloto te vea",
+      "Llamar a la torre por radio para avisar tu posición"
+    ],
+    "correcta": 0,
+    "explicacion": "101.175(b). El dron SIEMPRE cede el paso a toda aeronave tripulada.",
+    "importa": "Si escuchas un helicóptero, baja y aléjate; tú eres el que debe evitar.",
+    "fuente": "RDAC 101.175"
+  },
+  {
+    "id": "q51",
+    "pregunta": "¿Qué equipo está PROHIBIDO llevar operativo en una UA?",
+    "opciones": [
+      "Transpondedor, ADS-B Out transmitiendo y ELT",
+      "Luces anticolisión y de posición",
+      "Cámara térmica y sensores de obstáculos",
+      "Paracaídas y sistema de terminación de vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "101.220: saturarían los sistemas de vigilancia y búsqueda de la aviación tripulada.",
+    "fuente": "RDAC 101.220"
+  },
+  {
+    "id": "q52",
+    "pregunta": "Sin UOC, ¿cuál de estos transportes está prohibido?",
+    "opciones": [
+      "Una cámara fija al dron",
+      "Medicamentos o muestras biológicas",
+      "Una luz LED",
+      "Un sensor de temperatura del fabricante"
+    ],
+    "correcta": 1,
+    "explicacion": "101.170: sin UOC (y autorizaciones de otros entes) se prohíbe transportar materiales peligrosos, corrosivos o inflamables; bio-peligrosos, sangre, medicamentos o muestras; explosivos, armas o municiones; animales o seres vivos; y cualquier carga por pago. En la abierta, además, está prohibido arrojar objetos (101.310).",
+    "fuente": "RDAC 101.170; 101.310"
+  },
+  {
+    "id": "q53",
+    "pregunta": "En categoría abierta, ¿qué dos funciones debe tener activas la UA?",
+    "opciones": [
+      "Identificación a distancia y geobarrera (geo-fencing)",
+      "Sensores de obstáculos y aterrizaje de precisión",
+      "Paracaídas automático y luces anticolisión",
+      "Transpondedor en modo C y ADS-B Out activo"
+    ],
+    "correcta": 0,
+    "explicacion": "101.305(e). La geobarrera es un límite virtual que impide entrar a zonas definidas (p. ej. los mapas GEO de DJI cerca de aeropuertos).",
+    "fuente": "RDAC 101.305(e)"
+  },
+  {
+    "id": "q54",
+    "pregunta": "Volar dentro de un coliseo o bodega (espacio cubierto) según la RDAC 101:",
+    "opciones": [
+      "Está siempre permitido porque no es espacio aéreo",
+      "Requiere autorización especial UAS de la DGAC",
+      "Solo se permite con drones de menos de 250 g",
+      "Solo con observador"
+    ],
+    "correcta": 1,
+    "explicacion": "101.001(c)(1): se prohíben las operaciones en espacios cubiertos o confinados salvo autorización especial.",
+    "importa": "Pregunta contraintuitiva: mucha gente cree que adentro 'no aplica'. En Ecuador, la norma sí lo menciona.",
+    "fuente": "RDAC 101.001(c)"
+  },
+  {
+    "id": "q55",
+    "pregunta": "Antes de cada vuelo, el piloto debe verificar especialmente:",
+    "opciones": [
+      "El estado de la UA y sus sistemas: enlace C2, energía y lugar de despegue adecuado",
+      "Solo la carga de la batería, porque el resto lo revisa el propio dron",
+      "Solo el pronóstico del tiempo y el viento en superficie en el sitio",
+      "Solo que el permiso o la autorización de vuelo estén vigentes"
+    ],
+    "correcta": 0,
+    "explicacion": "101.115(a): planificar, conocer el espacio aéreo y sus restricciones, analizar riesgos y meteorología, informar al equipo, asegurar la carga, respetar límites del fabricante, inspeccionar la UA y el C2, gestionar energía, ceder el paso, coordinar con otras UA, elegir zona de despegue adecuada y respetar la privacidad.",
+    "importa": "Es el 'checklist legal' del piloto. Si una pregunta empieza con 'responsabilidad del piloto', casi siempre la respuesta es la más completa.",
+    "fuente": "RDAC 101.115"
+  },
+  {
+    "id": "q56",
+    "pregunta": "Bitácora de vuelo del piloto UAS: datos mínimos.",
+    "opciones": [
+      "Piloto, fecha, horas de despegue y aterrizaje, tiempo total, modelo y condiciones",
+      "Solo la fecha y la firma del piloto, sin otros datos del vuelo",
+      "Solo las coordenadas GPS del punto de despegue y de aterrizaje",
+      "La firma del operador del aeródromo más cercano, el NOTAM vigente y el METAR"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005 (definición). El libro de vuelo de la aeronave registra además fallas y mantenimiento.",
+    "importa": "Lleva tu bitácora desde el primer vuelo: la necesitarás para renovar o para trabajar con un operador.",
+    "fuente": "RDAC 101.005"
+  },
+  {
+    "id": "q135",
+    "pregunta": "Cerca de un aeródromo controlado, fuera del rectángulo de pista y de los conos, ¿a qué altura máxima puedes volar dentro de un radio de 5 km si tienes autorización o coordinación con el operador del aeródromo?",
+    "opciones": [
+      "122 m AGL",
+      "40 m AGL",
+      "15 m AGL",
+      "60 m AGL"
+    ],
+    "correcta": 1,
+    "explicacion": "101.195(a)(3): dentro de un radio de 5 km (2,7 NM), limitado hasta 40 m sobre la superficie, siempre que exista autorización o coordinación con el operador responsable del aeródromo.",
+    "importa": "Completa el triángulo de cifras del aeródromo controlado: 600 m a cada lado del eje, 3 km desde los umbrales, 5 km de conos y 40 m AGL en el radio de 5 km.",
+    "fuente": "RDAC 101.195(a)(3)"
+  },
+  {
+    "id": "q136",
+    "pregunta": "Un partido de fútbol con público en un estadio abierto. Para los drones, el espacio aéreo que lo rodea es:",
+    "opciones": [
+      "Restringido: requiere autorización de la autoridad responsable",
+      "Libre, si el dron pesa menos de 4 kg y vuela en VLOS",
+      "Prohibido bajo cualquier circunstancia, incluso con permiso",
+      "Libre para drones de menos de 250 g sin registro"
+    ],
+    "correcta": 0,
+    "explicacion": "101.190(a)(5): los espacios circundantes a reuniones de personas al aire libre (conciertos, festivales, eventos deportivos) son restringidos. Además rige la prohibición de sobrevolar personas (101.180).",
+    "fuente": "RDAC 101.190(a)(5); 101.180"
+  },
+  {
+    "id": "q137",
+    "pregunta": "Aviones y helicópteros combaten un incendio forestal. ¿Puedes volar tu dron para grabarlo?",
+    "opciones": [
+      "No: es espacio prohibido mientras dure la emergencia",
+      "Sí, si vuelas por encima de 122 m para no interferir",
+      "Sí, con un observador visual que vigile a las aeronaves",
+      "Sí, siempre que mantengas el dron en VLOS y bajo 122 m"
+    ],
+    "correcta": 0,
+    "explicacion": "101.190(b)(8) prohíbe el espacio aéreo de incendios forestales combatidos con aeronaves tripuladas, y 101.190(b)(5) el de emergencias públicas en curso, donde solo operan drones de las instituciones de servicio público.",
+    "importa": "Un dron cerca de un helicóptero con helibalde puede obligar a suspender la extinción del incendio.",
+    "fuente": "RDAC 101.190(b)(5) y (b)(8)"
+  },
+  {
+    "id": "q138",
+    "pregunta": "Durante un vuelo VLOS, la base de las nubes está a 90 m sobre el terreno. ¿Hasta dónde puedes subir?",
+    "opciones": [
+      "Por debajo de la base de nubes, aunque sea menos de 122 m",
+      "Hasta 122 m, porque es el límite legal",
+      "Dentro de la nube, si el dron tiene GPS y RTH",
+      "Hasta 150 m, si la visibilidad horizontal es buena"
+    ],
+    "correcta": 0,
+    "explicacion": "101.200(b)(5): el piloto debe operar la aeronave por debajo de cualquier base de nubes. Los 122 m son un máximo, no un permiso.",
+    "importa": "Dentro de una nube pierdes el contacto visual, y con él el VLOS.",
+    "fuente": "RDAC 101.200(b)(5)"
+  },
+  {
+    "id": "q139",
+    "pregunta": "Para volar de noche o durante el crepúsculo civil, la UA debe:",
+    "opciones": [
+      "Llevar luces de posición o anticolisión visibles",
+      "Llevar una cámara térmica y volar con observador",
+      "Volar a menos de 30 m de altura en todo momento",
+      "Llevar ADS-B Out para que la aviación la detecte"
+    ],
+    "correcta": 0,
+    "explicacion": "101.155(b)(1): luces de posición o anticolisión visibles a una distancia suficiente para que el piloto identifique la dirección de la aeronave. Con sistemas de visión nocturna, además, se necesita observador visual.",
+    "importa": "En Ecuador el sol se pone cerca de las 18:15–18:30 todo el año: un vuelo pasada esa hora ya exige luces.",
+    "fuente": "RDAC 101.155(b)"
+  },
+  {
+    "id": "q140",
+    "pregunta": "Si no existe otro método de redundancia del enlace C2, el radio de operación respecto al piloto:",
+    "opciones": [
+      "No debe exceder los límites operacionales del fabricante",
+      "Puede ser ilimitado si el dron tiene GPS, RTH y buena señal",
+      "Es siempre de 500 m, como en EVLOS",
+      "Es siempre de 1 km, como en el vuelo autónomo"
+    ],
+    "correcta": 0,
+    "explicacion": "101.215(a)(2): sin redundancia del enlace C2, el radio de operación no debe exceder los límites dados por el fabricante.",
+    "fuente": "RDAC 101.215(a)(2)"
+  },
+  {
+    "id": "q141",
+    "pregunta": "¿Cuál de estas NO es una limitación operativa de 101.215?",
+    "opciones": [
+      "La altura máxima de 101.185",
+      "Las condiciones meteorológicas máximas del fabricante (viento, humedad)",
+      "La visibilidad mínima de 5 km",
+      "Una temperatura mínima de 10 °C fijada por la DGAC"
+    ],
+    "correcta": 3,
+    "explicacion": "101.215 enumera: altura máxima, alcance del enlace C2, mantener VLOS o EVLOS, rendimiento de la aeronave y su fuente de energía, meteorología máxima del fabricante y visibilidad de al menos 5 km. La DGAC no fija una temperatura; esa la marca el fabricante.",
+    "fuente": "RDAC 101.215"
+  },
+  {
+    "id": "q142",
+    "pregunta": "Para transportar carga colgada de una línea (cable) se requiere:",
+    "opciones": [
+      "Una UA y accesorios diseñados para ese fin, según el fabricante",
+      "Cualquier dron con una cuerda resistente y un gancho de carga",
+      "Solo un observador visual y una zona despejada debajo",
+      "Solo un permiso municipal y un seguro que cubra la carga"
+    ],
+    "correcta": 0,
+    "explicacion": "101.170(b): la carga sujeta por una línea se transporta con una aeronave y accesorios fabricados y diseñados específicamente para ese fin, según las instrucciones del fabricante. Si es carga por pago o mercancía restringida, además se necesita UOC.",
+    "fuente": "RDAC 101.170(b)"
+  },
+  {
+    "id": "q143",
+    "pregunta": "En un vuelo autónomo programado, ¿quién responde por la operación?",
+    "opciones": [
+      "El operador UAS y el piloto a distancia que programó la UA",
+      "El fabricante del software de planificación",
+      "Nadie, porque el vuelo es automático",
+      "La DGAC, porque fue la que autorizó la operación del operador"
+    ],
+    "correcta": 0,
+    "explicacion": "101.165(b): en un vuelo autónomo la responsabilidad recae sobre el operador UAS y el piloto que diseñó el plan de vuelo o programó la aeronave.",
+    "fuente": "RDAC 101.165(b)"
+  },
+  {
+    "id": "q144",
+    "pregunta": "En zona urbana, la regla de 30 m de personas y edificaciones (101.160) no aplica a:",
+    "opciones": [
+      "Un organismo de servicio público que apoya una emergencia civil en curso",
+      "Cualquier dron que grabe una emergencia para un medio de prensa",
+      "Los periodistas acreditados con credencial vigente de la DGAC",
+      "Los drones de menos de 250 g en vuelo recreativo y diurno"
+    ],
+    "correcta": 0,
+    "explicacion": "101.160(b) y (c): se exceptúan las operaciones de apoyo a una emergencia civil en desarrollo realizadas por un organismo de servicio público, y las operaciones con autorización especial de vuelo.",
+    "fuente": "RDAC 101.160(b)"
+  },
+  {
+    "id": "n014",
+    "pregunta": "Durante un vuelo VLOS ves que un helicóptero se acerca a baja altura. ¿Qué haces?",
+    "opciones": [
+      "Desciendes y te apartas de su trayectoria; si hace falta, aterrizas",
+      "Mantienes la posición: el helicóptero tiene que verte y esquivarte",
+      "Subes para pasar por encima de su trayectoria",
+      "Aceleras para cruzar por delante antes de que llegue"
+    ],
+    "correcta": 0,
+    "explicacion": "El dron cede siempre el paso a la aviación tripulada y no puede pasar por encima, por debajo ni por delante de ella. Lo más seguro es bajar, apartarse y, si es necesario, aterrizar.",
+    "importa": "Desde la cabina un dron casi no se ve: nunca cuentes con que el piloto te ha visto.",
+    "fuente": "RDAC 101.175"
+  },
+  {
+    "id": "n015",
+    "pregunta": "Antes de volar en una zona donde podría haber un NOTAM activo, debes:",
+    "opciones": [
+      "Consultar los NOTAM vigentes: una zona NOTAM activa es prohibida para drones",
+      "Volar y revisar los NOTAM al regresar",
+      "Ignorarlos: los NOTAM solo aplican a las aeronaves tripuladas, no a los drones",
+      "Avisar a la Policía y despegar sin más trámite"
+    ],
+    "correcta": 0,
+    "explicacion": "La RDAC 101 incluye las zonas NOTAM entre los espacios prohibidos para UA. Revisarlos es parte de la planificación previa al vuelo.",
+    "fuente": "RDAC 101.190(b)"
+  },
+  {
+    "id": "n016",
+    "pregunta": "El dron pierde el enlace C2 (la señal del control) en pleno vuelo. Si está bien configurado, lo esperable es que:",
+    "opciones": [
+      "Ejecute el failsafe programado: RTH, aterrizar o esperar en el sitio",
+      "Apague los motores de inmediato para evitar daños mayores",
+      "Siga en línea recta a la misma altura hasta agotar la batería",
+      "Suba hasta 500 m de altura para intentar recuperar la señal"
+    ],
+    "correcta": 0,
+    "explicacion": "Los drones tienen un 'failsafe' configurable para la pérdida del C2. Por eso, antes de despegar, se verifica el punto de origen y se ajusta la altura RTH por encima de los obstáculos.",
+    "importa": "Si el RTH está configurado a 20 m y hay árboles de 30 m en el camino, el dron chocará al volver solo.",
+    "fuente": "Manual del fabricante; buenas prácticas",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n017",
+    "pregunta": "Tienes poca batería, el dron está lejos y el regreso es con viento en contra. Lo correcto es:",
+    "opciones": [
+      "Regresar ya o aterrizar en un lugar seguro, sin agotar la reserva",
+      "Terminar la toma: la alerta de batería baja es muy conservadora",
+      "Subir más alto para que el viento empuje el regreso",
+      "Apagar la cámara para ganar varios minutos de vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "Con viento en contra el regreso consume más energía que la ida. Ante la alerta, se regresa o se aterriza en un sitio seguro. Al planificar, conviene salir contra el viento para volver con viento a favor y menos batería.",
+    "fuente": "Planificación de vuelo; buenas prácticas",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n018",
+    "pregunta": "¿Qué lugar es el más adecuado como punto de despegue?",
+    "opciones": [
+      "Una zona plana y despejada, lejos del público, de metales y de obstáculos",
+      "Junto al vehículo, para resguardar el control y los equipos",
+      "Bajo un árbol, para proteger el dron del sol y la lluvia",
+      "Sobre una losa de hormigón armado, porque siempre está nivelada y limpia"
+    ],
+    "correcta": 0,
+    "explicacion": "La RDAC exige verificar que el lugar de despegue sea adecuado. Los metales (vehículos, varillas de acero) alteran la brújula y los obstáculos complican el ascenso y el aterrizaje.",
+    "fuente": "RDAC 101.115; buenas prácticas"
+  },
+  {
+    "id": "n019",
+    "pregunta": "En el briefing previo con tu observador visual deben acordar sobre todo:",
+    "opciones": [
+      "Funciones, avisos, límites del vuelo y qué hacer en una emergencia",
+      "La hora de llegada al sitio, la comida y quién lleva cada equipo",
+      "Quién se quedará con las fotos y videos del vuelo",
+      "Nada en especial: el observador solo mira el dron"
+    ],
+    "correcta": 0,
+    "explicacion": "El briefing reduce errores de coordinación: quién vigila el espacio aéreo, cómo se avisa un tránsito o peligro, qué hacer si se pierde el enlace y cuándo se aborta. La RDAC pide una comunicación efectiva entre piloto y observador.",
+    "fuente": "RDAC 101.125; CRM aplicado a UAS"
+  },
+  {
+    "id": "n020",
+    "pregunta": "Tu dron deja de responder y se aleja solo (flyaway). ¿Cuál es la secuencia correcta?",
+    "opciones": [
+      "Intentar recuperarlo, alertar a la zona y, si se pierde, reportarlo en 24 h",
+      "Apagar el control remoto y esperar a que el dron regrese solo",
+      "Perseguirlo en un vehículo sin avisar a nadie para no alarmar",
+      "Reportarlo a la DGAC en 15 días, solo si causó daños a terceros"
+    ],
+    "correcta": 0,
+    "explicacion": "Primero se intenta recuperar el control. Si la UA se pierde, la RDAC 101 exige notificarlo a la DGAC en 24 horas por el NSSP. Cerca de un aeródromo conviene avisar también a la dependencia ATS.",
+    "fuente": "RDAC 101.045"
+  },
+  {
+    "id": "n021",
+    "pregunta": "¿Cuál de estas situaciones obliga a no despegar o a suspender el vuelo?",
+    "opciones": [
+      "Truenos o un cumulonimbo cerca de la zona",
+      "Cielo despejado con viento de 5 nudos",
+      "Visibilidad de 10 km o más",
+      "Temperatura de 24 °C"
+    ],
+    "correcta": 0,
+    "explicacion": "Las tormentas traen ráfagas, turbulencia, rayos y granizo. La RDAC exige además volar con al menos 5 km de visibilidad y dentro de los límites del fabricante.",
+    "fuente": "RDAC 101.215; meteorología básica"
+  },
+  {
+    "id": "n022",
+    "pregunta": "Antes de cada vuelo, ¿qué debes revisar de la batería?",
+    "opciones": [
+      "Carga, que no esté golpeada ni hinchada, conexión firme y temperatura",
+      "Solo que el indicador de batería del control remoto esté en verde",
+      "Que conserve la etiqueta original y el número de serie visible",
+      "Nada, si se cargó completa la noche anterior al vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "Una batería dañada, hinchada, fría o mal conectada puede fallar en vuelo. La RDAC 101 incluye la gestión de energía en las verificaciones previas.",
+    "fuente": "RDAC 101.115; buenas prácticas"
+  },
+  {
+    "id": "n023",
+    "pregunta": "Vuelas en zona urbana cumpliendo los 30 m, pero aparece gente justo debajo de tu trayectoria. Lo correcto es:",
+    "opciones": [
+      "Desviar o detener el dron para no sobrevolar a personas ajenas",
+      "Seguir: los 30 m solo se miden en horizontal",
+      "Subir a 150 m para quedar más lejos de ellos",
+      "Pedirles que se aparten mientras sigues volando por encima de ellos"
+    ],
+    "correcta": 0,
+    "explicacion": "No se sobrevuela a personas ajenas (salvo bajo una estructura que las proteja o cumpliendo los requisitos de la categoría) y en zona urbana se mantienen 30 m horizontales y verticales. Subir a 150 m además supera el límite de 122 m.",
+    "fuente": "RDAC 101.160; 101.180"
+  },
+  {
+    "id": "n024",
+    "pregunta": "La altura que muestra la aplicación de casi todos los drones es:",
+    "opciones": [
+      "Relativa al punto de despegue, medida con el barómetro",
+      "La altura sobre el terreno que tienes debajo en cada momento",
+      "La altitud sobre el nivel del mar que da el GPS",
+      "La distancia horizontal entre el dron y el piloto"
+    ],
+    "correcta": 0,
+    "explicacion": "La app suele mostrar la altura respecto al punto de despegue. Si despegas en una loma y vuelas sobre un valle, la altura real sobre el terreno (AGL) puede superar los 122 m aunque la app marque menos.",
+    "importa": "En la sierra ecuatoriana pasa a menudo: planifica con el relieve, no solo con el número de la pantalla.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n025",
+    "pregunta": "Despegas desde un mirador situado 150 m por encima del fondo de un valle. Si sobrevuelas el valle con la app marcando 60 m, tu altura real sobre el fondo es:",
+    "opciones": [
+      "210 m: superas el límite de 122 m AGL",
+      "60 m: estás dentro del límite",
+      "90 m: estás dentro del límite",
+      "150 m: estás justo en el límite"
+    ],
+    "correcta": 0,
+    "explicacion": "60 m sobre el mirador + 150 m de desnivel = 210 m sobre el terreno del valle. El límite de la RDAC se mide sobre el terreno (AGL), no sobre el punto de despegue.",
+    "fuente": "RDAC 101.185(a); cálculo de alturas"
+  },
+  {
+    "id": "n026",
+    "pregunta": "¿Qué riesgos específicos tiene volar cerca de líneas de alta tensión?",
+    "opciones": [
+      "Interferencias en la brújula y el enlace, y cables casi invisibles",
+      "Ninguno, siempre que se vuele por encima de los cables y con GPS activo",
+      "Solo que aparezcan reflejos y brillos en las fotos",
+      "Que el campo eléctrico recargue la batería en vuelo"
+    ],
+    "correcta": 0,
+    "explicacion": "Los campos electromagnéticos alteran el magnetómetro y el enlace C2, y los cables son muy difíciles de ver a distancia. Mantén separación, vuela con observador y no confíes en los sensores de obstáculos.",
+    "fuente": "Conocimiento general de UAS",
+    "fueraDeNorma": true
+  }
+]

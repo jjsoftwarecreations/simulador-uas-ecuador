@@ -1,0 +1,20 @@
+{
+  "name": "simulador-uas-ecuador",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Simulador del examen teórico de piloto a distancia (drones) en Ecuador",
+  "scripts": {
+    "build": "node herramientas/armar.mjs",
+    "pretest": "npm run build",
+    "test": "node --test tests/*.test.js",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "jsdom": "^31.3.0"
+  }
+}

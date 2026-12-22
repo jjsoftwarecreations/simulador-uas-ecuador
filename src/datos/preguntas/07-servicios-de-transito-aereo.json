@@ -1,0 +1,413 @@
+[
+  {
+    "id": "q88",
+    "pregunta": "¿Qué clases de espacio aéreo son CONTROLADAS?",
+    "opciones": [
+      "A, B, C, D y E",
+      "Solo A y B",
+      "F y G",
+      "A, B, C, D, E, F y G"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005 (nota): espacio controlado abarca A, B, C, D y E. La RDAC 101 lista los espacios controlados B, C, D o E como restringidos para UA (101.190(a)(2)).",
+    "fuente": "RDAC 101.005; 101.190"
+  },
+  {
+    "id": "q91",
+    "pregunta": "Una 'Zona de Control' (CTR) es:",
+    "opciones": [
+      "Un espacio aéreo controlado que va desde la superficie hasta un límite superior",
+      "Un espacio no controlado que rodea a los aeródromos pequeños hasta 3 000 ft",
+      "La zona de la cabina desde donde controla el piloto",
+      "Una zona reservada exclusivamente para drones"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005. Alrededor de aeropuertos como SEQM (Quito) o SEGU (Guayaquil) el espacio controlado nace desde el suelo.",
+    "fuente": "RDAC 101.005"
+  },
+  {
+    "id": "q92",
+    "pregunta": "Un NOTAM es:",
+    "opciones": [
+      "Un aviso de cambios o peligros temporales en instalaciones, servicios o espacio aéreo",
+      "Un permiso de vuelo que la DGAC emite a cada piloto para una zona y fecha",
+      "Un mapa permanente con las zonas prohibidas y restringidas de todo el país",
+      "Un reporte meteorológico del aeródromo que se emite cada hora o media hora"
+    ],
+    "correcta": 0,
+    "explicacion": "Los espacios designados por NOTAM son PROHIBIDOS para UA (101.190(b)(7)). En BVLOS puede requerirse solicitar uno (101.210).",
+    "importa": "Consulta NOTAM antes de volar: eventos presidenciales o ejercicios militares generan restricciones temporales.",
+    "fuente": "RDAC 101.190; 101.210"
+  },
+  {
+    "id": "q93",
+    "pregunta": "¿Dónde se publican las horas oficiales de salida y puesta del sol que usa la RDAC 101?",
+    "opciones": [
+      "En la Publicación de Información Aeronáutica (AIP) de la DGAC",
+      "En el pronóstico meteorológico diario que publica el INAMHI",
+      "En la aplicación del fabricante del dron, según el GPS",
+      "En el Registro Oficial, en una resolución anual de la DGAC"
+    ],
+    "correcta": 0,
+    "explicacion": "101.155 (nota). El AIP también contiene espacios aéreos, aeródromos y zonas restringidas/prohibidas.",
+    "fuente": "RDAC 101.155"
+  },
+  {
+    "id": "q94",
+    "pregunta": "Los Servicios de Tránsito Aéreo (ATS) incluyen:",
+    "opciones": [
+      "Información de vuelo, alerta, asesoramiento y control de tránsito aéreo",
+      "Solo el control de la torre del aeródromo y del área terminal",
+      "Meteorología, mantenimiento de aeronaves y venta de combustible",
+      "El registro de drones y la emisión de licencias a los pilotos"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005. Dependencias ATC: centro de control de área, control de aproximación y torre de control de aeródromo.",
+    "fuente": "RDAC 101.005"
+  },
+  {
+    "id": "q97",
+    "pregunta": "ADIZ significa:",
+    "opciones": [
+      "Área de Despegue e Información Zonal",
+      "Zona de Identificación de Defensa Aérea",
+      "Aeródromo de Destino Internacional Zonal",
+      "Autorización Diaria de Drones en Zona"
+    ],
+    "correcta": 1,
+    "explicacion": "Las ADIZ son espacio RESTRINGIDO para UA (101.190(a)(4)).",
+    "fuente": "RDAC 101.190"
+  },
+  {
+    "id": "q159",
+    "pregunta": "¿Qué dependencia de control de tránsito aéreo controla el tránsito en el aeródromo y sus inmediaciones?",
+    "opciones": [
+      "El centro de control de área",
+      "La torre de control de aeródromo",
+      "El control de aproximación",
+      "El servicio de información de vuelo"
+    ],
+    "correcta": 1,
+    "explicacion": "La torre controla el aeródromo; el control de aproximación, las llegadas y salidas en el área terminal; el centro de control de área, el tránsito en ruta.",
+    "fuente": "RDAC 101.005 (Dependencia ATC)"
+  },
+  {
+    "id": "q160",
+    "pregunta": "Un espacio aéreo segregado es:",
+    "opciones": [
+      "Un espacio definido para uso exclusivo de ciertos usuarios; para drones es restringido",
+      "Un espacio prohibido de forma permanente para cualquier aeronave o dron",
+      "El espacio aéreo sobre el mar territorial, separado del espacio continental",
+      "El espacio aéreo de clase G, que no tiene control de tránsito aéreo"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005 lo define así. Para UA es espacio restringido (101.190(a)(1)); instituciones como municipios o universidades lo solicitan a la DGAC según la Circular CA-101-A.",
+    "fuente": "RDAC 101.005; 101.190(a)(1)"
+  },
+  {
+    "id": "q162",
+    "pregunta": "¿En qué se diferencia una zona peligrosa de una zona prohibida?",
+    "opciones": [
+      "La peligrosa tiene actividades peligrosas a ratos; en la prohibida no se vuela",
+      "Son lo mismo: en ninguna de las dos se permite volar en ningún momento",
+      "La peligrosa solo existe sobre el mar y la prohibida solo sobre tierra firme",
+      "La prohibida rige solo de noche y la peligrosa solo durante el día"
+    ],
+    "correcta": 0,
+    "explicacion": "101.005: zona peligrosa, actividades peligrosas en determinados momentos; zona restringida, vuelo restringido según condiciones; zona prohibida, vuelo prohibido.",
+    "fuente": "RDAC 101.005"
+  },
+  {
+    "id": "n178",
+    "pregunta": "¿Qué Región de Información de Vuelo (FIR) comprende el espacio aéreo de Ecuador?",
+    "opciones": [
+      "La FIR Guayaquil (SEFG)",
+      "La FIR Quito",
+      "La FIR Bogotá (SKED)",
+      "La FIR Lima (SPIM)"
+    ],
+    "correcta": 0,
+    "explicacion": "El Centro de Control de Área de Guayaquil presta los servicios de tránsito aéreo en la FIR/UIR Guayaquil.",
+    "fuente": "AIP Ecuador; OACI",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n179",
+    "pregunta": "Entre los objetivos de los servicios de tránsito aéreo están:",
+    "opciones": [
+      "Prevenir colisiones y mantener un flujo de tránsito ordenado y rápido",
+      "Cobrar las tasas aeroportuarias y de navegación",
+      "Vender combustible y servicios en plataforma",
+      "Emitir licencias, habilitaciones y certificados médicos a los pilotos"
+    ],
+    "correcta": 0,
+    "explicacion": "También asesorar e informar para que los vuelos sean seguros y eficaces, y avisar a los servicios de búsqueda y salvamento cuando haga falta.",
+    "fuente": "OACI, Anexo 11 (Servicios de tránsito aéreo)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n180",
+    "pregunta": "El servicio de alerta consiste en:",
+    "opciones": [
+      "Avisar a búsqueda y salvamento cuando una aeronave necesita ayuda",
+      "Publicar los NOTAM y las cartas de navegación vigentes",
+      "Dar el pronóstico del tiempo a los pilotos antes del vuelo",
+      "Autorizar los despegues y aterrizajes en la pista activa"
+    ],
+    "correcta": 0,
+    "explicacion": "Se presta a todas las aeronaves conocidas por los servicios de tránsito aéreo.",
+    "fuente": "OACI, Anexo 11 (Servicios de tránsito aéreo)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n181",
+    "pregunta": "El servicio de información de vuelo (FIS) proporciona:",
+    "opciones": [
+      "Avisos e información útiles para volar de forma segura y eficaz",
+      "Separación obligatoria entre todas las aeronaves que vuelan",
+      "Mantenimiento de las aeronaves en plataforma",
+      "Licencias y habilitaciones para el personal"
+    ],
+    "correcta": 0,
+    "explicacion": "No separa aeronaves: informa sobre tiempo, estado de instalaciones, tránsito conocido y otros datos útiles.",
+    "fuente": "OACI, Anexo 11 (Servicios de tránsito aéreo)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n182",
+    "pregunta": "El control de aproximación (APP) se encarga de:",
+    "opciones": [
+      "Los vuelos controlados que llegan o salen de los aeródromos",
+      "Solo los vuelos en crucero a gran altitud sobre el país",
+      "El rodaje de las aeronaves en la plataforma y calles",
+      "Las aeronaves estacionadas en los hangares del aeropuerto"
+    ],
+    "correcta": 0,
+    "explicacion": "Torre (TWR): el aeródromo y sus inmediaciones. Aproximación (APP): llegadas y salidas en el área terminal. Centro de control de área (ACC): vuelos en ruta.",
+    "fuente": "OACI, Anexo 11 (Servicios de tránsito aéreo)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n183",
+    "pregunta": "En un espacio aéreo clase G:",
+    "opciones": [
+      "No hay control: solo se presta información de vuelo",
+      "Todos los vuelos reciben separación del control",
+      "Solo se permiten vuelos IFR con plan de vuelo",
+      "Está prohibido volar sin autorización de la torre"
+    ],
+    "correcta": 0,
+    "explicacion": "Es espacio no controlado. IFR y VFR pueden volar y reciben información de vuelo si la solicitan.",
+    "fuente": "OACI, Anexo 11 (Servicios de tránsito aéreo)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n184",
+    "pregunta": "En un espacio aéreo clase A:",
+    "opciones": [
+      "Solo se permiten vuelos IFR y todos reciben separación",
+      "Se permiten VFR sin autorización ni separación",
+      "No hay control: solo información de vuelo",
+      "Solo los IFR son controlados; los VFR no"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la clase más restrictiva: control para todos y ningún vuelo VFR.",
+    "fuente": "OACI, Anexo 11 (Servicios de tránsito aéreo)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n185",
+    "pregunta": "En un espacio aéreo clase D:",
+    "opciones": [
+      "IFR y VFR con autorización; solo los IFR se separan entre sí",
+      "Solo IFR, todos separados entre sí y de cualquier vuelo VFR",
+      "IFR y VFR sin autorización ni separación de ningún tipo",
+      "IFR y VFR; los VFR se separan de todos los demás vuelos"
+    ],
+    "correcta": 0,
+    "explicacion": "Es típica de las zonas de control de aeródromos medianos.",
+    "fuente": "OACI, Anexo 11 (Servicios de tránsito aéreo)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n186",
+    "pregunta": "En un espacio aéreo clase E:",
+    "opciones": [
+      "Los IFR son controlados y separados; los VFR no necesitan autorización",
+      "Todos los vuelos, IFR y VFR, necesitan autorización y separación",
+      "Solo se permiten vuelos VFR, sin control",
+      "No se presta ningún servicio de tránsito aéreo"
+    ],
+    "correcta": 0,
+    "explicacion": "Es espacio controlado, pero el control solo se aplica a los vuelos IFR.",
+    "fuente": "OACI, Anexo 11 (Servicios de tránsito aéreo)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n187",
+    "pregunta": "Un área de control terminal (TMA) es:",
+    "opciones": [
+      "Un área de control donde confluyen rutas ATS cerca de aeródromos principales",
+      "Una zona prohibida permanente alrededor de los aeropuertos internacionales",
+      "La plataforma de estacionamiento de un aeropuerto",
+      "Una zona de entrenamiento reservada a los drones"
+    ],
+    "correcta": 0,
+    "explicacion": "Suele estar encima de la CTR, que es la que nace en la superficie.",
+    "fuente": "OACI, Anexo 11 (Servicios de tránsito aéreo)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n188",
+    "pregunta": "La zona de tránsito de aeródromo (ATZ) es:",
+    "opciones": [
+      "Un espacio aéreo alrededor de un aeródromo para proteger su tránsito",
+      "Una zona de estacionamiento de vehículos del aeropuerto",
+      "Una aerovía de baja altura que une dos aeródromos principales",
+      "Un campo de entrenamiento militar cerca de la costa"
+    ],
+    "correcta": 0,
+    "explicacion": "Para un dron, el entorno de cualquier aeródromo es zona prohibida según las distancias de la RDAC 101.195.",
+    "fuente": "OACI, Anexo 11 (Servicios de tránsito aéreo); RDAC 101.195",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n189",
+    "pregunta": "La Publicación de Información Aeronáutica (AIP) contiene:",
+    "opciones": [
+      "Información aeronáutica duradera, esencial para la navegación",
+      "Solo los avisos temporales que se publican cada semana",
+      "El pronóstico del tiempo de cada día para los aeródromos",
+      "Las multas y sanciones que impone la DGAC a los pilotos"
+    ],
+    "correcta": 0,
+    "explicacion": "Los cambios temporales se publican por NOTAM. La DGAC publica en la AIP, por ejemplo, las horas oficiales de salida y puesta del sol.",
+    "fuente": "OACI, Anexo 15",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n190",
+    "pregunta": "Los NOTAM se distribuyen por telecomunicaciones porque:",
+    "opciones": [
+      "Su conocimiento oportuno es esencial para quienes vuelan",
+      "Son documentos históricos que se archivan",
+      "Solo los leen los controladores de tránsito aéreo en servicio",
+      "Están vigentes durante varios años seguidos"
+    ],
+    "correcta": 0,
+    "explicacion": "Informan de forma rápida sobre cambios o peligros en instalaciones, servicios, procedimientos o espacio aéreo.",
+    "fuente": "OACI, Anexo 15",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n191",
+    "pregunta": "Reglamento del aire: dos aeronaves convergen a la misma altitud. Cede el paso:",
+    "opciones": [
+      "La que tiene a la otra a su DERECHA",
+      "La que tiene a la otra a su izquierda",
+      "La más rápida",
+      "La de mayor tamaño"
+    ],
+    "correcta": 0,
+    "explicacion": "La que ve a la otra por su derecha cede el paso. Y un dron cede siempre a cualquier aeronave tripulada.",
+    "fuente": "OACI, Anexo 2 (Reglamento del aire), 3.2.2",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n192",
+    "pregunta": "Dos aeronaves se aproximan de frente. Según el Reglamento del aire:",
+    "opciones": [
+      "Ambas cambian de rumbo hacia su DERECHA",
+      "Ambas viran a su izquierda",
+      "La que vuela más baja asciende",
+      "La más rápida mantiene el rumbo y la otra cede"
+    ],
+    "correcta": 0,
+    "explicacion": "Ante un encuentro de frente, el Reglamento del aire manda que ambas aeronaves cambien de rumbo hacia su derecha: así se separan sin cruzarse.",
+    "fuente": "OACI, Anexo 2 (Reglamento del aire), 3.2.2",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n193",
+    "pregunta": "Una aeronave que alcanza a otra para adelantarla:",
+    "opciones": [
+      "Cede el paso y se desvía hacia la derecha para pasarla",
+      "Tiene derecho de paso",
+      "Pasa por debajo de ella",
+      "La adelanta por la izquierda sin cambiar el rumbo"
+    ],
+    "correcta": 0,
+    "explicacion": "La aeronave alcanzada conserva el derecho de paso.",
+    "fuente": "OACI, Anexo 2 (Reglamento del aire), 3.2.2",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n194",
+    "pregunta": "De noche ves la luz ROJA de una aeronave cercana. Esa luz corresponde a:",
+    "opciones": [
+      "Su ala izquierda",
+      "Su ala derecha",
+      "Su cola",
+      "Su faro de aterrizaje"
+    ],
+    "correcta": 0,
+    "explicacion": "Luces de navegación: roja en el ala izquierda, verde en la derecha y blanca en la cola. Si ves la roja y la verde a la vez, la aeronave viene hacia ti.",
+    "fuente": "OACI, Anexo 2 (Reglamento del aire), Apéndice 1 (luces)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n195",
+    "pregunta": "Una aeronave en situación de socorro:",
+    "opciones": [
+      "Tiene prioridad sobre todas las demás",
+      "Debe esperar su turno",
+      "Pierde el derecho de paso",
+      "Solo tiene prioridad si es de una aerolínea"
+    ],
+    "correcta": 0,
+    "explicacion": "Las demás deben cederle el paso y evitar interferir en sus comunicaciones.",
+    "fuente": "OACI, Anexo 2 (Reglamento del aire)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n196",
+    "pregunta": "Un globo, un planeador y un avión convergen. ¿Quién tiene derecho de paso sobre los otros dos?",
+    "opciones": [
+      "El globo",
+      "El avión",
+      "El planeador",
+      "Ninguno de los tres"
+    ],
+    "correcta": 0,
+    "explicacion": "Tienen prioridad los menos maniobrables: el avión cede a dirigibles, planeadores y globos; el planeador cede a los globos. El dron cede a todos.",
+    "fuente": "OACI, Anexo 2 (Reglamento del aire), 3.2.2",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n197",
+    "pregunta": "VMC significa:",
+    "opciones": [
+      "Condiciones meteorológicas de vuelo visual",
+      "Condiciones de vuelo por instrumentos",
+      "Velocidad mínima de control",
+      "Visibilidad mínima en carretera"
+    ],
+    "correcta": 0,
+    "explicacion": "En VMC se puede volar con referencias visuales (reglas VFR). En IMC hay que volar por instrumentos (IFR).",
+    "fuente": "OACI, Anexo 2 (Reglamento del aire)",
+    "fueraDeNorma": true
+  },
+  {
+    "id": "n198",
+    "pregunta": "Dentro de una zona de control (CTR), un dron necesita:",
+    "opciones": [
+      "Autorización o coordinación con la dependencia ATS",
+      "Nada, si vuela por debajo de 122 m y en VLOS",
+      "Solo avisar a la Policía Nacional antes del vuelo",
+      "Únicamente un permiso del municipio de la ciudad"
+    ],
+    "correcta": 0,
+    "explicacion": "La RDAC 101 trata el espacio controlado de clases B a E como restringido para las UA: se vuela solo con autorización de la autoridad responsable.",
+    "fuente": "RDAC 101.190(a)"
+  }
+]

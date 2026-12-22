@@ -1,0 +1,585 @@
+[
+  {
+    "titulo": "Alfabeto fonético OACI",
+    "tipo": "alfabeto",
+    "columnas": [
+      "Letra",
+      "Palabra"
+    ],
+    "filas": [
+      [
+        "A",
+        "Alfa"
+      ],
+      [
+        "B",
+        "Bravo"
+      ],
+      [
+        "C",
+        "Charlie"
+      ],
+      [
+        "D",
+        "Delta"
+      ],
+      [
+        "E",
+        "Echo"
+      ],
+      [
+        "F",
+        "Foxtrot"
+      ],
+      [
+        "G",
+        "Golf"
+      ],
+      [
+        "H",
+        "Hotel"
+      ],
+      [
+        "I",
+        "India"
+      ],
+      [
+        "J",
+        "Juliett"
+      ],
+      [
+        "K",
+        "Kilo"
+      ],
+      [
+        "L",
+        "Lima"
+      ],
+      [
+        "M",
+        "Mike"
+      ],
+      [
+        "N",
+        "November"
+      ],
+      [
+        "O",
+        "Oscar"
+      ],
+      [
+        "P",
+        "Papa"
+      ],
+      [
+        "Q",
+        "Quebec"
+      ],
+      [
+        "R",
+        "Romeo"
+      ],
+      [
+        "S",
+        "Sierra"
+      ],
+      [
+        "T",
+        "Tango"
+      ],
+      [
+        "U",
+        "Uniform"
+      ],
+      [
+        "V",
+        "Victor"
+      ],
+      [
+        "W",
+        "Whiskey"
+      ],
+      [
+        "X",
+        "X-ray"
+      ],
+      [
+        "Y",
+        "Yankee"
+      ],
+      [
+        "Z",
+        "Zulu"
+      ]
+    ]
+  },
+  {
+    "titulo": "Códigos METAR más usados",
+    "columnas": [
+      "Código",
+      "Significado"
+    ],
+    "filas": [
+      [
+        "SEMT 171500Z",
+        "Aeródromo, día 17, 15:00 UTC (10:00 en Ecuador)"
+      ],
+      [
+        "22012G25KT",
+        "Viento DE 220° a 12 kt, ráfagas de 25 kt"
+      ],
+      [
+        "VRB / 180V240",
+        "Dirección variable / variando entre 180° y 240°"
+      ],
+      [
+        "9999",
+        "Visibilidad de 10 km o más"
+      ],
+      [
+        "- / +",
+        "Ligero / fuerte (sin signo: moderado)"
+      ],
+      [
+        "RA · DZ · SH",
+        "Lluvia · llovizna · chubascos"
+      ],
+      [
+        "TS · GR",
+        "Tormenta · granizo"
+      ],
+      [
+        "FG · BR · HZ",
+        "Niebla (< 1 km) · neblina (1–5 km) · calima"
+      ],
+      [
+        "FU · VA",
+        "Humo · ceniza volcánica"
+      ],
+      [
+        "VC",
+        "En las proximidades (8–16 km)"
+      ],
+      [
+        "FEW · SCT",
+        "1–2 · 3–4 octas"
+      ],
+      [
+        "BKN · OVC",
+        "5–7 · 8 octas (forman techo)"
+      ],
+      [
+        "020",
+        "Base a 2 000 ft (cientos de pies)"
+      ],
+      [
+        "CB · TCU",
+        "Cumulonimbo · cúmulo congesto"
+      ],
+      [
+        "NSC · CAVOK",
+        "Sin nubes significativas · todo bien (≥ 10 km, sin nubes bajo 5 000 ft ni CB)"
+      ],
+      [
+        "28/22",
+        "Temperatura 28 °C / punto de rocío 22 °C"
+      ],
+      [
+        "Q1010",
+        "QNH 1010 hPa"
+      ],
+      [
+        "NOSIG",
+        "Sin cambios significativos previstos"
+      ],
+      [
+        "TEMPO · BECMG",
+        "Temporal · cambio gradual (en el TAF)"
+      ]
+    ]
+  },
+  {
+    "titulo": "Nubes",
+    "columnas": [
+      "Nube",
+      "Altura",
+      "Qué indica"
+    ],
+    "filas": [
+      [
+        "Cirro (Ci)",
+        "Alta, sobre ~6 000 m",
+        "Hielo fibroso; puede anunciar cambio de tiempo"
+      ],
+      [
+        "Cirrocúmulo (Cc)",
+        "Alta",
+        "Pequeños copos; aire húmedo en altura"
+      ],
+      [
+        "Cirroestrato (Cs)",
+        "Alta",
+        "Velo con halo; posible frente cálido"
+      ],
+      [
+        "Altocúmulo (Ac)",
+        "Media, ~2 000–6 000 m",
+        "Lenticulares = ondas de montaña"
+      ],
+      [
+        "Altoestrato (As)",
+        "Media",
+        "Velo gris; precipitación débil"
+      ],
+      [
+        "Nimboestrato (Ns)",
+        "Base baja",
+        "Lluvia continua"
+      ],
+      [
+        "Estratocúmulo (Sc)",
+        "Baja, hasta ~2 000 m",
+        "Capas onduladas; aire estable"
+      ],
+      [
+        "Estrato (St)",
+        "Baja",
+        "Llovizna, garúa, niebla elevada"
+      ],
+      [
+        "Cúmulo (Cu)",
+        "Desarrollo vertical",
+        "Convección, turbulencia ligera"
+      ],
+      [
+        "Cumulonimbo (Cb)",
+        "Desarrollo vertical",
+        "Tormenta, granizo, ráfagas: no volar"
+      ]
+    ]
+  },
+  {
+    "titulo": "Clases de espacio aéreo (OACI)",
+    "columnas": [
+      "Clase",
+      "Vuelos",
+      "Servicio"
+    ],
+    "filas": [
+      [
+        "A",
+        "Solo IFR",
+        "Todos controlados y separados"
+      ],
+      [
+        "B",
+        "IFR y VFR",
+        "Todos controlados y separados"
+      ],
+      [
+        "C",
+        "IFR y VFR",
+        "IFR separados de todos; VFR reciben información de otros VFR"
+      ],
+      [
+        "D",
+        "IFR y VFR",
+        "Todos con autorización; IFR separados entre sí; información a todos"
+      ],
+      [
+        "E",
+        "IFR y VFR",
+        "Solo IFR controlados; VFR sin autorización"
+      ],
+      [
+        "F",
+        "IFR y VFR",
+        "Asesoramiento a IFR"
+      ],
+      [
+        "G",
+        "IFR y VFR",
+        "No controlado: solo información de vuelo"
+      ],
+      [
+        "Drones",
+        "RDAC 101.190",
+        "Espacio controlado B–E = zona restringida (con autorización)"
+      ]
+    ]
+  },
+  {
+    "titulo": "Atmósfera estándar (ISA)",
+    "columnas": [
+      "Altitud",
+      "Temp.",
+      "Presión",
+      "Densidad"
+    ],
+    "filas": [
+      [
+        "0 m",
+        "15,0 °C",
+        "1013 hPa",
+        "100 %"
+      ],
+      [
+        "1 000 m",
+        "8,5 °C",
+        "899 hPa",
+        "91 %"
+      ],
+      [
+        "2 000 m",
+        "2,0 °C",
+        "795 hPa",
+        "82 %"
+      ],
+      [
+        "2 850 m (Quito)",
+        "−3,5 °C",
+        "715 hPa",
+        "75 %"
+      ],
+      [
+        "3 000 m",
+        "−4,5 °C",
+        "701 hPa",
+        "74 %"
+      ],
+      [
+        "4 000 m",
+        "−11,0 °C",
+        "616 hPa",
+        "67 %"
+      ],
+      [
+        "5 500 m",
+        "−20,8 °C",
+        "505 hPa",
+        "57 %"
+      ],
+      [
+        "11 000 m",
+        "−56,5 °C",
+        "226 hPa",
+        "30 %"
+      ]
+    ]
+  },
+  {
+    "titulo": "Conversiones",
+    "columnas": [
+      "Unidad",
+      "Equivale a"
+    ],
+    "filas": [
+      [
+        "1 NM",
+        "1 852 m (1′ de latitud)"
+      ],
+      [
+        "1 ft",
+        "0,3048 m"
+      ],
+      [
+        "1 m",
+        "3,28 ft"
+      ],
+      [
+        "400 ft",
+        "≈ 122 m"
+      ],
+      [
+        "1 kt",
+        "1,852 km/h ≈ 0,514 m/s"
+      ],
+      [
+        "1 m/s",
+        "3,6 km/h ≈ 1,94 kt"
+      ],
+      [
+        "1 milla terrestre",
+        "1 609 m"
+      ],
+      [
+        "1 inHg",
+        "33,86 hPa"
+      ],
+      [
+        "1 hPa",
+        "1 mb"
+      ],
+      [
+        "°F",
+        "°C × 1,8 + 32"
+      ]
+    ]
+  },
+  {
+    "titulo": "Matriz de riesgos (ejemplo del Doc 9859)",
+    "tipo": "matriz",
+    "columnas": [
+      "Probabilidad",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "filas": [
+      [
+        "5 Frecuente",
+        "I",
+        "I",
+        "I",
+        "T",
+        "T"
+      ],
+      [
+        "4 Ocasional",
+        "I",
+        "I",
+        "T",
+        "T",
+        "T"
+      ],
+      [
+        "3 Remoto",
+        "I",
+        "T",
+        "T",
+        "T",
+        "A"
+      ],
+      [
+        "2 Improbable",
+        "T",
+        "T",
+        "T",
+        "A",
+        "A"
+      ],
+      [
+        "1 Sum. improbable",
+        "T",
+        "A",
+        "A",
+        "A",
+        "A"
+      ]
+    ],
+    "nota": "Gravedad: A catastrófico · B peligroso · C grave · D leve · E insignificante. I = intolerable (no se opera) · T = tolerable con mitigación · A = aceptable."
+  },
+  {
+    "titulo": "Infracciones de drones (Ley Orgánica de Aviación Civil, 2026)",
+    "columnas": [
+      "Tipo",
+      "Multa",
+      "Ejemplos"
+    ],
+    "filas": [
+      [
+        "Leve",
+        "3–6 SBU (≈ USD 1 446–2 892)",
+        "Sin registro; sin número o QR visible; uso comercial sin permiso o con autorización especial vencida"
+      ],
+      [
+        "Grave",
+        "11–20 SBU (≈ USD 5 302–9 640) o suspensión hasta 3 meses",
+        "Espacio restringido sin autorización; carga sin permiso; sin seguros; exceder límites o modificar el dron"
+      ],
+      [
+        "Muy grave",
+        "21–30 SBU (≈ USD 10 122–14 460) + suspensión de 3 a 6 meses",
+        "Zonas prohibidas de aeródromos; cerca de incendios forestales"
+      ]
+    ]
+  },
+  {
+    "titulo": "Reglas del aire: derecho de paso",
+    "columnas": [
+      "Situación",
+      "Qué se hace"
+    ],
+    "filas": [
+      [
+        "Convergencia al mismo nivel",
+        "Cede quien tiene a la otra aeronave a su DERECHA"
+      ],
+      [
+        "De frente",
+        "Ambas viran a su DERECHA"
+      ],
+      [
+        "Alcance (adelantar)",
+        "Quien adelanta cede y se aparta por la derecha"
+      ],
+      [
+        "Tipos distintos",
+        "Globo > planeador > dirigible > avión (los menos maniobrables tienen prioridad)"
+      ],
+      [
+        "Aterrizaje",
+        "Prioridad a la que está en aproximación final o más baja"
+      ],
+      [
+        "Socorro",
+        "Prioridad sobre todas"
+      ],
+      [
+        "Dron",
+        "Cede SIEMPRE a la aviación tripulada (RDAC 101.175)"
+      ]
+    ]
+  },
+  {
+    "titulo": "Fraseología básica",
+    "columnas": [
+      "Palabra",
+      "Significado"
+    ],
+    "filas": [
+      [
+        "AFIRMO / NEGATIVO",
+        "Sí / No"
+      ],
+      [
+        "RECIBIDO (ROGER)",
+        "He recibido toda su última transmisión"
+      ],
+      [
+        "COMPRENDIDO (WILCO)",
+        "He comprendido su mensaje y lo cumpliré"
+      ],
+      [
+        "COLACIONE (READ BACK)",
+        "Repítame el mensaje tal como lo recibió"
+      ],
+      [
+        "REPITA (SAY AGAIN)",
+        "Repita su última transmisión"
+      ],
+      [
+        "CORRECCIÓN",
+        "Hubo un error; la versión correcta es…"
+      ],
+      [
+        "ESPERE (STAND BY)",
+        "Aguarde, lo llamaré"
+      ],
+      [
+        "CAMBIO (OVER)",
+        "Terminé mi transmisión y espero respuesta"
+      ],
+      [
+        "MAYDAY ×3",
+        "Socorro"
+      ],
+      [
+        "PAN PAN ×3",
+        "Urgencia"
+      ]
+    ]
+  }
+]
