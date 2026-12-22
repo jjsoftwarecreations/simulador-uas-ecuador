@@ -1999,3 +1999,17 @@ table.tb.mx td.A {
     display: none;
   }
 }
+
+/* Solo se llega a ver si el navegador es tan viejo que no puede con la app. */
+.viejo {
+  max-width: 26em;
+  margin: 30vh auto 0;
+  padding: 0 24px;
+  text-align: center;
+  animation: viejo 1ms 3s both;
+}
+@keyframes viejo {
+  from {
+    opacity: 0;
+  }
+}
