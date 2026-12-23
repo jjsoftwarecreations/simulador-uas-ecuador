@@ -68,4 +68,4 @@ Ecuador requires drone pilots to pass a theory exam covering ten subjects, from 
 
 ---
 
-© 2026 JJ Software Creations. Código publicado como muestra de trabajo. Todos los derechos reservados. Las letras Barlow e IBM Plex tienen [su propia licencia](src/fuentes/OFL.txt).
+© 2026 JJ Software Creations. Código abierto con [licencia MIT](LICENSE). Las letras Barlow e IBM Plex tienen [su propia licencia](src/fuentes/OFL.txt).
